@@ -21,7 +21,8 @@
       "type": "skill",
       "safety": "A：自有实测，纯 SKILL.md 文档、无脚本无依赖",
       "license": "未标注",
-      "updated_at": "2026-12-16"
+      "updated_at": "2026-12-16",
+      "created_at": "2026-12-15T13:23:58Z"
     },
     {
       "id": "wealth-freedom-coach",
@@ -38,7 +39,8 @@
       "type": "skill",
       "safety": "A：自有实测，纯 SKILL.md 文档、无脚本无依赖",
       "license": "未标注",
-      "updated_at": "2026-12-16"
+      "updated_at": "2026-12-16",
+      "created_at": "2026-12-15T13:23:58Z"
     },
     {
       "id": "personal-notes",
@@ -55,7 +57,8 @@
       "type": "skill",
       "safety": "A：自有实测，纯 SKILL.md 文档、无脚本无依赖",
       "license": "未标注",
-      "updated_at": "2026-12-16"
+      "updated_at": "2026-12-16",
+      "created_at": "2026-12-15T13:23:58Z"
     },
     {
       "id": "dashboard-builder",
@@ -72,7 +75,8 @@
       "type": "skill",
       "safety": "A：自有实测，纯 SKILL.md 文档、无脚本无依赖",
       "license": "未标注",
-      "updated_at": "2026-12-16"
+      "updated_at": "2026-12-16",
+      "created_at": "2026-12-15T13:23:58Z"
     },
     {
       "id": "github-maintainer",
@@ -89,7 +93,8 @@
       "type": "skill",
       "safety": "B：自有实测纯文档，但会驱动智能体执行推送等写操作，需保留人工拍板项",
       "license": "未标注",
-      "updated_at": "2026-12-16"
+      "updated_at": "2026-12-16",
+      "created_at": "2026-12-15T13:23:58Z"
     },
     {
       "id": "mirror-consistency-check",
@@ -106,7 +111,8 @@
       "type": "skill",
       "safety": "A：自有实测，纯 SKILL.md 文档、无脚本无依赖",
       "license": "未标注",
-      "updated_at": "2026-12-16"
+      "updated_at": "2026-12-16",
+      "created_at": "2026-12-15T13:23:58Z"
     },
     {
       "id": "x-post-verification",
@@ -123,7 +129,8 @@
       "type": "skill",
       "safety": "A：自有实测，纯 SKILL.md 文档、无脚本无依赖",
       "license": "未标注",
-      "updated_at": "2026-12-16"
+      "updated_at": "2026-12-16",
+      "created_at": "2026-12-15T13:23:58Z"
     },
     {
       "id": "macro-data-watch",
@@ -140,7 +147,8 @@
       "type": "skill",
       "safety": "B：自有实测纯文档，但依赖外部官方数据源，抓不到时应明说不猜数",
       "license": "未标注",
-      "updated_at": "2026-12-16"
+      "updated_at": "2026-12-16",
+      "created_at": "2026-12-15T13:23:58Z"
     },
     {
       "id": "find-skills",
@@ -150,14 +158,15 @@
       "category": "智能体工具",
       "repo": "vercel-labs/skills",
       "url": "https://github.com/vercel-labs/skills",
-      "stars": 43887,
+      "stars": 43890,
       "stars_verified_at": "2026-12-16",
       "install": "npx skills add vercel-labs/skills --skill find-skills",
       "badge": "verified",
       "type": "skill",
       "safety": "A：Vercel 官方仓，高星且为 skills CLI 本体仓库",
       "license": "MIT",
-      "updated_at": "2026-12-16"
+      "updated_at": "2026-12-16",
+      "created_at": "2026-01-14T21:31:18Z"
     },
     {
       "id": "frontend-design",
@@ -167,14 +176,15 @@
       "category": "设计创意",
       "repo": "anthropics/skills",
       "url": "https://github.com/anthropics/skills",
-      "stars": 208600,
+      "stars": 208611,
       "stars_verified_at": "2026-12-16",
       "install": "npx skills add anthropics/skills --skill frontend-design",
       "badge": "verified",
       "type": "skill",
       "safety": "A：Anthropic 官方仓，超高星",
       "license": "未标注",
-      "updated_at": "2026-12-16"
+      "updated_at": "2026-12-16",
+      "created_at": "2025-09-22T15:53:31Z"
     },
     {
       "id": "pdf",
@@ -184,14 +194,15 @@
       "category": "办公效率",
       "repo": "anthropics/skills",
       "url": "https://github.com/anthropics/skills",
-      "stars": 208600,
+      "stars": 208611,
       "stars_verified_at": "2026-12-16",
       "install": "npx skills add anthropics/skills --skill pdf",
       "badge": "verified",
       "type": "skill",
       "safety": "B：Anthropic 官方仓，但含处理本地文件的脚本，运行前留意文件范围",
       "license": "未标注",
-      "updated_at": "2026-12-16"
+      "updated_at": "2026-12-16",
+      "created_at": "2025-09-22T15:53:31Z"
     },
     {
       "id": "xlsx",
@@ -201,14 +212,15 @@
       "category": "数据分析",
       "repo": "anthropics/skills",
       "url": "https://github.com/anthropics/skills",
-      "stars": 208600,
+      "stars": 208611,
       "stars_verified_at": "2026-12-16",
       "install": "npx skills add anthropics/skills --skill xlsx",
       "badge": "verified",
       "type": "skill",
       "safety": "B：Anthropic 官方仓，但含处理本地文件的脚本，运行前留意文件范围",
       "license": "未标注",
-      "updated_at": "2026-12-16"
+      "updated_at": "2026-12-16",
+      "created_at": "2025-09-22T15:53:31Z"
     },
     {
       "id": "pptx",
@@ -218,14 +230,15 @@
       "category": "办公效率",
       "repo": "anthropics/skills",
       "url": "https://github.com/anthropics/skills",
-      "stars": 208600,
+      "stars": 208611,
       "stars_verified_at": "2026-12-16",
       "install": "npx skills add anthropics/skills --skill pptx",
       "badge": "verified",
       "type": "skill",
       "safety": "B：Anthropic 官方仓，但含处理本地文件的脚本，运行前留意文件范围",
       "license": "未标注",
-      "updated_at": "2026-12-16"
+      "updated_at": "2026-12-16",
+      "created_at": "2025-09-22T15:53:31Z"
     },
     {
       "id": "design-md",
@@ -235,14 +248,15 @@
       "category": "设计创意",
       "repo": "google-labs-code/design.md",
       "url": "https://github.com/google-labs-code/design.md",
-      "stars": 30037,
+      "stars": 30038,
       "stars_verified_at": "2026-12-16",
       "install": "npx skills add google-labs-code/design.md",
       "badge": "verified",
       "type": "tool",
       "safety": "A：Google Labs 官方仓，高星规范项目",
       "license": "Apache-2.0",
-      "updated_at": "2026-12-16"
+      "updated_at": "2026-12-16",
+      "created_at": "2026-04-10T17:54:59Z"
     },
     {
       "id": "stitch-skills",
@@ -252,14 +266,15 @@
       "category": "设计创意",
       "repo": "google-labs-code/stitch-skills",
       "url": "https://github.com/google-labs-code/stitch-skills",
-      "stars": 18246,
+      "stars": 18248,
       "stars_verified_at": "2026-12-16",
       "install": "npx skills add google-labs-code/stitch-skills",
       "badge": "verified",
       "type": "skill",
       "safety": "A：Google Labs 官方仓，遵循 Agent Skills 开放标准",
       "license": "Apache-2.0",
-      "updated_at": "2026-12-16"
+      "updated_at": "2026-12-16",
+      "created_at": "2026-01-16T17:17:17Z"
     },
     {
       "id": "modern-web-guidance",
@@ -269,14 +284,15 @@
       "category": "开发编程",
       "repo": "GoogleChrome/modern-web-guidance",
       "url": "https://github.com/GoogleChrome/modern-web-guidance",
-      "stars": 30906,
+      "stars": 30908,
       "stars_verified_at": "2026-12-16",
       "install": "npx skills add GoogleChrome/modern-web-guidance --skill modern-web-guidance",
       "badge": "verified",
       "type": "skill",
       "safety": "A：Google Chrome 官方仓，高星",
       "license": "Apache-2.0",
-      "updated_at": "2026-12-16"
+      "updated_at": "2026-12-16",
+      "created_at": "2026-03-23T17:49:14Z"
     },
     {
       "id": "chrome-devtools-mcp",
@@ -286,14 +302,15 @@
       "category": "智能体工具",
       "repo": "ChromeDevTools/chrome-devtools-mcp",
       "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
-      "stars": 63782,
+      "stars": 63784,
       "stars_verified_at": "2026-12-16",
       "install": "npx skills add ChromeDevTools/chrome-devtools-mcp",
       "badge": "verified",
       "type": "tool",
       "safety": "A：Chrome DevTools 官方仓，高星；MCP 会驱动真实浏览器，接入时留意权限",
       "license": "BSD-3-Clause",
-      "updated_at": "2026-12-16"
+      "updated_at": "2026-12-16",
+      "created_at": "2025-09-11T10:39:55Z"
     },
     {
       "id": "mattpocock-tdd",
@@ -303,14 +320,15 @@
       "category": "开发编程",
       "repo": "mattpocock/skills",
       "url": "https://github.com/mattpocock/skills",
-      "stars": 349073,
+      "stars": 349114,
       "stars_verified_at": "2026-12-16",
       "install": "npx skills add mattpocock/skills --skill tdd",
       "badge": "verified",
       "type": "skill",
       "safety": "A：作者公开的个人技能仓，超高星、纯技能文档为主",
       "license": "MIT",
-      "updated_at": "2026-12-16"
+      "updated_at": "2026-12-16",
+      "created_at": "2026-02-03T11:15:53Z"
     },
     {
       "id": "mattpocock-grill-me",
@@ -320,14 +338,15 @@
       "category": "生活成长",
       "repo": "mattpocock/skills",
       "url": "https://github.com/mattpocock/skills",
-      "stars": 349073,
+      "stars": 349114,
       "stars_verified_at": "2026-12-16",
       "install": "npx skills add mattpocock/skills --skill grill-me",
       "badge": "verified",
       "type": "skill",
       "safety": "A：作者公开的个人技能仓，超高星、纯技能文档为主",
       "license": "MIT",
-      "updated_at": "2026-12-16"
+      "updated_at": "2026-12-16",
+      "created_at": "2026-02-03T11:15:53Z"
     },
     {
       "id": "superpowers-brainstorming",
@@ -337,14 +356,15 @@
       "category": "开发编程",
       "repo": "obra/superpowers",
       "url": "https://github.com/obra/superpowers",
-      "stars": 338963,
+      "stars": 338980,
       "stars_verified_at": "2026-12-16",
       "install": "npx skills add obra/superpowers --skill brainstorming",
       "badge": "verified",
       "type": "skill",
       "safety": "A：成熟的智能体技能框架仓，超高星",
       "license": "MIT",
-      "updated_at": "2026-12-16"
+      "updated_at": "2026-12-16",
+      "created_at": "2025-10-09T19:45:18Z"
     },
     {
       "id": "scrapling",
@@ -354,14 +374,15 @@
       "category": "数据分析",
       "repo": "D4Vinci/Scrapling",
       "url": "https://github.com/D4Vinci/Scrapling",
-      "stars": 109628,
+      "stars": 109631,
       "stars_verified_at": "2026-12-16",
       "install": "npx skills add D4Vinci/Scrapling",
       "badge": "verified",
       "type": "tool",
       "safety": "B：高星开源框架，但抓取类工具须遵守目标站规则与频率限制",
       "license": "BSD-3-Clause",
-      "updated_at": "2026-12-16"
+      "updated_at": "2026-12-16",
+      "created_at": "2024-10-13T20:29:53Z"
     },
     {
       "id": "last30days",
@@ -371,14 +392,15 @@
       "category": "数据分析",
       "repo": "mvanhorn/last30days-skill",
       "url": "https://github.com/mvanhorn/last30days-skill",
-      "stars": 84955,
+      "stars": 84963,
       "stars_verified_at": "2026-12-16",
       "install": "npx skills add mvanhorn/last30days-skill --skill last30days",
       "badge": "verified",
       "type": "skill",
       "safety": "B：高星 skill，但会访问多个外部平台，部分来源需自备密钥",
       "license": "MIT",
-      "updated_at": "2026-12-16"
+      "updated_at": "2026-12-16",
+      "created_at": "2026-01-23T20:37:37Z"
     },
     {
       "id": "nuwa-skill",
@@ -388,14 +410,15 @@
       "category": "生活成长",
       "repo": "alchaincyf/nuwa-skill",
       "url": "https://github.com/alchaincyf/nuwa-skill",
-      "stars": 40578,
+      "stars": 40579,
       "stars_verified_at": "2026-12-16",
       "install": "npx skills add alchaincyf/nuwa-skill",
       "badge": "verified",
       "type": "skill",
       "safety": "B：高星中文 skill，蒸馏结论属推断、不能当本人原话",
       "license": "MIT",
-      "updated_at": "2026-12-16"
+      "updated_at": "2026-12-16",
+      "created_at": "2026-04-05T04:33:04Z"
     },
     {
       "id": "mem0",
@@ -405,14 +428,15 @@
       "category": "智能体工具",
       "repo": "mem0ai/mem0",
       "url": "https://github.com/mem0ai/mem0",
-      "stars": 70575,
+      "stars": 70577,
       "stars_verified_at": "2026-12-16",
       "install": "npx skills add mem0ai/mem0",
       "badge": "verified",
       "type": "tool",
       "safety": "B：高星开源项目，但记忆会存用户数据，部署时先想清存储与隐私",
       "license": "Apache-2.0",
-      "updated_at": "2026-12-16"
+      "updated_at": "2026-12-16",
+      "created_at": "2023-06-20T08:58:36Z"
     },
     {
       "id": "agent-reach",
@@ -422,14 +446,15 @@
       "category": "智能体工具",
       "repo": "Panniantong/Agent-Reach",
       "url": "https://github.com/Panniantong/Agent-Reach",
-      "stars": 121171,
+      "stars": 121186,
       "stars_verified_at": "2026-12-16",
       "install": "npx skills add Panniantong/Agent-Reach",
       "badge": "verified",
       "type": "tool",
       "safety": "B：超高星，但读搜第三方平台须留意各平台条款与账号风险",
       "license": "MIT",
-      "updated_at": "2026-12-16"
+      "updated_at": "2026-12-16",
+      "created_at": "2026-02-24T02:10:24Z"
     },
     {
       "id": "moneyprinterturbo",
@@ -439,14 +464,15 @@
       "category": "内容创作",
       "repo": "harry0703/MoneyPrinterTurbo",
       "url": "https://github.com/harry0703/MoneyPrinterTurbo",
-      "stars": 149367,
+      "stars": 149373,
       "stars_verified_at": "2026-12-16",
       "install": "npx skills add harry0703/MoneyPrinterTurbo",
       "badge": "verified",
       "type": "tool",
       "safety": "B：超高星开源工具，但生成内容与素材版权需自行把关",
       "license": "MIT",
-      "updated_at": "2026-12-16"
+      "updated_at": "2026-12-16",
+      "created_at": "2024-03-11T02:57:34Z"
     },
     {
       "id": "gemini-api-cli",
@@ -456,14 +482,15 @@
       "category": "智能体工具",
       "repo": "google-gemini/gemini-api-cli",
       "url": "https://github.com/google-gemini/gemini-api-cli",
-      "stars": 5198,
+      "stars": 5200,
       "stars_verified_at": "2026-12-16",
       "install": "npx skills add google-gemini/gemini-api-cli",
       "badge": "verified",
       "type": "tool",
       "safety": "B：Google 官方仓，但仍为 beta 且多模态命令需付费 API Key",
       "license": "Apache-2.0",
-      "updated_at": "2026-12-16"
+      "updated_at": "2026-12-16",
+      "created_at": "2026-04-29T14:54:25Z"
     },
     {
       "id": "hithink-financial-api",
@@ -473,14 +500,15 @@
       "category": "金融财经",
       "repo": "Hithink-Tech-Org/Financial-API",
       "url": "https://github.com/Hithink-Tech-Org/Financial-API",
-      "stars": 6293,
+      "stars": 6315,
       "stars_verified_at": "2026-12-16",
       "install": "npx skills add Hithink-Tech-Org/Financial-API --skill hithink-finance",
       "badge": "verified",
       "type": "skill",
       "safety": "B：同花顺官方仓，但需申请 API Key 并绑定账号",
       "license": "MIT",
-      "updated_at": "2026-12-16"
+      "updated_at": "2026-12-16",
+      "created_at": "2026-06-09T02:28:17Z"
     },
     {
       "id": "a-stock-data",
@@ -497,7 +525,8 @@
       "type": "skill",
       "safety": "C：高星个人开源，但多为非官方抓取，有限流封 IP 风险",
       "license": "Apache-2.0",
-      "updated_at": "2026-12-16"
+      "updated_at": "2026-12-16",
+      "created_at": "2026-05-11T01:08:15Z"
     },
     {
       "id": "cn-market-data",
@@ -507,14 +536,15 @@
       "category": "金融财经",
       "repo": "rookie-ricardo/cn-market-data",
       "url": "https://github.com/rookie-ricardo/cn-market-data",
-      "stars": 41,
+      "stars": 48,
       "stars_verified_at": "2026-12-16",
       "install": "npx skills add rookie-ricardo/cn-market-data",
       "badge": "verified",
       "type": "tool",
       "safety": "C：星标低且为非官方接口聚合，有限流封 IP 与口径不一致风险",
       "license": "MIT",
-      "updated_at": "2026-12-16"
+      "updated_at": "2026-12-16",
+      "created_at": "2026-07-25T10:23:40Z"
     },
     {
       "id": "ecom-details-image",
@@ -531,7 +561,8 @@
       "type": "skill",
       "safety": "C：中文场景真实仓库但星标不高，仓库未标注许可证",
       "license": "未标注",
-      "updated_at": "2026-12-16"
+      "updated_at": "2026-12-16",
+      "created_at": "2026-05-06T23:43:15Z"
     },
     {
       "id": "ecommerce-visual-copywriting",
@@ -548,7 +579,8 @@
       "type": "skill",
       "safety": "C：中文场景真实仓库但星标不高，使用前先小样验证效果",
       "license": "MIT",
-      "updated_at": "2026-12-16"
+      "updated_at": "2026-12-16",
+      "created_at": "2026-04-15T03:57:06Z"
     },
     {
       "id": "superpowers-zh-code-review",
@@ -565,7 +597,8 @@
       "type": "skill",
       "safety": "B：中文社区维护的高星技能集，非原作者官方仓",
       "license": "MIT",
-      "updated_at": "2026-12-16"
+      "updated_at": "2026-12-16",
+      "created_at": "2026-03-20T00:12:39Z"
     },
     {
       "id": "chinese-novelist",
@@ -582,7 +615,8 @@
       "type": "skill",
       "safety": "B：高星中文 skill，生成内容版权与平台规则自行把关",
       "license": "MIT",
-      "updated_at": "2026-12-16"
+      "updated_at": "2026-12-16",
+      "created_at": "2026-01-25T14:20:33Z"
     },
     {
       "id": "guizang-social-card",
@@ -599,7 +633,8 @@
       "type": "skill",
       "safety": "B：高星中文 skill，许可证为 AGPL-3.0、商用前先看条款",
       "license": "AGPL-3.0",
-      "updated_at": "2026-12-16"
+      "updated_at": "2026-12-16",
+      "created_at": "2026-05-27T12:05:05Z"
     },
     {
       "id": "uzi-skill",
@@ -616,7 +651,8 @@
       "type": "skill",
       "safety": "C：高星中文 skill，但属投资分析工具，结论不能当投资建议",
       "license": "MIT",
-      "updated_at": "2026-12-16"
+      "updated_at": "2026-12-16",
+      "created_at": "2026-04-16T07:36:06Z"
     },
     {
       "id": "obsidian-skills",
@@ -626,14 +662,15 @@
       "category": "办公效率",
       "repo": "kepano/obsidian-skills",
       "url": "https://github.com/kepano/obsidian-skills",
-      "stars": 59019,
+      "stars": 59021,
       "stars_verified_at": "2026-12-16",
       "install": "npx skills add kepano/obsidian-skills",
       "badge": "verified",
       "type": "skill",
       "safety": "A：Obsidian 核心成员维护，高星",
       "license": "MIT",
-      "updated_at": "2026-12-16"
+      "updated_at": "2026-12-16",
+      "created_at": "2026-01-02T21:45:11Z"
     },
     {
       "id": "gemini-skills",
@@ -643,14 +680,15 @@
       "category": "智能体工具",
       "repo": "google-gemini/gemini-skills",
       "url": "https://github.com/google-gemini/gemini-skills",
-      "stars": 5364,
+      "stars": 5369,
       "stars_verified_at": "2026-12-16",
       "install": "npx skills add google-gemini/gemini-skills",
       "badge": "verified",
       "type": "skill",
       "safety": "A：Google Gemini 官方仓",
       "license": "Apache-2.0",
-      "updated_at": "2026-12-16"
+      "updated_at": "2026-12-16",
+      "created_at": "2026-02-06T04:17:28Z"
     },
     {
       "id": "cloudflare-skills",
@@ -667,7 +705,8 @@
       "type": "skill",
       "safety": "A：Cloudflare 官方仓",
       "license": "Apache-2.0",
-      "updated_at": "2026-12-16"
+      "updated_at": "2026-12-16",
+      "created_at": "2025-12-10T16:45:17Z"
     },
     {
       "id": "openai-skills",
@@ -677,14 +716,15 @@
       "category": "智能体工具",
       "repo": "openai/skills",
       "url": "https://github.com/openai/skills",
-      "stars": 30337,
+      "stars": 30338,
       "stars_verified_at": "2026-12-16",
       "install": "npx skills add openai/skills",
       "badge": "verified",
       "type": "skill",
       "safety": "B：OpenAI 官方仓，但仓库未标注根许可证",
       "license": "未标注",
-      "updated_at": "2026-12-16"
+      "updated_at": "2026-12-16",
+      "created_at": "2025-11-25T06:25:42Z"
     },
     {
       "id": "huggingface-skills",
@@ -701,7 +741,8 @@
       "type": "skill",
       "safety": "A：Hugging Face 官方仓",
       "license": "Apache-2.0",
-      "updated_at": "2026-12-16"
+      "updated_at": "2026-12-16",
+      "created_at": "2025-11-24T07:31:48Z"
     },
     {
       "id": "awesome-claude-skills",
@@ -711,14 +752,15 @@
       "category": "智能体工具",
       "repo": "ComposioHQ/awesome-claude-skills",
       "url": "https://github.com/ComposioHQ/awesome-claude-skills",
-      "stars": 81736,
+      "stars": 81740,
       "stars_verified_at": "2026-12-16",
       "install": "npx skills add ComposioHQ/awesome-claude-skills",
       "badge": "verified",
       "type": "tool",
       "safety": "B：超高星清单仓，但清单内第三方条目质量参差、需逐个核验",
       "license": "未标注",
-      "updated_at": "2026-12-16"
+      "updated_at": "2026-12-16",
+      "created_at": "2025-10-17T07:15:01Z"
     },
     {
       "id": "webapp-testing",
@@ -728,14 +770,15 @@
       "category": "开发编程",
       "repo": "anthropics/skills",
       "url": "https://github.com/anthropics/skills",
-      "stars": 208608,
+      "stars": 208611,
       "stars_verified_at": "2026-12-16",
       "install": "npx skills add anthropics/skills --skill webapp-testing",
       "badge": "verified",
       "type": "skill",
       "safety": "B：会在本地起服务并运行Playwright脚本",
       "license": "Apache-2.0",
-      "updated_at": "2026-12-04"
+      "updated_at": "2026-12-04",
+      "created_at": "2025-09-22T15:53:31Z"
     },
     {
       "id": "superpowers-systematic-debugging",
@@ -745,14 +788,15 @@
       "category": "开发编程",
       "repo": "obra/superpowers",
       "url": "https://github.com/obra/superpowers",
-      "stars": 338975,
+      "stars": 338980,
       "stars_verified_at": "2026-12-16",
       "install": "npx skills add obra/superpowers --skill systematic-debugging",
       "badge": "verified",
       "type": "skill",
       "safety": "A：纯流程指导，无脚本与凭据",
       "license": "MIT",
-      "updated_at": "2026-12-15"
+      "updated_at": "2026-12-15",
+      "created_at": "2025-10-09T19:45:18Z"
     },
     {
       "id": "superpowers-writing-plans",
@@ -762,14 +806,15 @@
       "category": "开发编程",
       "repo": "obra/superpowers",
       "url": "https://github.com/obra/superpowers",
-      "stars": 338975,
+      "stars": 338980,
       "stars_verified_at": "2026-12-16",
       "install": "npx skills add obra/superpowers --skill writing-plans",
       "badge": "verified",
       "type": "skill",
       "safety": "A：只产出计划文档",
       "license": "MIT",
-      "updated_at": "2026-12-15"
+      "updated_at": "2026-12-15",
+      "created_at": "2025-10-09T19:45:18Z"
     },
     {
       "id": "improve-codebase-architecture",
@@ -779,14 +824,15 @@
       "category": "开发编程",
       "repo": "mattpocock/skills",
       "url": "https://github.com/mattpocock/skills",
-      "stars": 349096,
+      "stars": 349114,
       "stars_verified_at": "2026-12-16",
       "install": "npx skills add mattpocock/skills --skill improve-codebase-architecture",
       "badge": "verified",
       "type": "skill",
       "safety": "A：以只读分析与建议为主",
       "license": "MIT",
-      "updated_at": "2026-12-16"
+      "updated_at": "2026-12-16",
+      "created_at": "2026-02-03T11:15:53Z"
     },
     {
       "id": "vercel-react-best-practices",
@@ -803,7 +849,8 @@
       "type": "skill",
       "safety": "A：规则集指导，不执行外部请求",
       "license": "未声明",
-      "updated_at": "2026-12-11"
+      "updated_at": "2026-12-11",
+      "created_at": "2025-12-08T19:10:06Z"
     },
     {
       "id": "gh-fix-ci",
@@ -820,7 +867,8 @@
       "type": "skill",
       "safety": "B：需gh权限读CI日志并改代码推送",
       "license": "Apache-2.0",
-      "updated_at": "2026-10-28"
+      "updated_at": "2026-10-28",
+      "created_at": "2025-11-25T06:25:42Z"
     },
     {
       "id": "gemini-api-dev",
@@ -830,14 +878,15 @@
       "category": "开发编程",
       "repo": "google-gemini/gemini-skills",
       "url": "https://github.com/google-gemini/gemini-skills",
-      "stars": 5366,
+      "stars": 5369,
       "stars_verified_at": "2026-12-16",
       "install": "npx skills add google-gemini/gemini-skills --skill gemini-api-dev",
       "badge": "verified",
       "type": "skill",
       "safety": "B：调用Gemini API需自备密钥",
       "license": "Apache-2.0",
-      "updated_at": "2026-12-16"
+      "updated_at": "2026-12-16",
+      "created_at": "2026-02-06T04:17:28Z"
     },
     {
       "id": "playwright-skill",
@@ -854,7 +903,8 @@
       "type": "skill",
       "safety": "B：会启动浏览器并执行网页操作",
       "license": "Apache-2.0",
-      "updated_at": "2026-10-28"
+      "updated_at": "2026-10-28",
+      "created_at": "2025-11-25T06:25:42Z"
     },
     {
       "id": "mcp-builder",
@@ -864,14 +914,15 @@
       "category": "智能体工具",
       "repo": "anthropics/skills",
       "url": "https://github.com/anthropics/skills",
-      "stars": 208608,
+      "stars": 208611,
       "stars_verified_at": "2026-12-16",
       "install": "npx skills add anthropics/skills --skill mcp-builder",
       "badge": "verified",
       "type": "skill",
       "safety": "B：生成代码并安装依赖运行",
       "license": "Apache-2.0",
-      "updated_at": "2026-12-04"
+      "updated_at": "2026-12-04",
+      "created_at": "2025-09-22T15:53:31Z"
     },
     {
       "id": "skill-creator",
@@ -881,14 +932,15 @@
       "category": "智能体工具",
       "repo": "anthropics/skills",
       "url": "https://github.com/anthropics/skills",
-      "stars": 208608,
+      "stars": 208611,
       "stars_verified_at": "2026-12-16",
       "install": "npx skills add anthropics/skills --skill skill-creator",
       "badge": "verified",
       "type": "skill",
       "safety": "B：写文件并运行评测脚本",
       "license": "Apache-2.0",
-      "updated_at": "2026-12-04"
+      "updated_at": "2026-12-04",
+      "created_at": "2025-09-22T15:53:31Z"
     },
     {
       "id": "superpowers-subagent-driven-development",
@@ -898,14 +950,15 @@
       "category": "智能体工具",
       "repo": "obra/superpowers",
       "url": "https://github.com/obra/superpowers",
-      "stars": 338975,
+      "stars": 338980,
       "stars_verified_at": "2026-12-16",
       "install": "npx skills add obra/superpowers --skill subagent-driven-development",
       "badge": "verified",
       "type": "skill",
       "safety": "B：调度子智能体改代码，需审查其产出",
       "license": "MIT",
-      "updated_at": "2026-12-15"
+      "updated_at": "2026-12-15",
+      "created_at": "2025-10-09T19:45:18Z"
     },
     {
       "id": "mattpocock-handoff",
@@ -915,14 +968,15 @@
       "category": "智能体工具",
       "repo": "mattpocock/skills",
       "url": "https://github.com/mattpocock/skills",
-      "stars": 349096,
+      "stars": 349114,
       "stars_verified_at": "2026-12-16",
       "install": "npx skills add mattpocock/skills --skill handoff",
       "badge": "verified",
       "type": "skill",
       "safety": "A：只生成交接文档",
       "license": "MIT",
-      "updated_at": "2026-12-16"
+      "updated_at": "2026-12-16",
+      "created_at": "2026-02-03T11:15:53Z"
     },
     {
       "id": "github-mcp-server",
@@ -939,7 +993,8 @@
       "type": "tool",
       "safety": "C：需GitHub令牌，权限范围大须最小授权",
       "license": "MIT",
-      "updated_at": "2026-12-15"
+      "updated_at": "2026-12-15",
+      "created_at": "2025-03-04T16:42:04Z"
     },
     {
       "id": "playwright-mcp",
@@ -949,14 +1004,15 @@
       "category": "智能体工具",
       "repo": "microsoft/playwright-mcp",
       "url": "https://github.com/microsoft/playwright-mcp",
-      "stars": 41120,
+      "stars": 41121,
       "stars_verified_at": "2026-12-16",
       "install": "npx @playwright/mcp@latest",
       "badge": "verified",
       "type": "tool",
       "safety": "B：可控制浏览器访问网页并提交表单",
       "license": "Apache-2.0",
-      "updated_at": "2026-12-15"
+      "updated_at": "2026-12-15",
+      "created_at": "2025-03-21T17:48:36Z"
     },
     {
       "id": "context7",
@@ -973,7 +1029,8 @@
       "type": "tool",
       "safety": "B：联网查询文档服务，可选API密钥",
       "license": "MIT",
-      "updated_at": "2026-12-16"
+      "updated_at": "2026-12-16",
+      "created_at": "2025-03-26T23:40:39Z"
     },
     {
       "id": "jupyter-notebook",
@@ -990,7 +1047,8 @@
       "type": "skill",
       "safety": "B：笔记本会执行本地代码",
       "license": "Apache-2.0",
-      "updated_at": "2026-10-28"
+      "updated_at": "2026-10-28",
+      "created_at": "2025-11-25T06:25:42Z"
     },
     {
       "id": "azure-kusto",
@@ -1007,7 +1065,8 @@
       "type": "skill",
       "safety": "B：需Azure凭据访问数据集群",
       "license": "MIT",
-      "updated_at": "2026-12-16"
+      "updated_at": "2026-12-16",
+      "created_at": "2026-02-26T18:13:14Z"
     },
     {
       "id": "datasette",
@@ -1024,7 +1083,8 @@
       "type": "tool",
       "safety": "B：本地起服务，公开部署时注意数据暴露",
       "license": "Apache-2.0",
-      "updated_at": "2026-12-16"
+      "updated_at": "2026-12-16",
+      "created_at": "2017-10-23T00:39:03Z"
     },
     {
       "id": "duckdb",
@@ -1041,7 +1101,8 @@
       "type": "tool",
       "safety": "A：本地运行，无需凭据与联网",
       "license": "MIT",
-      "updated_at": "2026-12-16"
+      "updated_at": "2026-12-16",
+      "created_at": "2018-06-26T15:04:45Z"
     },
     {
       "id": "apache-superset",
@@ -1058,7 +1119,8 @@
       "type": "tool",
       "safety": "B：部署较重，需配置数据库连接凭据",
       "license": "Apache-2.0",
-      "updated_at": "2026-12-16"
+      "updated_at": "2026-12-16",
+      "created_at": "2015-07-21T18:55:34Z"
     },
     {
       "id": "canvas-design",
@@ -1068,14 +1130,15 @@
       "category": "设计创意",
       "repo": "anthropics/skills",
       "url": "https://github.com/anthropics/skills",
-      "stars": 208608,
+      "stars": 208611,
       "stars_verified_at": "2026-12-16",
       "install": "npx skills add anthropics/skills --skill canvas-design",
       "badge": "verified",
       "type": "skill",
       "safety": "A：Anthropic官方skill，本地生成图片/PDF，无需账号凭证",
       "license": "Apache-2.0",
-      "updated_at": "2026-12-16T13:42:37Z"
+      "updated_at": "2026-12-16T13:42:37Z",
+      "created_at": "2025-09-22T15:53:31Z"
     },
     {
       "id": "algorithmic-art",
@@ -1085,14 +1148,15 @@
       "category": "设计创意",
       "repo": "anthropics/skills",
       "url": "https://github.com/anthropics/skills",
-      "stars": 208608,
+      "stars": 208611,
       "stars_verified_at": "2026-12-16",
       "install": "npx skills add anthropics/skills --skill algorithmic-art",
       "badge": "verified",
       "type": "skill",
       "safety": "A：Anthropic官方skill，本地运行 p5.js 代码生成",
       "license": "Apache-2.0",
-      "updated_at": "2026-12-16T13:42:37Z"
+      "updated_at": "2026-12-16T13:42:37Z",
+      "created_at": "2025-09-22T15:53:31Z"
     },
     {
       "id": "theme-factory",
@@ -1102,14 +1166,15 @@
       "category": "设计创意",
       "repo": "anthropics/skills",
       "url": "https://github.com/anthropics/skills",
-      "stars": 208608,
+      "stars": 208611,
       "stars_verified_at": "2026-12-16",
       "install": "npx skills add anthropics/skills --skill theme-factory",
       "badge": "verified",
       "type": "skill",
       "safety": "A：Anthropic官方skill，纯样式指令与主题文件",
       "license": "Apache-2.0",
-      "updated_at": "2026-12-16T13:42:37Z"
+      "updated_at": "2026-12-16T13:42:37Z",
+      "created_at": "2025-09-22T15:53:31Z"
     },
     {
       "id": "brand-guidelines",
@@ -1119,14 +1184,15 @@
       "category": "设计创意",
       "repo": "anthropics/skills",
       "url": "https://github.com/anthropics/skills",
-      "stars": 208608,
+      "stars": 208611,
       "stars_verified_at": "2026-12-16",
       "install": "npx skills add anthropics/skills --skill brand-guidelines",
       "badge": "verified",
       "type": "skill",
       "safety": "A：Anthropic官方skill，纯规范指令；注意默认是Anthropic自家品牌需替换",
       "license": "Apache-2.0",
-      "updated_at": "2026-12-16T13:42:37Z"
+      "updated_at": "2026-12-16T13:42:37Z",
+      "created_at": "2025-09-22T15:53:31Z"
     },
     {
       "id": "slack-gif-creator",
@@ -1136,14 +1202,15 @@
       "category": "设计创意",
       "repo": "anthropics/skills",
       "url": "https://github.com/anthropics/skills",
-      "stars": 208608,
+      "stars": 208611,
       "stars_verified_at": "2026-12-16",
       "install": "npx skills add anthropics/skills --skill slack-gif-creator",
       "badge": "verified",
       "type": "skill",
       "safety": "A：Anthropic官方skill，本地生成GIF",
       "license": "Apache-2.0",
-      "updated_at": "2026-12-16T13:42:37Z"
+      "updated_at": "2026-12-16T13:42:37Z",
+      "created_at": "2025-09-22T15:53:31Z"
     },
     {
       "id": "web-artifacts-builder",
@@ -1153,14 +1220,15 @@
       "category": "设计创意",
       "repo": "anthropics/skills",
       "url": "https://github.com/anthropics/skills",
-      "stars": 208608,
+      "stars": 208611,
       "stars_verified_at": "2026-12-16",
       "install": "npx skills add anthropics/skills --skill web-artifacts-builder",
       "badge": "verified",
       "type": "skill",
       "safety": "B：Anthropic官方skill，但会安装前端依赖并运行构建脚本",
       "license": "Apache-2.0",
-      "updated_at": "2026-12-16T13:42:37Z"
+      "updated_at": "2026-12-16T13:42:37Z",
+      "created_at": "2025-09-22T15:53:31Z"
     },
     {
       "id": "baoyu-cover-image",
@@ -1177,7 +1245,8 @@
       "type": "skill",
       "safety": "B：社区skill，生图需自备图像API Key并可能计费",
       "license": "MIT",
-      "updated_at": "2026-12-16T13:08:33Z"
+      "updated_at": "2026-12-16T13:08:33Z",
+      "created_at": "2026-01-13T03:04:56Z"
     },
     {
       "id": "baoyu-xhs-images",
@@ -1194,7 +1263,8 @@
       "type": "skill",
       "safety": "B：社区skill，生图需自备图像API Key并可能计费",
       "license": "MIT",
-      "updated_at": "2026-12-16T13:08:33Z"
+      "updated_at": "2026-12-16T13:08:33Z",
+      "created_at": "2026-01-13T03:04:56Z"
     },
     {
       "id": "baoyu-infographic",
@@ -1211,7 +1281,8 @@
       "type": "skill",
       "safety": "B：社区skill，生图需自备图像API Key并可能计费",
       "license": "MIT",
-      "updated_at": "2026-12-16T13:08:33Z"
+      "updated_at": "2026-12-16T13:08:33Z",
+      "created_at": "2026-01-13T03:04:56Z"
     },
     {
       "id": "baoyu-translate",
@@ -1228,7 +1299,8 @@
       "type": "skill",
       "safety": "B：社区skill，含脚本处理长文分块；文本会发往所用模型服务",
       "license": "MIT",
-      "updated_at": "2026-12-16T13:08:33Z"
+      "updated_at": "2026-12-16T13:08:33Z",
+      "created_at": "2026-01-13T03:04:56Z"
     },
     {
       "id": "content-pipeline",
@@ -1245,7 +1317,8 @@
       "type": "skill",
       "safety": "C：含浏览器CDP自动发布与公众号API密钥配置，发布前须人工审稿、凭证勿外泄",
       "license": "MIT",
-      "updated_at": "2026-12-09T11:36:46Z"
+      "updated_at": "2026-12-09T11:36:46Z",
+      "created_at": "2026-03-02T14:51:39Z"
     },
     {
       "id": "pderr-short-video-skill",
@@ -1262,7 +1335,8 @@
       "type": "skill",
       "safety": "B：社区skill以文案工作流指令为主，星标较低、许可文件缺失",
       "license": "未声明（README标注MIT，API未识别LICENSE）",
-      "updated_at": "2026-12-10T12:38:39Z"
+      "updated_at": "2026-12-10T12:38:39Z",
+      "created_at": "2026-04-15T04:11:04Z"
     },
     {
       "id": "xhs-writer-skill",
@@ -1279,7 +1353,8 @@
       "type": "skill",
       "safety": "B：社区skill含本地脚本，生图依赖gpt-image-2等外部模型",
       "license": "Apache-2.0",
-      "updated_at": "2026-12-14T23:39:44Z"
+      "updated_at": "2026-12-14T23:39:44Z",
+      "created_at": "2026-04-24T03:48:35Z"
     },
     {
       "id": "yishu-claude-skills",
@@ -1296,7 +1371,8 @@
       "type": "skill",
       "safety": "B：社区skill集，公众号发布类子skill需平台凭证，装前逐个审SKILL.md",
       "license": "MIT",
-      "updated_at": "2026-12-06T13:08:16Z"
+      "updated_at": "2026-12-06T13:08:16Z",
+      "created_at": "2026-03-16T08:59:23Z"
     },
     {
       "id": "docx",
@@ -1306,14 +1382,15 @@
       "category": "办公效率",
       "repo": "anthropics/skills",
       "url": "https://github.com/anthropics/skills",
-      "stars": 208608,
+      "stars": 208611,
       "stars_verified_at": "2026-12-16",
       "install": "npx skills add anthropics/skills --skill docx",
       "badge": "verified",
       "type": "skill",
       "safety": "B：Anthropic官方skill，含本地脚本处理文档文件",
       "license": "Apache-2.0",
-      "updated_at": "2026-12-16T13:42:37Z"
+      "updated_at": "2026-12-16T13:42:37Z",
+      "created_at": "2025-09-22T15:53:31Z"
     },
     {
       "id": "doc-coauthoring",
@@ -1323,14 +1400,15 @@
       "category": "办公效率",
       "repo": "anthropics/skills",
       "url": "https://github.com/anthropics/skills",
-      "stars": 208608,
+      "stars": 208611,
       "stars_verified_at": "2026-12-16",
       "install": "npx skills add anthropics/skills --skill doc-coauthoring",
       "badge": "verified",
       "type": "skill",
       "safety": "A：Anthropic官方skill，纯写作流程指令",
       "license": "未声明（skill目录无LICENSE.txt）",
-      "updated_at": "2026-12-16T13:42:37Z"
+      "updated_at": "2026-12-16T13:42:37Z",
+      "created_at": "2025-09-22T15:53:31Z"
     },
     {
       "id": "internal-comms",
@@ -1340,14 +1418,15 @@
       "category": "办公效率",
       "repo": "anthropics/skills",
       "url": "https://github.com/anthropics/skills",
-      "stars": 208608,
+      "stars": 208611,
       "stars_verified_at": "2026-12-16",
       "install": "npx skills add anthropics/skills --skill internal-comms",
       "badge": "verified",
       "type": "skill",
       "safety": "A：Anthropic官方skill，纯文稿格式指令",
       "license": "Apache-2.0",
-      "updated_at": "2026-12-16T13:42:37Z"
+      "updated_at": "2026-12-16T13:42:37Z",
+      "created_at": "2025-09-22T15:53:31Z"
     },
     {
       "id": "chinese-official-writing-skill",
@@ -1364,7 +1443,8 @@
       "type": "skill",
       "safety": "B：社区skill含本地Python排版/核校脚本；涉密材料勿喂公网模型",
       "license": "MIT",
-      "updated_at": "2026-12-13T05:54:23Z"
+      "updated_at": "2026-12-13T05:54:23Z",
+      "created_at": "2026-05-08T08:19:11Z"
     },
     {
       "id": "vexjoy-writing",
@@ -1381,7 +1461,8 @@
       "type": "skill",
       "safety": "B：社区大仓中的单个skill，建议只装writing并审SKILL.md",
       "license": "MIT",
-      "updated_at": "2026-12-12T02:06:54Z"
+      "updated_at": "2026-12-12T02:06:54Z",
+      "created_at": "2026-03-18T01:39:09Z"
     },
     {
       "id": "claude-trading-skills",
@@ -1398,7 +1479,8 @@
       "type": "skill-pack",
       "safety": "C：涉及交易研究与仓位规划，仅供研究、非投资建议，勿据此下单",
       "license": "MIT",
-      "updated_at": "2026-12-16T03:49:05Z"
+      "updated_at": "2026-12-16T03:49:05Z",
+      "created_at": "2025-10-19T16:37:29Z"
     },
     {
       "id": "finance-skills",
@@ -1415,7 +1497,8 @@
       "type": "skill-pack",
       "safety": "C：涉及估值与交易研究，非投资建议；部分数据源需自备API Key",
       "license": "MIT",
-      "updated_at": "2026-11-04T06:45:41Z"
+      "updated_at": "2026-11-04T06:45:41Z",
+      "created_at": "2026-03-13T23:56:06Z"
     },
     {
       "id": "tushare-skills",
@@ -1432,7 +1515,8 @@
       "type": "official-skill",
       "safety": "C：金融数据查询工具，非投资建议；需Tushare账号与积分权限",
       "license": "未声明",
-      "updated_at": "2026-07-09T00:32:53Z"
+      "updated_at": "2026-07-09T00:32:53Z",
+      "created_at": "2026-02-09T10:49:43Z"
     },
     {
       "id": "a-share-skill",
@@ -1449,7 +1533,8 @@
       "type": "skill-pack",
       "safety": "C：含模拟交易与策略回测，非投资建议，回测不代表未来收益",
       "license": "MIT",
-      "updated_at": "2026-10-11T07:56:40Z"
+      "updated_at": "2026-10-11T07:56:40Z",
+      "created_at": "2026-03-17T17:05:04Z"
     },
     {
       "id": "a-stock-skills-zicxr",
@@ -1466,7 +1551,8 @@
       "type": "skill-pack",
       "safety": "C：涉及选股筛选与技术信号，非投资建议；多源抓取注意数据源条款",
       "license": "MIT",
-      "updated_at": "2026-12-10T08:42:13Z"
+      "updated_at": "2026-12-10T08:42:13Z",
+      "created_at": "2026-06-20T03:17:11Z"
     },
     {
       "id": "tushare-finance-skill",
@@ -1483,7 +1569,8 @@
       "type": "single-skill",
       "safety": "C：金融数据与分析工具，非投资建议；需自备Tushare Pro Token",
       "license": "Apache-2.0",
-      "updated_at": "2026-12-14T17:31:45Z"
+      "updated_at": "2026-12-14T17:31:45Z",
+      "created_at": "2026-01-10T01:30:30Z"
     },
     {
       "id": "ecommerce-skills-nexscope",
@@ -1493,14 +1580,15 @@
       "category": "电商运营",
       "repo": "nexscope-ai/eCommerce-Skills",
       "url": "https://github.com/nexscope-ai/eCommerce-Skills",
-      "stars": 1714,
+      "stars": 1715,
       "stars_verified_at": "2026-12-16",
       "install": "npx skills add nexscope-ai/eCommerce-Skills -g",
       "badge": "verified",
       "type": "skill-pack",
       "safety": "A：纯Markdown指令、无二进制与Key；不拉实时平台数据，结论需人工核价",
       "license": "MIT",
-      "updated_at": "2026-12-04T08:12:58Z"
+      "updated_at": "2026-12-04T08:12:58Z",
+      "created_at": "2026-03-18T06:42:32Z"
     },
     {
       "id": "agency-agents-zh-ecommerce",
@@ -1517,7 +1605,8 @@
       "type": "role-skill",
       "safety": "A：纯角色指令文件；平台规则变化快，费率与玩法以商家后台为准",
       "license": "MIT",
-      "updated_at": "2026-12-02T09:29:47Z"
+      "updated_at": "2026-12-02T09:29:47Z",
+      "created_at": "2026-03-06T11:11:51Z"
     },
     {
       "id": "cross-border-ecommerce-skills",
@@ -1534,7 +1623,8 @@
       "type": "skill-pack",
       "safety": "B：指令型技能为主；涉及广告与财务决策需人工复核，数据不足时会明说",
       "license": "NOASSERTION（GitHub未识别）",
-      "updated_at": "2026-08-01T20:16:06Z"
+      "updated_at": "2026-08-01T20:16:06Z",
+      "created_at": "2026-04-07T22:46:15Z"
     },
     {
       "id": "ecommerce-full-pipeline",
@@ -1551,7 +1641,8 @@
       "type": "single-skill",
       "safety": "B：含1688/闲鱼采集脚本与登录态使用，注意平台反爬与账号风险，投放文案需人工审核",
       "license": "NOASSERTION（GitHub未识别）",
-      "updated_at": "2026-12-16T02:10:59Z"
+      "updated_at": "2026-12-16T02:10:59Z",
+      "created_at": "2026-02-02T09:12:57Z"
     },
     {
       "id": "shopify-ai-toolkit",
@@ -1568,7 +1659,8 @@
       "type": "official-toolkit",
       "safety": "B：官方出品；可操作真实店铺且默认带使用遥测（可关闭），改店前先确认权限范围",
       "license": "MIT",
-      "updated_at": "2026-12-11T14:34:16Z"
+      "updated_at": "2026-12-11T14:34:16Z",
+      "created_at": "2026-04-01T17:01:51Z"
     },
     {
       "id": "ecommerce-price-tracker",
@@ -1585,7 +1677,8 @@
       "type": "single-skill",
       "safety": "C：依赖第三方付费API与API Key，按次计费；只读设计但需核服务商定价与数据合规",
       "license": "MIT",
-      "updated_at": "2026-12-09T16:01:27Z"
+      "updated_at": "2026-12-09T16:01:27Z",
+      "created_at": "2026-12-09T15:58:39Z"
     },
     {
       "id": "claude-coach",
@@ -1602,7 +1695,8 @@
       "type": "single-skill",
       "safety": "B：涉及健康训练建议，不替代医疗意见；接Strava/Garmin需授权个人运动数据",
       "license": "MIT",
-      "updated_at": "2026-10-05T15:32:17Z"
+      "updated_at": "2026-10-05T15:32:17Z",
+      "created_at": "2026-01-02T21:46:53Z"
     },
     {
       "id": "travel-planner-mvp",
@@ -1619,7 +1713,8 @@
       "type": "single-skill",
       "safety": "B：需高德Key与12306 MCP配置；只规划不购票，票价余票以官方为准",
       "license": "MIT",
-      "updated_at": "2026-08-19T11:28:14Z"
+      "updated_at": "2026-08-19T11:28:14Z",
+      "created_at": "2026-08-10T11:44:56Z"
     },
     {
       "id": "li-xiaolai-skill",
@@ -1636,7 +1731,8 @@
       "type": "single-skill",
       "safety": "B：粉丝创作非本人官方；理财部分仅框架与风险提示，非投资建议",
       "license": "MIT",
-      "updated_at": "2026-09-13T01:40:07Z"
+      "updated_at": "2026-09-13T01:40:07Z",
+      "created_at": "2026-07-27T09:31:52Z"
     },
     {
       "id": "onewave-claude-skills",
@@ -1653,7 +1749,8 @@
       "type": "skill-pack",
       "safety": "B：大合集质量参差，逐个审SKILL.md再装；理财类内容非投资建议",
       "license": "MIT",
-      "updated_at": "2026-12-04T07:06:21Z"
+      "updated_at": "2026-12-04T07:06:21Z",
+      "created_at": "2025-10-22T18:49:24Z"
     },
     {
       "id": "awesome-llm-apps-life",
@@ -1663,14 +1760,15 @@
       "category": "生活成长",
       "repo": "Shubhamsaboo/awesome-llm-apps",
       "url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
-      "stars": 148243,
+      "stars": 148247,
       "stars_verified_at": "2026-12-16",
       "install": "npx skills add Shubhamsaboo/awesome-llm-apps",
       "badge": "verified",
       "type": "collection",
       "safety": "B：含可执行代码与第三方API调用，运行前审代码与Key去向；健康/理财输出非专业建议",
       "license": "Apache-2.0",
-      "updated_at": "2026-12-11T20:29:35Z"
+      "updated_at": "2026-12-11T20:29:35Z",
+      "created_at": "2024-04-29T05:30:25Z"
     },
     {
       "id": "english-speaking-coach",
@@ -1687,7 +1785,8 @@
       "type": "single-skill",
       "safety": "A：纯教学指令，学习记录存本地；仓库含作者个人路径约定，装后需改成自己的目录",
       "license": "未声明",
-      "updated_at": "2026-12-11T18:08:44Z"
+      "updated_at": "2026-12-11T18:08:44Z",
+      "created_at": "2026-06-28T07:48:53Z"
     },
     {
       "id": "superpowers-verification",
@@ -1697,14 +1796,15 @@
       "category": "开发编程",
       "repo": "obra/superpowers",
       "url": "https://github.com/obra/superpowers",
-      "stars": 338975,
+      "stars": 338981,
       "stars_verified_at": "2026-12-16",
       "install": "npx skills add obra/superpowers --skill verification-before-completion",
       "badge": "verified",
       "type": "skill",
       "safety": "A：成熟的智能体技能框架仓，超高星、纯技能文档",
       "license": "MIT",
-      "updated_at": "2026-12-16"
+      "updated_at": "2026-12-16",
+      "created_at": "2025-10-09T19:45:18Z"
     }
   ]
 }
