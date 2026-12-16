@@ -1,9 +1,9 @@
 {
   "meta": {
     "site": "能市 NengShi",
-    "description": "静态精选站种子数据：全领域 Agent Skills 与相关工具，star 于 2026-12-16 经 GitHub API 核验",
+    "description": "静态精选站：全领域 Agent Skills 与相关工具，star 于 2026-12-16 经 GitHub API 核验",
     "verified_at": "2026-12-16",
-    "count": 42
+    "count": 100
   },
   "skills": [
     {
@@ -20,7 +20,8 @@
       "badge": "tested",
       "type": "skill",
       "safety": "A：自有实测，纯 SKILL.md 文档、无脚本无依赖",
-      "license": "未标注"
+      "license": "未标注",
+      "updated_at": "2026-12-16"
     },
     {
       "id": "wealth-freedom-coach",
@@ -36,7 +37,8 @@
       "badge": "tested",
       "type": "skill",
       "safety": "A：自有实测，纯 SKILL.md 文档、无脚本无依赖",
-      "license": "未标注"
+      "license": "未标注",
+      "updated_at": "2026-12-16"
     },
     {
       "id": "personal-notes",
@@ -52,7 +54,8 @@
       "badge": "tested",
       "type": "skill",
       "safety": "A：自有实测，纯 SKILL.md 文档、无脚本无依赖",
-      "license": "未标注"
+      "license": "未标注",
+      "updated_at": "2026-12-16"
     },
     {
       "id": "dashboard-builder",
@@ -68,7 +71,8 @@
       "badge": "tested",
       "type": "skill",
       "safety": "A：自有实测，纯 SKILL.md 文档、无脚本无依赖",
-      "license": "未标注"
+      "license": "未标注",
+      "updated_at": "2026-12-16"
     },
     {
       "id": "github-maintainer",
@@ -84,7 +88,8 @@
       "badge": "tested",
       "type": "skill",
       "safety": "B：自有实测纯文档，但会驱动智能体执行推送等写操作，需保留人工拍板项",
-      "license": "未标注"
+      "license": "未标注",
+      "updated_at": "2026-12-16"
     },
     {
       "id": "mirror-consistency-check",
@@ -100,7 +105,8 @@
       "badge": "tested",
       "type": "skill",
       "safety": "A：自有实测，纯 SKILL.md 文档、无脚本无依赖",
-      "license": "未标注"
+      "license": "未标注",
+      "updated_at": "2026-12-16"
     },
     {
       "id": "x-post-verification",
@@ -116,7 +122,8 @@
       "badge": "tested",
       "type": "skill",
       "safety": "A：自有实测，纯 SKILL.md 文档、无脚本无依赖",
-      "license": "未标注"
+      "license": "未标注",
+      "updated_at": "2026-12-16"
     },
     {
       "id": "macro-data-watch",
@@ -132,7 +139,8 @@
       "badge": "tested",
       "type": "skill",
       "safety": "B：自有实测纯文档，但依赖外部官方数据源，抓不到时应明说不猜数",
-      "license": "未标注"
+      "license": "未标注",
+      "updated_at": "2026-12-16"
     },
     {
       "id": "find-skills",
@@ -148,7 +156,8 @@
       "badge": "verified",
       "type": "skill",
       "safety": "A：Vercel 官方仓，高星且为 skills CLI 本体仓库",
-      "license": "MIT"
+      "license": "MIT",
+      "updated_at": "2026-12-16"
     },
     {
       "id": "frontend-design",
@@ -164,7 +173,8 @@
       "badge": "verified",
       "type": "skill",
       "safety": "A：Anthropic 官方仓，超高星",
-      "license": "未标注"
+      "license": "未标注",
+      "updated_at": "2026-12-16"
     },
     {
       "id": "pdf",
@@ -180,7 +190,8 @@
       "badge": "verified",
       "type": "skill",
       "safety": "B：Anthropic 官方仓，但含处理本地文件的脚本，运行前留意文件范围",
-      "license": "未标注"
+      "license": "未标注",
+      "updated_at": "2026-12-16"
     },
     {
       "id": "xlsx",
@@ -196,7 +207,8 @@
       "badge": "verified",
       "type": "skill",
       "safety": "B：Anthropic 官方仓，但含处理本地文件的脚本，运行前留意文件范围",
-      "license": "未标注"
+      "license": "未标注",
+      "updated_at": "2026-12-16"
     },
     {
       "id": "pptx",
@@ -212,7 +224,8 @@
       "badge": "verified",
       "type": "skill",
       "safety": "B：Anthropic 官方仓，但含处理本地文件的脚本，运行前留意文件范围",
-      "license": "未标注"
+      "license": "未标注",
+      "updated_at": "2026-12-16"
     },
     {
       "id": "design-md",
@@ -228,7 +241,8 @@
       "badge": "verified",
       "type": "tool",
       "safety": "A：Google Labs 官方仓，高星规范项目",
-      "license": "Apache-2.0"
+      "license": "Apache-2.0",
+      "updated_at": "2026-12-16"
     },
     {
       "id": "stitch-skills",
@@ -244,7 +258,8 @@
       "badge": "verified",
       "type": "skill",
       "safety": "A：Google Labs 官方仓，遵循 Agent Skills 开放标准",
-      "license": "Apache-2.0"
+      "license": "Apache-2.0",
+      "updated_at": "2026-12-16"
     },
     {
       "id": "modern-web-guidance",
@@ -260,7 +275,8 @@
       "badge": "verified",
       "type": "skill",
       "safety": "A：Google Chrome 官方仓，高星",
-      "license": "Apache-2.0"
+      "license": "Apache-2.0",
+      "updated_at": "2026-12-16"
     },
     {
       "id": "chrome-devtools-mcp",
@@ -276,7 +292,8 @@
       "badge": "verified",
       "type": "tool",
       "safety": "A：Chrome DevTools 官方仓，高星；MCP 会驱动真实浏览器，接入时留意权限",
-      "license": "BSD-3-Clause"
+      "license": "BSD-3-Clause",
+      "updated_at": "2026-12-16"
     },
     {
       "id": "mattpocock-tdd",
@@ -292,7 +309,8 @@
       "badge": "verified",
       "type": "skill",
       "safety": "A：作者公开的个人技能仓，超高星、纯技能文档为主",
-      "license": "MIT"
+      "license": "MIT",
+      "updated_at": "2026-12-16"
     },
     {
       "id": "mattpocock-grill-me",
@@ -308,7 +326,8 @@
       "badge": "verified",
       "type": "skill",
       "safety": "A：作者公开的个人技能仓，超高星、纯技能文档为主",
-      "license": "MIT"
+      "license": "MIT",
+      "updated_at": "2026-12-16"
     },
     {
       "id": "superpowers-brainstorming",
@@ -324,7 +343,8 @@
       "badge": "verified",
       "type": "skill",
       "safety": "A：成熟的智能体技能框架仓，超高星",
-      "license": "MIT"
+      "license": "MIT",
+      "updated_at": "2026-12-16"
     },
     {
       "id": "scrapling",
@@ -340,7 +360,8 @@
       "badge": "verified",
       "type": "tool",
       "safety": "B：高星开源框架，但抓取类工具须遵守目标站规则与频率限制",
-      "license": "BSD-3-Clause"
+      "license": "BSD-3-Clause",
+      "updated_at": "2026-12-16"
     },
     {
       "id": "last30days",
@@ -356,7 +377,8 @@
       "badge": "verified",
       "type": "skill",
       "safety": "B：高星 skill，但会访问多个外部平台，部分来源需自备密钥",
-      "license": "MIT"
+      "license": "MIT",
+      "updated_at": "2026-12-16"
     },
     {
       "id": "nuwa-skill",
@@ -372,7 +394,8 @@
       "badge": "verified",
       "type": "skill",
       "safety": "B：高星中文 skill，蒸馏结论属推断、不能当本人原话",
-      "license": "MIT"
+      "license": "MIT",
+      "updated_at": "2026-12-16"
     },
     {
       "id": "mem0",
@@ -388,7 +411,8 @@
       "badge": "verified",
       "type": "tool",
       "safety": "B：高星开源项目，但记忆会存用户数据，部署时先想清存储与隐私",
-      "license": "Apache-2.0"
+      "license": "Apache-2.0",
+      "updated_at": "2026-12-16"
     },
     {
       "id": "agent-reach",
@@ -404,7 +428,8 @@
       "badge": "verified",
       "type": "tool",
       "safety": "B：超高星，但读搜第三方平台须留意各平台条款与账号风险",
-      "license": "MIT"
+      "license": "MIT",
+      "updated_at": "2026-12-16"
     },
     {
       "id": "moneyprinterturbo",
@@ -420,7 +445,8 @@
       "badge": "verified",
       "type": "tool",
       "safety": "B：超高星开源工具，但生成内容与素材版权需自行把关",
-      "license": "MIT"
+      "license": "MIT",
+      "updated_at": "2026-12-16"
     },
     {
       "id": "gemini-api-cli",
@@ -436,7 +462,8 @@
       "badge": "verified",
       "type": "tool",
       "safety": "B：Google 官方仓，但仍为 beta 且多模态命令需付费 API Key",
-      "license": "Apache-2.0"
+      "license": "Apache-2.0",
+      "updated_at": "2026-12-16"
     },
     {
       "id": "hithink-financial-api",
@@ -452,7 +479,8 @@
       "badge": "verified",
       "type": "skill",
       "safety": "B：同花顺官方仓，但需申请 API Key 并绑定账号",
-      "license": "MIT"
+      "license": "MIT",
+      "updated_at": "2026-12-16"
     },
     {
       "id": "a-stock-data",
@@ -468,7 +496,8 @@
       "badge": "verified",
       "type": "skill",
       "safety": "C：高星个人开源，但多为非官方抓取，有限流封 IP 风险",
-      "license": "Apache-2.0"
+      "license": "Apache-2.0",
+      "updated_at": "2026-12-16"
     },
     {
       "id": "cn-market-data",
@@ -484,7 +513,8 @@
       "badge": "verified",
       "type": "tool",
       "safety": "C：星标低且为非官方接口聚合，有限流封 IP 与口径不一致风险",
-      "license": "MIT"
+      "license": "MIT",
+      "updated_at": "2026-12-16"
     },
     {
       "id": "ecom-details-image",
@@ -500,7 +530,8 @@
       "badge": "verified",
       "type": "skill",
       "safety": "C：中文场景真实仓库但星标不高，仓库未标注许可证",
-      "license": "未标注"
+      "license": "未标注",
+      "updated_at": "2026-12-16"
     },
     {
       "id": "ecommerce-visual-copywriting",
@@ -516,7 +547,8 @@
       "badge": "verified",
       "type": "skill",
       "safety": "C：中文场景真实仓库但星标不高，使用前先小样验证效果",
-      "license": "MIT"
+      "license": "MIT",
+      "updated_at": "2026-12-16"
     },
     {
       "id": "superpowers-zh-code-review",
@@ -532,7 +564,8 @@
       "badge": "verified",
       "type": "skill",
       "safety": "B：中文社区维护的高星技能集，非原作者官方仓",
-      "license": "MIT"
+      "license": "MIT",
+      "updated_at": "2026-12-16"
     },
     {
       "id": "chinese-novelist",
@@ -548,7 +581,8 @@
       "badge": "verified",
       "type": "skill",
       "safety": "B：高星中文 skill，生成内容版权与平台规则自行把关",
-      "license": "MIT"
+      "license": "MIT",
+      "updated_at": "2026-12-16"
     },
     {
       "id": "guizang-social-card",
@@ -564,7 +598,8 @@
       "badge": "verified",
       "type": "skill",
       "safety": "B：高星中文 skill，许可证为 AGPL-3.0、商用前先看条款",
-      "license": "AGPL-3.0"
+      "license": "AGPL-3.0",
+      "updated_at": "2026-12-16"
     },
     {
       "id": "uzi-skill",
@@ -580,7 +615,8 @@
       "badge": "verified",
       "type": "skill",
       "safety": "C：高星中文 skill，但属投资分析工具，结论不能当投资建议",
-      "license": "MIT"
+      "license": "MIT",
+      "updated_at": "2026-12-16"
     },
     {
       "id": "obsidian-skills",
@@ -596,7 +632,8 @@
       "badge": "verified",
       "type": "skill",
       "safety": "A：Obsidian 核心成员维护，高星",
-      "license": "MIT"
+      "license": "MIT",
+      "updated_at": "2026-12-16"
     },
     {
       "id": "gemini-skills",
@@ -612,7 +649,8 @@
       "badge": "verified",
       "type": "skill",
       "safety": "A：Google Gemini 官方仓",
-      "license": "Apache-2.0"
+      "license": "Apache-2.0",
+      "updated_at": "2026-12-16"
     },
     {
       "id": "cloudflare-skills",
@@ -628,7 +666,8 @@
       "badge": "verified",
       "type": "skill",
       "safety": "A：Cloudflare 官方仓",
-      "license": "Apache-2.0"
+      "license": "Apache-2.0",
+      "updated_at": "2026-12-16"
     },
     {
       "id": "openai-skills",
@@ -644,7 +683,8 @@
       "badge": "verified",
       "type": "skill",
       "safety": "B：OpenAI 官方仓，但仓库未标注根许可证",
-      "license": "未标注"
+      "license": "未标注",
+      "updated_at": "2026-12-16"
     },
     {
       "id": "huggingface-skills",
@@ -660,7 +700,8 @@
       "badge": "verified",
       "type": "skill",
       "safety": "A：Hugging Face 官方仓",
-      "license": "Apache-2.0"
+      "license": "Apache-2.0",
+      "updated_at": "2026-12-16"
     },
     {
       "id": "awesome-claude-skills",
@@ -676,7 +717,994 @@
       "badge": "verified",
       "type": "tool",
       "safety": "B：超高星清单仓，但清单内第三方条目质量参差、需逐个核验",
-      "license": "未标注"
+      "license": "未标注",
+      "updated_at": "2026-12-16"
+    },
+    {
+      "id": "webapp-testing",
+      "name_zh": "Web应用测试",
+      "name_en": "Webapp Testing",
+      "tagline_zh": "用Playwright实测本地Web应用、抓截图与日志定位问题",
+      "category": "开发编程",
+      "repo": "anthropics/skills",
+      "url": "https://github.com/anthropics/skills",
+      "stars": 208608,
+      "stars_verified_at": "2026-12-16",
+      "install": "npx skills add anthropics/skills --skill webapp-testing",
+      "badge": "verified",
+      "type": "skill",
+      "safety": "B：会在本地起服务并运行Playwright脚本",
+      "license": "Apache-2.0",
+      "updated_at": "2026-12-04"
+    },
+    {
+      "id": "superpowers-systematic-debugging",
+      "name_zh": "系统化调试",
+      "name_en": "Systematic Debugging",
+      "tagline_zh": "先找根因再动手修的四阶段调试流程",
+      "category": "开发编程",
+      "repo": "obra/superpowers",
+      "url": "https://github.com/obra/superpowers",
+      "stars": 338975,
+      "stars_verified_at": "2026-12-16",
+      "install": "npx skills add obra/superpowers --skill systematic-debugging",
+      "badge": "verified",
+      "type": "skill",
+      "safety": "A：纯流程指导，无脚本与凭据",
+      "license": "MIT",
+      "updated_at": "2026-12-15"
+    },
+    {
+      "id": "superpowers-writing-plans",
+      "name_zh": "编写实施计划",
+      "name_en": "Writing Plans",
+      "tagline_zh": "把需求拆成可逐步执行的细粒度实施计划",
+      "category": "开发编程",
+      "repo": "obra/superpowers",
+      "url": "https://github.com/obra/superpowers",
+      "stars": 338975,
+      "stars_verified_at": "2026-12-16",
+      "install": "npx skills add obra/superpowers --skill writing-plans",
+      "badge": "verified",
+      "type": "skill",
+      "safety": "A：只产出计划文档",
+      "license": "MIT",
+      "updated_at": "2026-12-15"
+    },
+    {
+      "id": "improve-codebase-architecture",
+      "name_zh": "代码库架构改善",
+      "name_en": "Improve Codebase Architecture",
+      "tagline_zh": "扫描代码库找深模块机会并给出重构建议",
+      "category": "开发编程",
+      "repo": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "stars": 349096,
+      "stars_verified_at": "2026-12-16",
+      "install": "npx skills add mattpocock/skills --skill improve-codebase-architecture",
+      "badge": "verified",
+      "type": "skill",
+      "safety": "A：以只读分析与建议为主",
+      "license": "MIT",
+      "updated_at": "2026-12-16"
+    },
+    {
+      "id": "vercel-react-best-practices",
+      "name_zh": "React最佳实践",
+      "name_en": "React Best Practices",
+      "tagline_zh": "Vercel官方React/Next.js性能优化规则集",
+      "category": "开发编程",
+      "repo": "vercel-labs/agent-skills",
+      "url": "https://github.com/vercel-labs/agent-skills",
+      "stars": 35996,
+      "stars_verified_at": "2026-12-16",
+      "install": "npx skills add vercel-labs/agent-skills --skill react-best-practices",
+      "badge": "verified",
+      "type": "skill",
+      "safety": "A：规则集指导，不执行外部请求",
+      "license": "未声明",
+      "updated_at": "2026-12-11"
+    },
+    {
+      "id": "gh-fix-ci",
+      "name_zh": "修复GitHub CI",
+      "name_en": "GH Fix CI",
+      "tagline_zh": "定位GitHub Actions失败原因并修复后推送",
+      "category": "开发编程",
+      "repo": "openai/skills",
+      "url": "https://github.com/openai/skills",
+      "stars": 30338,
+      "stars_verified_at": "2026-12-16",
+      "install": "npx skills add openai/skills --skill gh-fix-ci",
+      "badge": "verified",
+      "type": "skill",
+      "safety": "B：需gh权限读CI日志并改代码推送",
+      "license": "Apache-2.0",
+      "updated_at": "2026-10-28"
+    },
+    {
+      "id": "gemini-api-dev",
+      "name_zh": "Gemini API开发",
+      "name_en": "Gemini API Dev",
+      "tagline_zh": "Google官方Gemini API接入与开发指导",
+      "category": "开发编程",
+      "repo": "google-gemini/gemini-skills",
+      "url": "https://github.com/google-gemini/gemini-skills",
+      "stars": 5366,
+      "stars_verified_at": "2026-12-16",
+      "install": "npx skills add google-gemini/gemini-skills --skill gemini-api-dev",
+      "badge": "verified",
+      "type": "skill",
+      "safety": "B：调用Gemini API需自备密钥",
+      "license": "Apache-2.0",
+      "updated_at": "2026-12-16"
+    },
+    {
+      "id": "playwright-skill",
+      "name_zh": "Playwright浏览器自动化",
+      "name_en": "Playwright",
+      "tagline_zh": "用Playwright驱动真实浏览器做测试与网页操作",
+      "category": "开发编程",
+      "repo": "openai/skills",
+      "url": "https://github.com/openai/skills",
+      "stars": 30338,
+      "stars_verified_at": "2026-12-16",
+      "install": "npx skills add openai/skills --skill playwright",
+      "badge": "verified",
+      "type": "skill",
+      "safety": "B：会启动浏览器并执行网页操作",
+      "license": "Apache-2.0",
+      "updated_at": "2026-10-28"
+    },
+    {
+      "id": "mcp-builder",
+      "name_zh": "MCP服务器构建",
+      "name_en": "MCP Builder",
+      "tagline_zh": "从零构建高质量MCP服务器的官方指南与脚手架",
+      "category": "智能体工具",
+      "repo": "anthropics/skills",
+      "url": "https://github.com/anthropics/skills",
+      "stars": 208608,
+      "stars_verified_at": "2026-12-16",
+      "install": "npx skills add anthropics/skills --skill mcp-builder",
+      "badge": "verified",
+      "type": "skill",
+      "safety": "B：生成代码并安装依赖运行",
+      "license": "Apache-2.0",
+      "updated_at": "2026-12-04"
+    },
+    {
+      "id": "skill-creator",
+      "name_zh": "技能创建器",
+      "name_en": "Skill Creator",
+      "tagline_zh": "创建、评测并迭代优化Agent Skill",
+      "category": "智能体工具",
+      "repo": "anthropics/skills",
+      "url": "https://github.com/anthropics/skills",
+      "stars": 208608,
+      "stars_verified_at": "2026-12-16",
+      "install": "npx skills add anthropics/skills --skill skill-creator",
+      "badge": "verified",
+      "type": "skill",
+      "safety": "B：写文件并运行评测脚本",
+      "license": "Apache-2.0",
+      "updated_at": "2026-12-04"
+    },
+    {
+      "id": "superpowers-subagent-driven-development",
+      "name_zh": "子智能体驱动开发",
+      "name_en": "Subagent-Driven Development",
+      "tagline_zh": "把计划拆给多个子智能体并行执行并逐项审查",
+      "category": "智能体工具",
+      "repo": "obra/superpowers",
+      "url": "https://github.com/obra/superpowers",
+      "stars": 338975,
+      "stars_verified_at": "2026-12-16",
+      "install": "npx skills add obra/superpowers --skill subagent-driven-development",
+      "badge": "verified",
+      "type": "skill",
+      "safety": "B：调度子智能体改代码，需审查其产出",
+      "license": "MIT",
+      "updated_at": "2026-12-15"
+    },
+    {
+      "id": "mattpocock-handoff",
+      "name_zh": "会话交接",
+      "name_en": "Handoff",
+      "tagline_zh": "把当前会话压缩成交接文档供新会话接续",
+      "category": "智能体工具",
+      "repo": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "stars": 349096,
+      "stars_verified_at": "2026-12-16",
+      "install": "npx skills add mattpocock/skills --skill handoff",
+      "badge": "verified",
+      "type": "skill",
+      "safety": "A：只生成交接文档",
+      "license": "MIT",
+      "updated_at": "2026-12-16"
+    },
+    {
+      "id": "github-mcp-server",
+      "name_zh": "GitHub MCP服务器",
+      "name_en": "GitHub MCP Server",
+      "tagline_zh": "GitHub官方MCP：让智能体读写仓库、Issue与PR",
+      "category": "智能体工具",
+      "repo": "github/github-mcp-server",
+      "url": "https://github.com/github/github-mcp-server",
+      "stars": 35314,
+      "stars_verified_at": "2026-12-16",
+      "install": "docker run -i --rm -e GITHUB_PERSONAL_ACCESS_TOKEN ghcr.io/github/github-mcp-server",
+      "badge": "verified",
+      "type": "tool",
+      "safety": "C：需GitHub令牌，权限范围大须最小授权",
+      "license": "MIT",
+      "updated_at": "2026-12-15"
+    },
+    {
+      "id": "playwright-mcp",
+      "name_zh": "Playwright MCP",
+      "name_en": "Playwright MCP",
+      "tagline_zh": "微软官方MCP：用无障碍树驱动浏览器供智能体操作",
+      "category": "智能体工具",
+      "repo": "microsoft/playwright-mcp",
+      "url": "https://github.com/microsoft/playwright-mcp",
+      "stars": 41120,
+      "stars_verified_at": "2026-12-16",
+      "install": "npx @playwright/mcp@latest",
+      "badge": "verified",
+      "type": "tool",
+      "safety": "B：可控制浏览器访问网页并提交表单",
+      "license": "Apache-2.0",
+      "updated_at": "2026-12-15"
+    },
+    {
+      "id": "context7",
+      "name_zh": "Context7文档检索",
+      "name_en": "Context7",
+      "tagline_zh": "给智能体喂最新版库文档，避免用过期API",
+      "category": "智能体工具",
+      "repo": "upstash/context7",
+      "url": "https://github.com/upstash/context7",
+      "stars": 66500,
+      "stars_verified_at": "2026-12-16",
+      "install": "npx -y @upstash/context7-mcp",
+      "badge": "verified",
+      "type": "tool",
+      "safety": "B：联网查询文档服务，可选API密钥",
+      "license": "MIT",
+      "updated_at": "2026-12-16"
+    },
+    {
+      "id": "jupyter-notebook",
+      "name_zh": "Jupyter笔记本",
+      "name_en": "Jupyter Notebook",
+      "tagline_zh": "创建与编辑Jupyter笔记本做数据探索与实验",
+      "category": "数据分析",
+      "repo": "openai/skills",
+      "url": "https://github.com/openai/skills",
+      "stars": 30338,
+      "stars_verified_at": "2026-12-16",
+      "install": "npx skills add openai/skills --skill jupyter-notebook",
+      "badge": "verified",
+      "type": "skill",
+      "safety": "B：笔记本会执行本地代码",
+      "license": "Apache-2.0",
+      "updated_at": "2026-10-28"
+    },
+    {
+      "id": "azure-kusto",
+      "name_zh": "Azure数据探索KQL",
+      "name_en": "Azure Kusto",
+      "tagline_zh": "用KQL查询Azure Data Explorer并分析日志数据",
+      "category": "数据分析",
+      "repo": "microsoft/azure-skills",
+      "url": "https://github.com/microsoft/azure-skills",
+      "stars": 1716,
+      "stars_verified_at": "2026-12-16",
+      "install": "npx skills add microsoft/azure-skills --skill azure-kusto",
+      "badge": "verified",
+      "type": "skill",
+      "safety": "B：需Azure凭据访问数据集群",
+      "license": "MIT",
+      "updated_at": "2026-12-16"
+    },
+    {
+      "id": "datasette",
+      "name_zh": "Datasette数据探索",
+      "name_en": "Datasette",
+      "tagline_zh": "把SQLite数据变成可探索可发布的网站与API",
+      "category": "数据分析",
+      "repo": "simonw/datasette",
+      "url": "https://github.com/simonw/datasette",
+      "stars": 11820,
+      "stars_verified_at": "2026-12-16",
+      "install": "pip install datasette",
+      "badge": "verified",
+      "type": "tool",
+      "safety": "B：本地起服务，公开部署时注意数据暴露",
+      "license": "Apache-2.0",
+      "updated_at": "2026-12-16"
+    },
+    {
+      "id": "duckdb",
+      "name_zh": "DuckDB分析数据库",
+      "name_en": "DuckDB",
+      "tagline_zh": "嵌入式OLAP数据库，直接SQL分析CSV/Parquet",
+      "category": "数据分析",
+      "repo": "duckdb/duckdb",
+      "url": "https://github.com/duckdb/duckdb",
+      "stars": 44018,
+      "stars_verified_at": "2026-12-16",
+      "install": "pip install duckdb",
+      "badge": "verified",
+      "type": "tool",
+      "safety": "A：本地运行，无需凭据与联网",
+      "license": "MIT",
+      "updated_at": "2026-12-16"
+    },
+    {
+      "id": "apache-superset",
+      "name_zh": "Apache Superset数据可视化",
+      "name_en": "Apache Superset",
+      "tagline_zh": "开源BI平台：数据探索、图表与仪表盘",
+      "category": "数据分析",
+      "repo": "apache/superset",
+      "url": "https://github.com/apache/superset",
+      "stars": 75966,
+      "stars_verified_at": "2026-12-16",
+      "install": "pip install apache-superset",
+      "badge": "verified",
+      "type": "tool",
+      "safety": "B：部署较重，需配置数据库连接凭据",
+      "license": "Apache-2.0",
+      "updated_at": "2026-12-16"
+    },
+    {
+      "id": "canvas-design",
+      "name_zh": "画布视觉设计",
+      "name_en": "Canvas Design",
+      "tagline_zh": "用设计哲学做海报与静态视觉，输出 PNG/PDF",
+      "category": "设计创意",
+      "repo": "anthropics/skills",
+      "url": "https://github.com/anthropics/skills",
+      "stars": 208608,
+      "stars_verified_at": "2026-12-16",
+      "install": "npx skills add anthropics/skills --skill canvas-design",
+      "badge": "verified",
+      "type": "skill",
+      "safety": "A：Anthropic官方skill，本地生成图片/PDF，无需账号凭证",
+      "license": "Apache-2.0",
+      "updated_at": "2026-12-16T13:42:37Z"
+    },
+    {
+      "id": "algorithmic-art",
+      "name_zh": "算法生成艺术",
+      "name_en": "Algorithmic Art",
+      "tagline_zh": "p5.js 种子随机生成艺术，可调参数探索",
+      "category": "设计创意",
+      "repo": "anthropics/skills",
+      "url": "https://github.com/anthropics/skills",
+      "stars": 208608,
+      "stars_verified_at": "2026-12-16",
+      "install": "npx skills add anthropics/skills --skill algorithmic-art",
+      "badge": "verified",
+      "type": "skill",
+      "safety": "A：Anthropic官方skill，本地运行 p5.js 代码生成",
+      "license": "Apache-2.0",
+      "updated_at": "2026-12-16T13:42:37Z"
+    },
+    {
+      "id": "theme-factory",
+      "name_zh": "主题工厂",
+      "name_en": "Theme Factory",
+      "tagline_zh": "10套预置配色字体主题一键套到幻灯片/文档/网页",
+      "category": "设计创意",
+      "repo": "anthropics/skills",
+      "url": "https://github.com/anthropics/skills",
+      "stars": 208608,
+      "stars_verified_at": "2026-12-16",
+      "install": "npx skills add anthropics/skills --skill theme-factory",
+      "badge": "verified",
+      "type": "skill",
+      "safety": "A：Anthropic官方skill，纯样式指令与主题文件",
+      "license": "Apache-2.0",
+      "updated_at": "2026-12-16T13:42:37Z"
+    },
+    {
+      "id": "brand-guidelines",
+      "name_zh": "品牌视觉规范",
+      "name_en": "Brand Guidelines",
+      "tagline_zh": "把品牌色与字体规范套用到各类产物（以Anthropic品牌为范本）",
+      "category": "设计创意",
+      "repo": "anthropics/skills",
+      "url": "https://github.com/anthropics/skills",
+      "stars": 208608,
+      "stars_verified_at": "2026-12-16",
+      "install": "npx skills add anthropics/skills --skill brand-guidelines",
+      "badge": "verified",
+      "type": "skill",
+      "safety": "A：Anthropic官方skill，纯规范指令；注意默认是Anthropic自家品牌需替换",
+      "license": "Apache-2.0",
+      "updated_at": "2026-12-16T13:42:37Z"
+    },
+    {
+      "id": "slack-gif-creator",
+      "name_zh": "Slack动图制作",
+      "name_en": "Slack GIF Creator",
+      "tagline_zh": "做符合Slack尺寸约束的动画GIF，带校验工具",
+      "category": "设计创意",
+      "repo": "anthropics/skills",
+      "url": "https://github.com/anthropics/skills",
+      "stars": 208608,
+      "stars_verified_at": "2026-12-16",
+      "install": "npx skills add anthropics/skills --skill slack-gif-creator",
+      "badge": "verified",
+      "type": "skill",
+      "safety": "A：Anthropic官方skill，本地生成GIF",
+      "license": "Apache-2.0",
+      "updated_at": "2026-12-16T13:42:37Z"
+    },
+    {
+      "id": "web-artifacts-builder",
+      "name_zh": "网页小应用构建",
+      "name_en": "Web Artifacts Builder",
+      "tagline_zh": "用React+Tailwind+shadcn做多组件HTML小应用",
+      "category": "设计创意",
+      "repo": "anthropics/skills",
+      "url": "https://github.com/anthropics/skills",
+      "stars": 208608,
+      "stars_verified_at": "2026-12-16",
+      "install": "npx skills add anthropics/skills --skill web-artifacts-builder",
+      "badge": "verified",
+      "type": "skill",
+      "safety": "B：Anthropic官方skill，但会安装前端依赖并运行构建脚本",
+      "license": "Apache-2.0",
+      "updated_at": "2026-12-16T13:42:37Z"
+    },
+    {
+      "id": "baoyu-cover-image",
+      "name_zh": "宝玉封面图",
+      "name_en": "Baoyu Cover Image",
+      "tagline_zh": "五维定制文章封面：类型×配色×渲染×文字×氛围",
+      "category": "设计创意",
+      "repo": "JimLiu/baoyu-skills",
+      "url": "https://github.com/JimLiu/baoyu-skills",
+      "stars": 28460,
+      "stars_verified_at": "2026-12-16",
+      "install": "npx skills add JimLiu/baoyu-skills --skill baoyu-cover-image",
+      "badge": "verified",
+      "type": "skill",
+      "safety": "B：社区skill，生图需自备图像API Key并可能计费",
+      "license": "MIT",
+      "updated_at": "2026-12-16T13:08:33Z"
+    },
+    {
+      "id": "baoyu-xhs-images",
+      "name_zh": "宝玉小红书图文卡",
+      "name_en": "Baoyu XHS Images",
+      "tagline_zh": "把内容拆成1-10张小红书卡片，12种风格×多版式",
+      "category": "内容创作",
+      "repo": "JimLiu/baoyu-skills",
+      "url": "https://github.com/JimLiu/baoyu-skills",
+      "stars": 28460,
+      "stars_verified_at": "2026-12-16",
+      "install": "npx skills add JimLiu/baoyu-skills --skill baoyu-xhs-images",
+      "badge": "verified",
+      "type": "skill",
+      "safety": "B：社区skill，生图需自备图像API Key并可能计费",
+      "license": "MIT",
+      "updated_at": "2026-12-16T13:08:33Z"
+    },
+    {
+      "id": "baoyu-infographic",
+      "name_zh": "宝玉信息图",
+      "name_en": "Baoyu Infographic",
+      "tagline_zh": "21种版式×22种风格生成专业信息图",
+      "category": "内容创作",
+      "repo": "JimLiu/baoyu-skills",
+      "url": "https://github.com/JimLiu/baoyu-skills",
+      "stars": 28460,
+      "stars_verified_at": "2026-12-16",
+      "install": "npx skills add JimLiu/baoyu-skills --skill baoyu-infographic",
+      "badge": "verified",
+      "type": "skill",
+      "safety": "B：社区skill，生图需自备图像API Key并可能计费",
+      "license": "MIT",
+      "updated_at": "2026-12-16T13:08:33Z"
+    },
+    {
+      "id": "baoyu-translate",
+      "name_zh": "宝玉翻译",
+      "name_en": "Baoyu Translate",
+      "tagline_zh": "快译/标准/精译三档翻译，带术语表与润色审校",
+      "category": "内容创作",
+      "repo": "JimLiu/baoyu-skills",
+      "url": "https://github.com/JimLiu/baoyu-skills",
+      "stars": 28460,
+      "stars_verified_at": "2026-12-16",
+      "install": "npx skills add JimLiu/baoyu-skills --skill baoyu-translate",
+      "badge": "verified",
+      "type": "skill",
+      "safety": "B：社区skill，含脚本处理长文分块；文本会发往所用模型服务",
+      "license": "MIT",
+      "updated_at": "2026-12-16T13:08:33Z"
+    },
+    {
+      "id": "content-pipeline",
+      "name_zh": "多平台内容管线",
+      "name_en": "Content Pipeline",
+      "tagline_zh": "素材→写稿→排版→封面→公众号/小红书/即刻一键分发",
+      "category": "内容创作",
+      "repo": "OrangeViolin/content-pipeline",
+      "url": "https://github.com/OrangeViolin/content-pipeline",
+      "stars": 227,
+      "stars_verified_at": "2026-12-16",
+      "install": "npx skills add OrangeViolin/content-pipeline",
+      "badge": "verified",
+      "type": "skill",
+      "safety": "C：含浏览器CDP自动发布与公众号API密钥配置，发布前须人工审稿、凭证勿外泄",
+      "license": "MIT",
+      "updated_at": "2026-12-09T11:36:46Z"
+    },
+    {
+      "id": "pderr-short-video-skill",
+      "name_zh": "PDERR短视频文案",
+      "name_en": "PDERR Short Video Skill",
+      "tagline_zh": "建模→规划→拆解→执行→审查→复盘六阶段短视频脚本",
+      "category": "内容创作",
+      "repo": "feichanggege/pderr-short-video-skill",
+      "url": "https://github.com/feichanggege/pderr-short-video-skill",
+      "stars": 27,
+      "stars_verified_at": "2026-12-16",
+      "install": "npx skills add feichanggege/pderr-short-video-skill",
+      "badge": "verified",
+      "type": "skill",
+      "safety": "B：社区skill以文案工作流指令为主，星标较低、许可文件缺失",
+      "license": "未声明（README标注MIT，API未识别LICENSE）",
+      "updated_at": "2026-12-10T12:38:39Z"
+    },
+    {
+      "id": "xhs-writer-skill",
+      "name_zh": "小红书笔记生成器",
+      "name_en": "XHS Writer Skill",
+      "tagline_zh": "主题生成小红书图文卡组或15-90秒短视频分镜脚本",
+      "category": "内容创作",
+      "repo": "JuneYaooo/xhs-writer-skill",
+      "url": "https://github.com/JuneYaooo/xhs-writer-skill",
+      "stars": 236,
+      "stars_verified_at": "2026-12-16",
+      "install": "npx skills add JuneYaooo/xhs-writer-skill",
+      "badge": "verified",
+      "type": "skill",
+      "safety": "B：社区skill含本地脚本，生图依赖gpt-image-2等外部模型",
+      "license": "Apache-2.0",
+      "updated_at": "2026-12-14T23:39:44Z"
+    },
+    {
+      "id": "yishu-claude-skills",
+      "name_zh": "中文办公技能集",
+      "name_en": "YiShu Claude Skills",
+      "tagline_zh": "会记成报/日报成稿/公众号写作排版发布等中文原生skill集",
+      "category": "内容创作",
+      "repo": "YiShu5/claude-skills",
+      "url": "https://github.com/YiShu5/claude-skills",
+      "stars": 112,
+      "stars_verified_at": "2026-12-16",
+      "install": "npx skills add YiShu5/claude-skills",
+      "badge": "verified",
+      "type": "skill",
+      "safety": "B：社区skill集，公众号发布类子skill需平台凭证，装前逐个审SKILL.md",
+      "license": "MIT",
+      "updated_at": "2026-12-06T13:08:16Z"
+    },
+    {
+      "id": "docx",
+      "name_zh": "Word文档处理",
+      "name_en": "DOCX",
+      "tagline_zh": "创建/读取/编辑Word，含修订、批注、图片与查找替换",
+      "category": "办公效率",
+      "repo": "anthropics/skills",
+      "url": "https://github.com/anthropics/skills",
+      "stars": 208608,
+      "stars_verified_at": "2026-12-16",
+      "install": "npx skills add anthropics/skills --skill docx",
+      "badge": "verified",
+      "type": "skill",
+      "safety": "B：Anthropic官方skill，含本地脚本处理文档文件",
+      "license": "Apache-2.0",
+      "updated_at": "2026-12-16T13:42:37Z"
+    },
+    {
+      "id": "doc-coauthoring",
+      "name_zh": "文档共创",
+      "name_en": "Doc Coauthoring",
+      "tagline_zh": "分步陪写文档/提案/方案，从提纲到成稿",
+      "category": "办公效率",
+      "repo": "anthropics/skills",
+      "url": "https://github.com/anthropics/skills",
+      "stars": 208608,
+      "stars_verified_at": "2026-12-16",
+      "install": "npx skills add anthropics/skills --skill doc-coauthoring",
+      "badge": "verified",
+      "type": "skill",
+      "safety": "A：Anthropic官方skill，纯写作流程指令",
+      "license": "未声明（skill目录无LICENSE.txt）",
+      "updated_at": "2026-12-16T13:42:37Z"
+    },
+    {
+      "id": "internal-comms",
+      "name_zh": "内部沟通文稿",
+      "name_en": "Internal Comms",
+      "tagline_zh": "状态报告/周报/通讯/团队通知等内部文稿模板",
+      "category": "办公效率",
+      "repo": "anthropics/skills",
+      "url": "https://github.com/anthropics/skills",
+      "stars": 208608,
+      "stars_verified_at": "2026-12-16",
+      "install": "npx skills add anthropics/skills --skill internal-comms",
+      "badge": "verified",
+      "type": "skill",
+      "safety": "A：Anthropic官方skill，纯文稿格式指令",
+      "license": "Apache-2.0",
+      "updated_at": "2026-12-16T13:42:37Z"
+    },
+    {
+      "id": "chinese-official-writing-skill",
+      "name_zh": "中文公文写作",
+      "name_en": "Chinese Official Writing Skill",
+      "tagline_zh": "请示/报告/通知/纪要起草审校+国标Word排版，去AI味",
+      "category": "办公效率",
+      "repo": "gongyu0918-debug/chinese-official-writing-skill",
+      "url": "https://github.com/gongyu0918-debug/chinese-official-writing-skill",
+      "stars": 107,
+      "stars_verified_at": "2026-12-16",
+      "install": "npx skills add gongyu0918-debug/chinese-official-writing-skill",
+      "badge": "verified",
+      "type": "skill",
+      "safety": "B：社区skill含本地Python排版/核校脚本；涉密材料勿喂公网模型",
+      "license": "MIT",
+      "updated_at": "2026-12-13T05:54:23Z"
+    },
+    {
+      "id": "vexjoy-writing",
+      "name_zh": "英文写作与翻译",
+      "name_en": "VexJoy Writing",
+      "tagline_zh": "九种模式：文风/润色/去AI味/职场沟通/会议纪要/翻译",
+      "category": "办公效率",
+      "repo": "notque/vexjoy-agent",
+      "url": "https://github.com/notque/vexjoy-agent",
+      "stars": 454,
+      "stars_verified_at": "2026-12-16",
+      "install": "npx skills add notque/vexjoy-agent --skill writing",
+      "badge": "verified",
+      "type": "skill",
+      "safety": "B：社区大仓中的单个skill，建议只装writing并审SKILL.md",
+      "license": "MIT",
+      "updated_at": "2026-12-12T02:06:54Z"
+    },
+    {
+      "id": "claude-trading-skills",
+      "name_zh": "美股交易研究技能包",
+      "name_en": "Claude Trading Skills",
+      "tagline_zh": "美股市场广度、筛选、突破计划与复盘的一整套研究流程",
+      "category": "金融财经",
+      "repo": "tradermonty/claude-trading-skills",
+      "url": "https://github.com/tradermonty/claude-trading-skills",
+      "stars": 11009,
+      "stars_verified_at": "2026-12-16",
+      "install": "npx skills add tradermonty/claude-trading-skills",
+      "badge": "verified",
+      "type": "skill-pack",
+      "safety": "C：涉及交易研究与仓位规划，仅供研究、非投资建议，勿据此下单",
+      "license": "MIT",
+      "updated_at": "2026-12-16T03:49:05Z"
+    },
+    {
+      "id": "finance-skills",
+      "name_zh": "金融分析技能集",
+      "name_en": "Finance Skills",
+      "tagline_zh": "估值、财报前瞻/复盘、ETF与行情数据接入的金融技能集",
+      "category": "金融财经",
+      "repo": "himself65/finance-skills",
+      "url": "https://github.com/himself65/finance-skills",
+      "stars": 3691,
+      "stars_verified_at": "2026-12-16",
+      "install": "npx skills add himself65/finance-skills",
+      "badge": "verified",
+      "type": "skill-pack",
+      "safety": "C：涉及估值与交易研究，非投资建议；部分数据源需自备API Key",
+      "license": "MIT",
+      "updated_at": "2026-11-04T06:45:41Z"
+    },
+    {
+      "id": "tushare-skills",
+      "name_zh": "Tushare官方数据技能",
+      "name_en": "Tushare Skills",
+      "tagline_zh": "自然语言转Tushare工作流，查A股、基金与宏观数据",
+      "category": "金融财经",
+      "repo": "waditu-tushare/skills",
+      "url": "https://github.com/waditu-tushare/skills",
+      "stars": 474,
+      "stars_verified_at": "2026-12-16",
+      "install": "npx skills add waditu-tushare/skills",
+      "badge": "verified",
+      "type": "official-skill",
+      "safety": "C：金融数据查询工具，非投资建议；需Tushare账号与积分权限",
+      "license": "未声明",
+      "updated_at": "2026-07-09T00:32:53Z"
+    },
+    {
+      "id": "a-share-skill",
+      "name_zh": "A股分析与模拟交易",
+      "name_en": "A-Share Skill",
+      "tagline_zh": "A股分析、模拟盘与回测的中文技能包",
+      "category": "金融财经",
+      "repo": "shouldnotappearcalm/a-share-skill",
+      "url": "https://github.com/shouldnotappearcalm/a-share-skill",
+      "stars": 265,
+      "stars_verified_at": "2026-12-16",
+      "install": "npx skills add shouldnotappearcalm/a-share-skill",
+      "badge": "verified",
+      "type": "skill-pack",
+      "safety": "C：含模拟交易与策略回测，非投资建议，回测不代表未来收益",
+      "license": "MIT",
+      "updated_at": "2026-10-11T07:56:40Z"
+    },
+    {
+      "id": "a-stock-skills-zicxr",
+      "name_zh": "A股全链路分析技能库",
+      "name_en": "A-Stock Skills",
+      "tagline_zh": "数据采集、技术分析、量化筛选到报告生成的A股技能库",
+      "category": "金融财经",
+      "repo": "ZICXR/A-Stock-Skills",
+      "url": "https://github.com/ZICXR/A-Stock-Skills",
+      "stars": 37,
+      "stars_verified_at": "2026-12-16",
+      "install": "npx skills add ZICXR/A-Stock-Skills",
+      "badge": "verified",
+      "type": "skill-pack",
+      "safety": "C：涉及选股筛选与技术信号，非投资建议；多源抓取注意数据源条款",
+      "license": "MIT",
+      "updated_at": "2026-12-10T08:42:13Z"
+    },
+    {
+      "id": "tushare-finance-skill",
+      "name_zh": "Tushare金融数据技能",
+      "name_en": "Tushare Finance Skill",
+      "tagline_zh": "用Tushare Pro接口查全球市场、宏观指标与个股分析",
+      "category": "金融财经",
+      "repo": "StanleyChanH/Tushare-Finance-Skill-for-Claude-Code",
+      "url": "https://github.com/StanleyChanH/Tushare-Finance-Skill-for-Claude-Code",
+      "stars": 84,
+      "stars_verified_at": "2026-12-16",
+      "install": "npx skills add StanleyChanH/Tushare-Finance-Skill-for-Claude-Code",
+      "badge": "verified",
+      "type": "single-skill",
+      "safety": "C：金融数据与分析工具，非投资建议；需自备Tushare Pro Token",
+      "license": "Apache-2.0",
+      "updated_at": "2026-12-14T17:31:45Z"
+    },
+    {
+      "id": "ecommerce-skills-nexscope",
+      "name_zh": "跨境电商技能全集",
+      "name_en": "eCommerce Skills",
+      "tagline_zh": "Amazon/Shopify/eBay/Etsy/TikTok Shop选品、Listing、定价与广告技能集",
+      "category": "电商运营",
+      "repo": "nexscope-ai/eCommerce-Skills",
+      "url": "https://github.com/nexscope-ai/eCommerce-Skills",
+      "stars": 1714,
+      "stars_verified_at": "2026-12-16",
+      "install": "npx skills add nexscope-ai/eCommerce-Skills -g",
+      "badge": "verified",
+      "type": "skill-pack",
+      "safety": "A：纯Markdown指令、无二进制与Key；不拉实时平台数据，结论需人工核价",
+      "license": "MIT",
+      "updated_at": "2026-12-04T08:12:58Z"
+    },
+    {
+      "id": "agency-agents-zh-ecommerce",
+      "name_zh": "中国电商运营专家",
+      "name_en": "China E-commerce Operator",
+      "tagline_zh": "淘宝/天猫/拼多多/京东/抖音全平台运营、直播与大促专家角色",
+      "category": "电商运营",
+      "repo": "jnMetaCode/agency-agents-zh",
+      "url": "https://github.com/jnMetaCode/agency-agents-zh",
+      "stars": 22761,
+      "stars_verified_at": "2026-12-16",
+      "install": "curl -sfL https://raw.githubusercontent.com/jnMetaCode/agency-agents-zh/main/skills/marketing-marketing-china-ecommerce-operator/SKILL.md -o SKILL.md",
+      "badge": "verified",
+      "type": "role-skill",
+      "safety": "A：纯角色指令文件；平台规则变化快，费率与玩法以商家后台为准",
+      "license": "MIT",
+      "updated_at": "2026-12-02T09:29:47Z"
+    },
+    {
+      "id": "cross-border-ecommerce-skills",
+      "name_zh": "跨境电商58技能库",
+      "name_en": "Cross-Border E-commerce Skills",
+      "tagline_zh": "Amazon运营、SEO/GEO、广告归因、财务与红人营销58个技能，带证据闸",
+      "category": "电商运营",
+      "repo": "noique/cross-border-ecommerce-skills",
+      "url": "https://github.com/noique/cross-border-ecommerce-skills",
+      "stars": 116,
+      "stars_verified_at": "2026-12-16",
+      "install": "npx skills add noique/cross-border-ecommerce-skills",
+      "badge": "verified",
+      "type": "skill-pack",
+      "safety": "B：指令型技能为主；涉及广告与财务决策需人工复核，数据不足时会明说",
+      "license": "NOASSERTION（GitHub未识别）",
+      "updated_at": "2026-08-01T20:16:06Z"
+    },
+    {
+      "id": "ecommerce-full-pipeline",
+      "name_zh": "跨境电商全链路自动化",
+      "name_en": "Ecommerce Full Pipeline",
+      "tagline_zh": "爆品挖掘→1688采集→多平台上架→推广文案→短视频一条龙",
+      "category": "电商运营",
+      "repo": "anbeime/skill",
+      "url": "https://github.com/anbeime/skill",
+      "stars": 10496,
+      "stars_verified_at": "2026-12-16",
+      "install": "npx degit anbeime/skill/skills/ecommerce-full-pipeline/ecommerce-full-pipeline ~/.claude/skills/ecommerce-full-pipeline",
+      "badge": "verified",
+      "type": "single-skill",
+      "safety": "B：含1688/闲鱼采集脚本与登录态使用，注意平台反爬与账号风险，投放文案需人工审核",
+      "license": "NOASSERTION（GitHub未识别）",
+      "updated_at": "2026-12-16T02:10:59Z"
+    },
+    {
+      "id": "shopify-ai-toolkit",
+      "name_zh": "Shopify官方AI工具包",
+      "name_en": "Shopify AI Toolkit",
+      "tagline_zh": "Shopify官方技能：店铺管理、Admin/Storefront API、主题与应用开发",
+      "category": "电商运营",
+      "repo": "Shopify/Shopify-AI-Toolkit",
+      "url": "https://github.com/Shopify/Shopify-AI-Toolkit",
+      "stars": 671,
+      "stars_verified_at": "2026-12-16",
+      "install": "npx skills add Shopify/shopify-ai-toolkit",
+      "badge": "verified",
+      "type": "official-toolkit",
+      "safety": "B：官方出品；可操作真实店铺且默认带使用遥测（可关闭），改店前先确认权限范围",
+      "license": "MIT",
+      "updated_at": "2026-12-11T14:34:16Z"
+    },
+    {
+      "id": "ecommerce-price-tracker",
+      "name_zh": "电商比价监控技能",
+      "name_en": "Ecommerce Price Tracker Skill",
+      "tagline_zh": "只读监控Amazon BuyBox、Shopify目录与1688批发价",
+      "category": "电商运营",
+      "repo": "agentapigate-dev/ecommerce-price-tracker-skill",
+      "url": "https://github.com/agentapigate-dev/ecommerce-price-tracker-skill",
+      "stars": 0,
+      "stars_verified_at": "2026-12-16",
+      "install": "npx skills add agentapigate-dev/ecommerce-price-tracker-skill",
+      "badge": "verified",
+      "type": "single-skill",
+      "safety": "C：依赖第三方付费API与API Key，按次计费；只读设计但需核服务商定价与数据合规",
+      "license": "MIT",
+      "updated_at": "2026-12-09T16:01:27Z"
+    },
+    {
+      "id": "claude-coach",
+      "name_zh": "耐力运动教练",
+      "name_en": "Claude Coach",
+      "tagline_zh": "马拉松/铁三/超耐力周期化训练计划，可接Strava与Garmin恢复数据",
+      "category": "生活成长",
+      "repo": "felixrieseberg/claude-coach",
+      "url": "https://github.com/felixrieseberg/claude-coach",
+      "stars": 261,
+      "stars_verified_at": "2026-12-16",
+      "install": "npx skills add felixrieseberg/claude-coach",
+      "badge": "verified",
+      "type": "single-skill",
+      "safety": "B：涉及健康训练建议，不替代医疗意见；接Strava/Garmin需授权个人运动数据",
+      "license": "MIT",
+      "updated_at": "2026-10-05T15:32:17Z"
+    },
+    {
+      "id": "travel-planner-mvp",
+      "name_zh": "真实数据旅行规划",
+      "name_en": "Travel Planner MVP",
+      "tagline_zh": "用地图与12306真实数据验路线、算预算的旅行规划技能",
+      "category": "生活成长",
+      "repo": "tanweiping1012-source/travel-planner",
+      "url": "https://github.com/tanweiping1012-source/travel-planner",
+      "stars": 8,
+      "stars_verified_at": "2026-12-16",
+      "install": "npx skills add tanweiping1012-source/travel-planner",
+      "badge": "verified",
+      "type": "single-skill",
+      "safety": "B：需高德Key与12306 MCP配置；只规划不购票，票价余票以官方为准",
+      "license": "MIT",
+      "updated_at": "2026-08-19T11:28:14Z"
+    },
+    {
+      "id": "li-xiaolai-skill",
+      "name_zh": "李笑来长期主义教练",
+      "name_en": "Li Xiaolai Long-Termism Skill",
+      "tagline_zh": "注意力管理、能力复利、财富自由与投资纪律的中文思维教练",
+      "category": "生活成长",
+      "repo": "CaseyCACA/li-xiaolai-skill",
+      "url": "https://github.com/CaseyCACA/li-xiaolai-skill",
+      "stars": 1,
+      "stars_verified_at": "2026-12-16",
+      "install": "npx skills add CaseyCACA/li-xiaolai-skill",
+      "badge": "verified",
+      "type": "single-skill",
+      "safety": "B：粉丝创作非本人官方；理财部分仅框架与风险提示，非投资建议",
+      "license": "MIT",
+      "updated_at": "2026-09-13T01:40:07Z"
+    },
+    {
+      "id": "onewave-claude-skills",
+      "name_zh": "生活与商业技能库",
+      "name_en": "OneWave Claude Skills",
+      "tagline_zh": "230个技能覆盖个人理财、旅行、健身、求职与商业运营",
+      "category": "生活成长",
+      "repo": "OneWave-AI/claude-skills",
+      "url": "https://github.com/OneWave-AI/claude-skills",
+      "stars": 480,
+      "stars_verified_at": "2026-12-16",
+      "install": "npx skills add OneWave-AI/claude-skills",
+      "badge": "verified",
+      "type": "skill-pack",
+      "safety": "B：大合集质量参差，逐个审SKILL.md再装；理财类内容非投资建议",
+      "license": "MIT",
+      "updated_at": "2026-12-04T07:06:21Z"
+    },
+    {
+      "id": "awesome-llm-apps-life",
+      "name_zh": "AI应用与智能体合集",
+      "name_en": "Awesome LLM Apps",
+      "tagline_zh": "旅行、健身、理财教练等可运行的AI智能体与技能合集",
+      "category": "生活成长",
+      "repo": "Shubhamsaboo/awesome-llm-apps",
+      "url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
+      "stars": 148243,
+      "stars_verified_at": "2026-12-16",
+      "install": "npx skills add Shubhamsaboo/awesome-llm-apps",
+      "badge": "verified",
+      "type": "collection",
+      "safety": "B：含可执行代码与第三方API调用，运行前审代码与Key去向；健康/理财输出非专业建议",
+      "license": "Apache-2.0",
+      "updated_at": "2026-12-11T20:29:35Z"
+    },
+    {
+      "id": "english-speaking-coach",
+      "name_zh": "英语口语教练",
+      "name_en": "English Speaking Coach",
+      "tagline_zh": "每日30分钟口语练习：旧词复习、新词搭配、场景对话与间隔复测",
+      "category": "生活成长",
+      "repo": "kinkwanc22/codex-skills",
+      "url": "https://github.com/kinkwanc22/codex-skills",
+      "stars": 0,
+      "stars_verified_at": "2026-12-16",
+      "install": "npx skills add kinkwanc22/codex-skills",
+      "badge": "verified",
+      "type": "single-skill",
+      "safety": "A：纯教学指令，学习记录存本地；仓库含作者个人路径约定，装后需改成自己的目录",
+      "license": "未声明",
+      "updated_at": "2026-12-11T18:08:44Z"
+    },
+    {
+      "id": "superpowers-verification",
+      "name_zh": "完成前验证",
+      "name_en": "Verification Before Completion",
+      "tagline_zh": "宣称做完之前先跑验证命令拿证据，没证据不许报完成。",
+      "category": "开发编程",
+      "repo": "obra/superpowers",
+      "url": "https://github.com/obra/superpowers",
+      "stars": 338975,
+      "stars_verified_at": "2026-12-16",
+      "install": "npx skills add obra/superpowers --skill verification-before-completion",
+      "badge": "verified",
+      "type": "skill",
+      "safety": "A：成熟的智能体技能框架仓，超高星、纯技能文档",
+      "license": "MIT",
+      "updated_at": "2026-12-16"
     }
   ]
 }
