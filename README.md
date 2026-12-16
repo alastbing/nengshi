@@ -22,6 +22,10 @@ nengshi/
 └── assets/           # 小熊 logo 与图标 / bear logo & icons
 ```
 
+## 在线预览 / Live preview
+
+**[https://alastbing.github.io/nengshi/](https://alastbing.github.io/nengshi/)** · [图文指南 / Guide](https://alastbing.github.io/nengshi/guide.html)
+
 ## 本地预览 / Local preview
 
 ```bash
