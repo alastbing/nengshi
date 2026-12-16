@@ -27,9 +27,12 @@ header{position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:1px s
 [data-theme="light"] .logo-dark{display:none}
 [data-theme="dark"] .logo-light{display:none}
 .bar nav{flex:1;display:flex;gap:8px;justify-content:flex-end;align-items:center;flex-wrap:wrap}
-.navlink{border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:999px;padding:8px 16px;text-decoration:none;font-size:14px}
+.navlink{border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:999px;padding:8px 16px;text-decoration:none;font-size:14px;white-space:nowrap;flex:0 0 auto}
 .navlink[aria-current="page"]{background:var(--teal);border-color:var(--teal);color:#fff;font-weight:600}
-.theme-btn{border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:999px;padding:8px 14px}
+.theme-btn{border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:999px;padding:8px 14px;white-space:nowrap;flex:0 0 auto}
+img{max-width:100%}
+.hero>div,.cta>div{min-width:0;flex:1}
+.cmd code{min-width:0}
 main{max-width:960px;margin:0 auto;padding:18px 16px 60px}
 .hero{background:linear-gradient(120deg,var(--ink),#1D3A5F);color:#F4F6FB;border-radius:20px;padding:28px 24px;display:flex;gap:20px;align-items:center;flex-wrap:wrap}
 .hero img{height:110px;width:auto}
@@ -93,13 +96,37 @@ footer .wrap{max-width:960px;margin:0 auto;padding:22px 16px;display:flex;gap:16
 .bubble.me{justify-self:end;background:var(--teal);color:#fff;border-bottom-right-radius:4px}
 .bubble.agent{justify-self:start;background:var(--surface2);color:var(--text);border-bottom-left-radius:4px}
 .bubble small{display:block;opacity:.75;font-size:12px;margin-bottom:2px}
-@media(max-width:760px){.tracks{grid-template-columns:1fr}
-  .grid2,.grid3{grid-template-columns:1fr}
-  .steps{grid-template-columns:1fr}
+@media(max-width:760px){.tracks{grid-template-columns:minmax(0,1fr)}
+  .grid2,.grid3{grid-template-columns:minmax(0,1fr)}
+  .steps{grid-template-columns:minmax(0,1fr)}
+  .steps>*,.grid2>*,.grid3>*,.tracks>*{min-width:0}
   .arrow{transform:rotate(90deg);padding:2px 0}
   .hero h1{font-size:23px}.hero img{height:80px}
   th,td{padding:9px 10px}
   .cta a.btn{margin-left:0}
+}
+@media(max-width:640px){
+  .bar{padding:8px 12px;gap:8px}
+  .logo{height:34px}
+  .bar nav{flex-wrap:nowrap;gap:6px;min-width:0}
+  .navlink,.theme-btn{padding:6px 10px;font-size:13px}
+  main{padding:12px 12px 48px}
+  .hero{flex-direction:column;align-items:flex-start;padding:18px 16px;gap:10px;border-radius:16px}
+  .hero img{height:60px}
+  .hero h1{font-size:22px;line-height:1.35}
+  .hero p{font-size:14px}
+  .toc{flex-wrap:nowrap;overflow-x:auto;padding:14px 2px 6px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+  .toc::-webkit-scrollbar{display:none}
+  .toc a{flex:0 0 auto;white-space:nowrap;padding:6px 12px;font-size:13px}
+  section{margin-top:26px}
+  h2{font-size:19px}
+  .card,.track{padding:14px}
+  table{font-size:13px;min-width:640px}
+  th,td{padding:8px}
+  .bubble{max-width:92%}
+  .cta{padding:20px 16px;gap:12px;border-radius:16px}
+  .cta img{height:64px}
+  footer .wrap{padding:18px 12px}
 }
 </style>
 </head>
