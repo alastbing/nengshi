@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>智能体如何使用 Skill — 能市 NengShi 使用指南</title>
+<meta name="description" content="三步把 skill 装进 Claude Code / Codex / Cursor 等智能体：能市挑 skill、复制安装命令、智能体里触发使用。含各智能体安装位置、手动安装、安全须知与常见问题。">
+<link rel="icon" href="assets/icon-192.png">
+<style>
+:root{
+  --ink:#0F1B2D;--paper:#F4F6FB;--teal:#0E7C6B;--teal-bright:#17B39A;--amber:#D98A1F;--amber-bright:#F2A93B;
+  --bg:var(--paper);--surface:#FFFFFF;--surface2:#E9EEF6;--text:var(--ink);--muted:#4A5A70;--border:#D6DEEA;
+  --chip:#E9EEF6;--shadow:0 2px 10px rgba(15,27,45,.08);--radius:16px;--code-bg:#0F1B2D;--code-text:#D8F3EC;
+}
+[data-theme="dark"]{
+  --bg:var(--ink);--surface:#16263D;--surface2:#1D3049;--text:#F4F6FB;--muted:#A9B8CC;--border:#2A3F5C;
+  --chip:#1D3049;--shadow:0 2px 10px rgba(0,0,0,.35);--code-bg:#0A1422;--code-text:#D8F3EC;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,"PingFang SC","Microsoft YaHei","Noto Sans SC",sans-serif;background:var(--bg);color:var(--text);line-height:1.65}
+a{color:var(--teal)}[data-theme="dark"] a{color:var(--teal-bright)}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--amber-bright);outline-offset:2px;border-radius:6px}
+header{position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:1px solid var(--border)}
+.bar{max-width:960px;margin:0 auto;padding:10px 16px;display:flex;align-items:center;gap:14px}
+.logo{height:44px;width:auto;display:block}
+[data-theme="light"] .logo-dark{display:none}
+[data-theme="dark"] .logo-light{display:none}
+.bar nav{flex:1;display:flex;gap:8px;justify-content:flex-end;align-items:center;flex-wrap:wrap}
+.navlink{border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:999px;padding:8px 16px;text-decoration:none;font-size:14px}
+.navlink[aria-current="page"]{background:var(--teal);border-color:var(--teal);color:#fff;font-weight:600}
+.theme-btn{border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:999px;padding:8px 14px}
+main{max-width:960px;margin:0 auto;padding:18px 16px 60px}
+.hero{background:linear-gradient(120deg,var(--ink),#1D3A5F);color:#F4F6FB;border-radius:20px;padding:28px 24px;display:flex;gap:20px;align-items:center;flex-wrap:wrap}
+.hero img{height:110px;width:auto}
+.hero h1{font-size:27px;margin-bottom:6px}
+.hero p{color:#C7D3E6;max-width:600px}
+.toc{display:flex;gap:8px;flex-wrap:wrap;padding:18px 2px 4px}
+.toc a{border:1px solid var(--border);background:var(--surface);color:var(--text);padding:7px 14px;border-radius:999px;font-size:13.5px;text-decoration:none}
+.toc a:hover{border-color:var(--teal-bright)}
+section{margin-top:34px;scroll-margin-top:76px}
+h2{font-size:21px;margin-bottom:6px;display:flex;align-items:center;gap:10px}
+h2 .no{flex:0 0 auto;width:30px;height:30px;border-radius:50%;background:var(--teal);color:#fff;font-size:15px;display:inline-flex;align-items:center;justify-content:center}
+.lead{color:var(--muted);margin-bottom:14px}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:18px;box-shadow:var(--shadow)}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.step{position:relative}
+.step .num{position:absolute;top:-14px;left:16px;background:var(--amber);color:#fff;font-weight:700;font-size:13px;padding:2px 12px;border-radius:999px}
+.step h3{margin:8px 0 6px;font-size:16.5px}
+.step p,.card p{color:var(--muted);font-size:14px}
+.arrow{display:flex;align-items:center;justify-content:center;color:var(--amber);font-size:22px;font-weight:700}
+.steps{display:grid;grid-template-columns:1fr 28px 1fr 28px 1fr;gap:6px;align-items:stretch;margin-top:16px}
+code.inline{background:var(--surface2);border-radius:6px;padding:1px 7px;font-family:ui-monospace,Menlo,monospace;font-size:.92em;word-break:break-all}
+.cmd{display:flex;gap:8px;margin:12px 0;align-items:stretch}
+.cmd code{flex:1;background:var(--code-bg);color:var(--code-text);border-radius:10px;padding:11px 14px;font-size:13.5px;overflow-x:auto;white-space:nowrap;font-family:ui-monospace,Menlo,monospace}
+.copy{border:none;background:var(--teal);color:#fff;border-radius:10px;padding:0 16px;font-size:13px;font-weight:600;flex:0 0 auto}
+figure{margin:0}
+figcaption{color:var(--muted);font-size:12.5px;text-align:center;margin-top:8px}
+svg.diagram{width:100%;height:auto;display:block}
+table{width:100%;border-collapse:collapse;background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);font-size:14px}
+th,td{padding:11px 14px;text-align:left;border-bottom:1px solid var(--border);vertical-align:top}
+th{background:var(--surface2);font-size:13px}
+tr:last-child td{border-bottom:none}
+td code{font-family:ui-monospace,Menlo,monospace;font-size:12.5px;word-break:break-all}
+ul.tick{list-style:none;display:grid;gap:10px}
+ul.tick li{padding-left:30px;position:relative;color:var(--muted);font-size:14.5px}
+ul.tick li b{color:var(--text)}
+ul.tick li::before{content:"✓";position:absolute;left:0;top:0;width:21px;height:21px;border-radius:50%;background:#DFF5EF;color:#0A5F52;font-size:12px;font-weight:700;display:flex;align-items:center;justify-content:center}
+[data-theme="dark"] ul.tick li::before{background:#0E3D35;color:#5EE0C6}
+ul.warn li::before{content:"!";background:#FDF0DA;color:#8A5608}
+[data-theme="dark"] ul.warn li::before{background:#453208;color:#F2C063}
+details{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:14px 18px;box-shadow:var(--shadow)}
+details+details{margin-top:10px}
+summary{cursor:pointer;font-weight:600;font-size:15px}
+details p{color:var(--muted);font-size:14px;margin-top:8px}
+.cta{margin-top:38px;background:linear-gradient(120deg,var(--ink),#1D3A5F);color:#F4F6FB;border-radius:20px;padding:26px 24px;display:flex;gap:18px;align-items:center;flex-wrap:wrap}
+.cta img{height:84px;width:auto}
+.cta h2{color:#fff;margin:0 0 4px}
+.cta p{color:#C7D3E6;font-size:14px}
+.cta a.btn{background:var(--amber);color:#fff;font-weight:700;text-decoration:none;padding:11px 22px;border-radius:999px;margin-left:auto}
+footer{border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer .wrap{max-width:960px;margin:0 auto;padding:22px 16px;display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between}
+@media(max-width:760px){
+  .grid2,.grid3{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr}
+  .arrow{transform:rotate(90deg);padding:2px 0}
+  .hero h1{font-size:23px}.hero img{height:80px}
+  th,td{padding:9px 10px}
+  .cta a.btn{margin-left:0}
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="bar">
+    <a href="./" aria-label="能市首页">
+      <img class="logo logo-light" src="assets/logo-light.png" alt="能市 NengShi">
+      <img class="logo logo-dark" src="assets/logo-dark.png" alt="能市 NengShi">
+    </a>
+    <nav aria-label="站内导航">
+      <a class="navlink" href="./">精选商店</a>
+      <a class="navlink" href="guide.html" aria-current="page">使用指南</a>
+      <button class="theme-btn" id="themeBtn" aria-label="切换深浅色">🌙 深色</button>
+    </nav>
+  </div>
+</header>
+<main>
+  <section class="hero" style="margin-top:0">
+    <img src="assets/icon-512.png" alt="小熊向上抛 skill">
+    <div>
+      <h1>智能体如何使用 Skill</h1>
+      <p>Skill 是给 AI 智能体的「技能包」：装一次，Claude Code、Codex、Cursor 等智能体就学会一套新本事。这一页用三步讲清怎么挑、怎么装、怎么用。</p>
+    </div>
+  </section>
+
+  <nav class="toc" aria-label="本页目录">
+    <a href="#what">Skill 是什么</a><a href="#steps">三步使用</a><a href="#agents">各智能体</a>
+    <a href="#manual">手动安装</a><a href="#safety">安全须知</a><a href="#faq">常见问题</a>
+  </nav>
+
+  <section id="what">
+    <h2><span class="no">1</span>Skill 是什么</h2>
+    <p class="lead">一个 skill 就是一个文件夹，核心是一份 <code class="inline">SKILL.md</code> 说明书：写清「什么时候用、按什么步骤做、有什么注意事项」，有时还带脚本和参考资料。智能体读了它，就能稳定复现作者的工作方法，不用你每次重新交代。</p>
+    <div class="grid2">
+      <figure class="card">
+        <svg class="diagram" viewBox="0 0 420 210" role="img" aria-label="skill 文件夹结构示意：SKILL.md 为核心，附带 scripts 脚本与 references 参考资料">
+          <rect x="30" y="18" width="360" height="174" rx="14" fill="none" stroke="#17B39A" stroke-width="2" stroke-dasharray="7 6"/>
+          <text x="48" y="44" font-size="14" fill="#0E7C6B" font-weight="700">my-skill/（一个 skill 文件夹）</text>
+          <rect x="52" y="58" width="200" height="112" rx="10" fill="#0F1B2D"/>
+          <text x="70" y="88" font-size="17" fill="#F2A93B" font-weight="700" font-family="ui-monospace,Menlo,monospace">SKILL.md</text>
+          <rect x="70" y="100" width="150" height="7" rx="3.5" fill="#5EE0C6"/>
+          <rect x="70" y="116" width="164" height="7" rx="3.5" fill="#A9B8CC"/>
+          <rect x="70" y="132" width="132" height="7" rx="3.5" fill="#A9B8CC"/>
+          <rect x="70" y="148" width="148" height="7" rx="3.5" fill="#A9B8CC"/>
+          <rect x="272" y="58" width="96" height="50" rx="10" fill="#E9EEF6"/>
+          <text x="320" y="80" font-size="13" fill="#0F1B2D" text-anchor="middle" font-family="ui-monospace,Menlo,monospace">scripts/</text>
+          <text x="320" y="98" font-size="11.5" fill="#4A5A70" text-anchor="middle">可选脚本</text>
+          <rect x="272" y="120" width="96" height="50" rx="10" fill="#E9EEF6"/>
+          <text x="320" y="142" font-size="12.5" fill="#0F1B2D" text-anchor="middle" font-family="ui-monospace,Menlo,monospace">references/</text>
+          <text x="320" y="160" font-size="11.5" fill="#4A5A70" text-anchor="middle">可选参考资料</text>
+        </svg>
+        <figcaption>skill 的解剖图：说明书是核心，脚本与资料是配件</figcaption>
+      </figure>
+      <div class="card">
+        <p style="margin-bottom:10px"><b style="color:var(--text)">打个比方</b>：智能体本身是聪明的通才，skill 是给它的岗位手册 + 工具箱。比如装上「财报分析」skill，它就知道去哪找数据、按什么口径算、报告长什么样。</p>
+        <ul class="tick">
+          <li><b>纯文本为主</b>：大多数 skill 只是 Markdown 说明，装前能逐字读完。</li>
+          <li><b>跨智能体通用</b>：同一份 SKILL.md，Claude Code、Codex、Cursor 等 79 个智能体都能读。</li>
+          <li><b>按需触发</b>：平时不占上下文，任务对上了智能体才加载使用。</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="steps">
+    <h2><span class="no">2</span>三步使用</h2>
+    <p class="lead">从挑到用，最快一分钟。安装走开源工具 <code class="inline">npx skills</code>（skills.sh），需要电脑装有 Node.js。</p>
+    <div class="steps">
+      <div class="card step">
+        <span class="num">第 1 步</span>
+        <h3>🛒 在能市挑 skill</h3>
+        <p>按分类逛、按星标或「上升最快」排序，点「详情」看源仓库与安全评级。带 <b style="color:var(--teal)">✓ 实测</b> 徽章的是本站真装过验证的。</p>
+      </div>
+      <div class="arrow" aria-hidden="true">→</div>
+      <div class="card step">
+        <span class="num">第 2 步</span>
+        <h3>📋 复制安装命令</h3>
+        <p>每张卡片下都有一条现成命令，点「复制」，到终端粘贴回车即可，自动装进你用的智能体：</p>
+        <div class="cmd"><code>npx skills add owner/repo --skill 技能名</code><button class="copy" data-copy="npx skills add owner/repo --skill 技能名">复制</button></div>
+      </div>
+      <div class="arrow" aria-hidden="true">→</div>
+      <div class="card step">
+        <span class="num">第 3 步</span>
+        <h3>💬 在智能体里触发</h3>
+        <p>回到智能体，正常描述任务即可，匹配的 skill 会自动加载；也可以点名要求：「用 XX skill 帮我……」。新装的 skill 一般新开会话生效。</p>
+      </div>
+    </div>
+    <figure class="card" style="margin-top:16px">
+      <svg class="diagram" viewBox="0 0 880 190" role="img" aria-label="流程示意：能市卡片复制命令，终端执行安装，智能体对话中触发 skill">
+        <rect x="16" y="34" width="240" height="122" rx="14" fill="#FFFFFF" stroke="#D6DEEA" stroke-width="2"/>
+        <circle cx="52" cy="66" r="17" fill="#B07A45"/><circle cx="40" cy="52" r="7" fill="#B07A45"/><circle cx="64" cy="52" r="7" fill="#B07A45"/>
+        <circle cx="46" cy="64" r="2.6" fill="#0F1B2D"/><circle cx="58" cy="64" r="2.6" fill="#0F1B2D"/>
+        <ellipse cx="52" cy="74" rx="7" ry="5" fill="#E8C9A0"/>
+        <rect x="82" y="52" width="140" height="11" rx="5.5" fill="#0F1B2D"/>
+        <rect x="82" y="72" width="104" height="9" rx="4.5" fill="#A9B8CC"/>
+        <rect x="34" y="100" width="150" height="34" rx="8" fill="#E9EEF6"/>
+        <text x="46" y="122" font-size="12.5" fill="#0F1B2D" font-family="ui-monospace,Menlo,monospace">npx skills add …</text>
+        <rect x="192" y="100" width="48" height="34" rx="8" fill="#0E7C6B"/>
+        <text x="216" y="122" font-size="13" fill="#fff" text-anchor="middle" font-weight="700">复制</text>
+        <text x="136" y="24" font-size="13.5" fill="#4A5A70" text-anchor="middle">① 能市卡片</text>
+        <path d="M266 95h44" stroke="#D98A1F" stroke-width="4" stroke-linecap="round"/><path d="M302 84l14 11-14 11z" fill="#D98A1F"/>
+        <rect x="326" y="34" width="240" height="122" rx="14" fill="#0F1B2D"/>
+        <circle cx="348" cy="54" r="5" fill="#F2A93B"/><circle cx="366" cy="54" r="5" fill="#17B39A"/><circle cx="384" cy="54" r="5" fill="#A9B8CC"/>
+        <text x="346" y="92" font-size="13.5" fill="#5EE0C6" font-family="ui-monospace,Menlo,monospace">$ npx skills add</text>
+        <text x="346" y="114" font-size="13.5" fill="#D8F3EC" font-family="ui-monospace,Menlo,monospace">  owner/repo --skill 名</text>
+        <text x="346" y="138" font-size="13.5" fill="#F2A93B" font-family="ui-monospace,Menlo,monospace">✓ installed</text>
+        <text x="446" y="24" font-size="13.5" fill="#4A5A70" text-anchor="middle">② 终端粘贴回车</text>
+        <path d="M576 95h44" stroke="#D98A1F" stroke-width="4" stroke-linecap="round"/><path d="M612 84l14 11-14 11z" fill="#D98A1F"/>
+        <rect x="636" y="34" width="228" height="122" rx="14" fill="#FFFFFF" stroke="#D6DEEA" stroke-width="2"/>
+        <rect x="654" y="52" width="150" height="30" rx="15" fill="#E9EEF6"/>
+        <text x="668" y="72" font-size="12.5" fill="#0F1B2D">帮我分析这份财报…</text>
+        <rect x="700" y="94" width="146" height="30" rx="15" fill="#DFF5EF"/>
+        <text x="714" y="114" font-size="12.5" fill="#0A5F52">已加载 skill ✓ 开工</text>
+        <text x="750" y="24" font-size="13.5" fill="#4A5A70" text-anchor="middle">③ 智能体里触发</text>
+      </svg>
+      <figcaption>全流程：挑 → 装 → 用，命令从能市卡片一键复制</figcaption>
+    </figure>
+    <div class="card" style="margin-top:16px">
+      <h3 style="margin-bottom:6px">常用命令速查</h3>
+      <div class="cmd"><code>npx skills add owner/repo</code><button class="copy" data-copy="npx skills add owner/repo">复制</button></div>
+      <p>装整个仓库的全部 skill（仓库只有一个时最省事）。</p>
+      <div class="cmd"><code>npx skills add owner/repo --skill 技能名 -a claude-code</code><button class="copy" data-copy="npx skills add owner/repo --skill 技能名 -a claude-code">复制</button></div>
+      <p><code class="inline">-a</code> 指定装给哪个智能体（claude-code / codex / cursor…），不写则自动检测本机已装的。</p>
+      <div class="cmd"><code>npx skills add owner/repo --skill 技能名 -g</code><button class="copy" data-copy="npx skills add owner/repo --skill 技能名 -g">复制</button></div>
+      <p><code class="inline">-g</code> 全局安装，所有项目都能用；不加则只装进当前项目。</p>
+      <div class="cmd"><code>npx skills list</code><button class="copy" data-copy="npx skills list">复制</button></div>
+      <p>查看已装 skill；<code class="inline">npx skills update</code> 更新，<code class="inline">npx skills remove 技能名</code> 卸载。</p>
+    </div>
+  </section>
+
+  <section id="agents">
+    <h2><span class="no">3</span>各智能体：装在哪、怎么触发</h2>
+    <p class="lead"><code class="inline">npx skills</code> 支持 79 个智能体，命令会自动放进对应目录。下面是主流几个的落点与触发方式，手动安装时照此放文件夹即可。</p>
+    <div style="overflow-x:auto">
+    <table>
+      <thead><tr><th>智能体</th><th><code>-a</code> 参数</th><th>项目内目录</th><th>全局目录</th><th>触发方式</th></tr></thead>
+      <tbody>
+        <tr><td><b>Claude Code</b></td><td><code>claude-code</code></td><td><code>.claude/skills/</code></td><td><code>~/.claude/skills/</code></td><td>描述任务自动匹配，或输入 <code>/技能名</code> 点名</td></tr>
+        <tr><td><b>Codex</b></td><td><code>codex</code></td><td><code>.agents/skills/</code></td><td><code>~/.codex/skills/</code></td><td>描述任务自动匹配，或 <code>$技能名</code> 点名</td></tr>
+        <tr><td><b>Cursor</b></td><td><code>cursor</code></td><td><code>.agents/skills/</code></td><td><code>~/.cursor/skills/</code></td><td>描述任务自动匹配</td></tr>
+        <tr><td><b>GitHub Copilot</b></td><td><code>github-Muse</code></td><td><code>.agents/skills/</code></td><td><code>~/.copilot/skills/</code></td><td>描述任务自动匹配</td></tr>
+        <tr><td><b>Gemini CLI</b></td><td><code>gemini-cli</code></td><td><code>.agents/skills/</code></td><td><code>~/.gemini/skills/</code></td><td>描述任务自动匹配</td></tr>
+        <tr><td><b>OpenCode 等其余 70+</b></td><td colspan="2">多为 <code>.agents/skills/</code> 通用目录</td><td>见各工具文档</td><td>描述任务自动匹配</td></tr>
+      </tbody>
+    </table>
+    </div>
+    <p class="lead" style="margin-top:12px">小提示：装完没生效，先新开一个会话；还不行就检查 skill 文件夹是否在上表目录里、<code class="inline">SKILL.md</code> 是否在文件夹根部。</p>
+  </section>
+
+  <section id="manual">
+    <h2><span class="no">4</span>手动安装（不用 npx）</h2>
+    <p class="lead">没装 Node.js、或想先审后装时，手动三步同样简单：</p>
+    <div class="card">
+      <ul class="tick">
+        <li><b>下载</b>：打开能市卡片详情里的源仓库链接，把仓库 clone 下来，或在 GitHub 页面点 Code → Download ZIP 解压。</li>
+        <li><b>定位</b>：在仓库里找到含 <code class="inline">SKILL.md</code> 的那个文件夹（仓库根目录或 <code class="inline">skills/</code> 子目录下）。</li>
+        <li><b>放入</b>：把整个文件夹拷进上表你智能体的目录，例如 Claude Code 全局放 <code class="inline">~/.claude/skills/</code>，新开会话即生效。</li>
+      </ul>
+      <div class="cmd"><code>git clone https://github.com/owner/repo.git</code><button class="copy" data-copy="git clone https://github.com/owner/repo.git">复制</button></div>
+      <div class="cmd"><code>cp -r repo/skills/技能名 ~/.claude/skills/</code><button class="copy" data-copy="cp -r repo/skills/技能名 ~/.claude/skills/">复制</button></div>
+      <p>更新就是重新下载覆盖；卸载就是删掉对应文件夹。</p>
+    </div>
+  </section>
+
+  <section id="safety">
+    <h2><span class="no">5</span>安全须知</h2>
+    <p class="lead">Skill 本质是「给智能体的指令 + 可能的脚本」，装之前花一分钟看一眼，等于给自己的电脑把关。能市每条都标了安全评级（A 较好 / B 一般 / C 谨慎），但评级是静态审查参考，不是安全保证。</p>
+    <div class="grid2">
+      <div class="card">
+        <h3 style="margin-bottom:10px">✅ 装前四看</h3>
+        <ul class="tick">
+          <li><b>先读 SKILL.md</b>：指令是否与宣传一致，有没有让你交出密钥、关掉确认之类的话。</li>
+          <li><b>看安全评级与徽章</b>：优先「✓ 实测」+ 安全 A；C 级先想清楚再装。</li>
+          <li><b>看源仓库</b>：星标、最近更新、作者是否可信，详情里都有链接。</li>
+          <li><b>看脚本</b>：带 <code class="inline">scripts/</code> 的，扫一眼脚本在读写什么、连什么网。</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3 style="margin-bottom:10px">⚠️ 三条红线</h3>
+        <ul class="tick warn">
+          <li><b>不给密钥</b>：skill 让你把 API key、密码写进文件或发到某网址，直接弃用。</li>
+          <li><b>不盲跑脚本</b>：来源不明的安装脚本、<code class="inline">curl | bash</code> 类命令先审后跑。</li>
+          <li><b>权限最小化</b>：智能体执行删除、付款、对外发送前，保留人工确认。</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <h2><span class="no">6</span>常见问题</h2>
+    <details><summary>装了 skill，智能体没反应怎么办？</summary>
+      <p>先新开会话（多数智能体启动时才扫描 skill 目录）；再确认文件夹位置对（见第 3 节表格）、<code class="inline">SKILL.md</code> 在文件夹根部；最后试着点名触发：「用 XX skill 做……」。任务描述太泛时自动匹配也可能不触发，写清任务类型即可。</p></details>
+    <details><summary>一个仓库有好几个 skill，只想要其中一个？</summary>
+      <p>命令加 <code class="inline">--skill 技能名</code> 只装那一个；能市卡片上的命令已经帮你写好了，直接复制。</p></details>
+    <details><summary>装进项目和全局有什么区别？</summary>
+      <p>默认装进当前项目目录，只对这个项目生效，适合团队共享、随仓库提交；加 <code class="inline">-g</code> 全局安装，你所有项目都能用，适合个人常用技能。</p></details>
+    <details><summary>没有 Node.js，能用吗？</summary>
+      <p>能，走第 4 节手动安装：下载仓库、把 skill 文件夹拷进智能体目录即可，全程不用 npx。或到 nodejs.org 装一次 Node.js，以后所有 skill 一条命令搞定。</p></details>
+    <details><summary>skill 会不会偷看我的文件或密钥？</summary>
+      <p>纯 SKILL.md 的 skill 只是指令文本，本身不运行代码；风险来自它指挥智能体做的事和附带脚本。所以装前读 SKILL.md、看安全评级，密钥类信息永远不要写给 skill（见第 5 节）。</p></details>
+    <details><summary>怎么更新或卸载？</summary>
+      <p><code class="inline">npx skills update</code> 更新已装 skill，<code class="inline">npx skills remove 技能名</code> 卸载；手动安装的重新下载覆盖、或删掉文件夹即可。</p></details>
+    <details><summary>能市的 skill 收费吗？</summary>
+      <p>不收费。能市是免费精选目录，不托管文件本体，安装命令直达源仓库；skill 本身的许可证以源仓库为准，卡片详情里有标注。</p></details>
+  </section>
+
+  <div class="cta">
+    <img src="assets/icon-512.png" alt="小熊向上抛 skill">
+    <div>
+      <h2>挑好第一个 skill 了吗？</h2>
+      <p>100 条全领域精选，按星标排序，实测与安全评级都标好了。</p>
+    </div>
+    <a class="btn" href="./">去能市逛逛 →</a>
+  </div>
+</main>
+<footer>
+  <div class="wrap">
+    <span>能市 NengShi · 免费精选，不托管文件本体，安装走源仓库</span>
+    <span>徽章口径：实测＝本站真装过；已核验＝仓库与星标核对无误。安全评级为静态审查参考，非安全保证。</span>
+  </div>
+</footer>
+<script>
+document.querySelectorAll("[data-copy]").forEach(b=>b.onclick=()=>{
+  navigator.clipboard.writeText(b.dataset.copy).then(()=>{const o=b.textContent;b.textContent="已复制 ✓";setTimeout(()=>b.textContent=o,1500)});
+});
+const themeBtn=document.querySelector("#themeBtn");
+function setTheme(t){document.documentElement.dataset.theme=t;themeBtn.textContent=t==="dark"?"☀️ 浅色":"🌙 深色";localStorage.setItem("nengshi-theme",t)}
+themeBtn.onclick=()=>setTheme(document.documentElement.dataset.theme==="dark"?"light":"dark");
+setTheme(localStorage.getItem("nengshi-theme")||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light"));
+</script>
+</body>
+</html>
