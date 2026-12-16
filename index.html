@@ -99,7 +99,7 @@ footer .wrap{max-width:1180px;margin:0 auto;padding:22px 16px;display:flex;gap:1
   <div style="display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-top:10px">
     <label style="font-size:13.5px;color:var(--muted)">排序
       <select id="sort" aria-label="排序方式" style="padding:7px 12px;border:1px solid var(--border);border-radius:999px;background:var(--surface);color:var(--text)">
-        <option value="default">精选默认</option><option value="stars">星标最高</option><option value="latest">最近更新</option>
+        <option value="stars" selected>星标最高</option><option value="default">精选默认</option><option value="latest">最近更新</option>
       </select></label>
     <button class="tab" id="testedOnly" aria-pressed="false">只看实测</button>
   </div>
@@ -124,7 +124,7 @@ footer .wrap{max-width:1180px;margin:0 auto;padding:22px 16px;display:flex;gap:1
 </dialog>
 <script>
 const CATS=["全部","开发编程","设计创意","数据分析","电商运营","办公效率","内容创作","金融财经","生活成长","智能体工具"];
-let DATA=[],cat="全部",query="",sortMode="default",testedOnly=false;
+let DATA=[],cat="全部",query="",sortMode="stars",testedOnly=false;
 const $=s=>document.querySelector(s);
 function fmtStars(n){if(n==null)return"—";if(n>=1000)return (n/1000).toFixed(1).replace(/\.0$/,"")+"k";return ""+n}
 function badgeHtml(s){
