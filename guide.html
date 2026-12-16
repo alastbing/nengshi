@@ -61,6 +61,7 @@ code.inline{background:var(--surface2);border-radius:6px;padding:1px 7px;font-fa
 figure{margin:0}
 figcaption{color:var(--muted);font-size:12.5px;text-align:center;margin-top:8px}
 svg.diagram{width:100%;height:auto;display:block}
+.table-wrap{overflow-x:auto}
 table{width:100%;border-collapse:collapse;background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);font-size:14px}
 th,td{padding:11px 14px;text-align:left;border-bottom:1px solid var(--border);vertical-align:top}
 th{background:var(--surface2);font-size:13px}
@@ -121,8 +122,17 @@ footer .wrap{max-width:960px;margin:0 auto;padding:22px 16px;display:flex;gap:16
   section{margin-top:26px}
   h2{font-size:19px}
   .card,.track{padding:14px}
-  table{font-size:13px;min-width:640px}
-  th,td{padding:8px}
+  /* 表格改卡片式：每行一张卡，首列作标题，其余逐行「标签 + 值」，不再横滑/竖排 */
+  .table-wrap{overflow:visible}
+  table{display:block;min-width:0;border:none;background:transparent;box-shadow:none;overflow:visible;font-size:13.5px}
+  thead{display:none}
+  tbody{display:grid;gap:12px}
+  tr{display:block;background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);box-shadow:var(--shadow);padding:4px 14px 8px}
+  td{display:block;position:relative;padding:8px 0 8px 100px;border-bottom:1px dashed var(--border);word-break:break-word;min-height:20px}
+  td::before{content:attr(data-label);position:absolute;left:0;top:9px;width:92px;font-weight:700;color:var(--muted);font-size:12.5px;line-height:1.5}
+  td:first-child{font-size:15.5px;padding:11px 0 8px}
+  td:first-child::before{display:none}
+  td:last-child{border-bottom:none}
   .bubble{max-width:92%}
   .cta{padding:20px 16px;gap:12px;border-radius:16px}
   .cta img{height:64px}
@@ -158,14 +168,14 @@ footer .wrap{max-width:960px;margin:0 auto;padding:22px 16px;display:flex;gap:16
   <section id="kinds" style="margin-top:22px">
     <h2><span class="no">★</span>智能体五大类 · 分类总表</h2>
     <p class="lead">同一个 skill，五类智能体五种装法。先对号入座，再跳到对应章节（核查于 2026-12-16）。</p>
-    <div style="overflow-x:auto"><table>
+    <div class="table-wrap"><table>
       <thead><tr><th>类别</th><th>代表产品</th><th>skill 装在哪</th><th>谁安装</th><th>怎么触发</th><th>能市条目怎么用</th></tr></thead>
       <tbody>
-        <tr><td><b>① 编码智能体</b><br><a href="#steps">→ 第 2–4 节</a></td><td>Claude Code、Codex、Cursor、Copilot、Gemini CLI</td><td>项目 <code>.claude/skills/</code>、<code>.agents/skills/</code> 或全局目录</td><td>你自己敲命令</td><td>任务自动匹配，或 <code>/名</code>、<code>$名</code> 点名</td><td>复制卡片安装命令粘贴回车</td></tr>
-        <tr><td><b>② 个人智能体</b><br><a href="#personal">→ 第 5 节</a></td><td>Muse、OpenClaw</td><td>智能体自己的 custom-skills / workspace skills 目录</td><td>智能体替你装（OpenClaw 也可自己 CLI 装）</td><td>正常说话自动匹配，或点名</td><td>把条目链接/名字发给智能体</td></tr>
-        <tr><td><b>③ 聊天助手</b><br><a href="#chat">→ 第 6 节</a></td><td>ChatGPT、Claude.ai、Gemini 网页版</td><td>你的账号云端（插件目录 / Customize &gt; Skills）</td><td>你在网页里点安装/上传 ZIP</td><td>对话自动匹配，或 <code>@名</code>、<code>/名</code> 调用</td><td>下载 skill 文件夹打包 ZIP 上传，或按 SKILL.md 手工建</td></tr>
-        <tr><td><b>④ 智能体平台/工作流</b><br><a href="#platform">→ 第 7 节</a></td><td>扣子 Coze、Dify、n8n</td><td>平台内的插件/节点/工作流画布</td><td>你在平台里拖拽配置</td><td>工作流运行、Bot 对话、定时/API 触发</td><td>把 SKILL.md 指令改写进提示词/代码节点，或找对应插件</td></tr>
-        <tr><td><b>⑤ 企业/团队智能体</b><br><a href="#enterprise">→ 第 8 节</a></td><td>Claude Team/Enterprise、ChatGPT Enterprise、Cursor 团队市场</td><td>组织设置 / 私有注册表 / 私有仓库市场</td><td>管理员统一分发</td><td>成员对话自动匹配，可按组下发</td><td>管理员审后打包 ZIP 或入私有仓，统一推送全员</td></tr>
+        <tr><td data-label="类别"><b>① 编码智能体</b><br><a href="#steps">→ 第 2–4 节</a></td><td data-label="代表产品">Claude Code、Codex、Cursor、Copilot、Gemini CLI</td><td data-label="skill 装在哪">项目 <code>.claude/skills/</code>、<code>.agents/skills/</code> 或全局目录</td><td data-label="谁安装">你自己敲命令</td><td data-label="怎么触发">任务自动匹配，或 <code>/名</code>、<code>$名</code> 点名</td><td data-label="能市条目怎么用">复制卡片安装命令粘贴回车</td></tr>
+        <tr><td data-label="类别"><b>② 个人智能体</b><br><a href="#personal">→ 第 5 节</a></td><td data-label="代表产品">Muse、OpenClaw</td><td data-label="skill 装在哪">智能体自己的 custom-skills / workspace skills 目录</td><td data-label="谁安装">智能体替你装（OpenClaw 也可自己 CLI 装）</td><td data-label="怎么触发">正常说话自动匹配，或点名</td><td data-label="能市条目怎么用">把条目链接/名字发给智能体</td></tr>
+        <tr><td data-label="类别"><b>③ 聊天助手</b><br><a href="#chat">→ 第 6 节</a></td><td data-label="代表产品">ChatGPT、Claude.ai、Gemini 网页版</td><td data-label="skill 装在哪">你的账号云端（插件目录 / Customize &gt; Skills）</td><td data-label="谁安装">你在网页里点安装/上传 ZIP</td><td data-label="怎么触发">对话自动匹配，或 <code>@名</code>、<code>/名</code> 调用</td><td data-label="能市条目怎么用">下载 skill 文件夹打包 ZIP 上传，或按 SKILL.md 手工建</td></tr>
+        <tr><td data-label="类别"><b>④ 智能体平台/工作流</b><br><a href="#platform">→ 第 7 节</a></td><td data-label="代表产品">扣子 Coze、Dify、n8n</td><td data-label="skill 装在哪">平台内的插件/节点/工作流画布</td><td data-label="谁安装">你在平台里拖拽配置</td><td data-label="怎么触发">工作流运行、Bot 对话、定时/API 触发</td><td data-label="能市条目怎么用">把 SKILL.md 指令改写进提示词/代码节点，或找对应插件</td></tr>
+        <tr><td data-label="类别"><b>⑤ 企业/团队智能体</b><br><a href="#enterprise">→ 第 8 节</a></td><td data-label="代表产品">Claude Team/Enterprise、ChatGPT Enterprise、Cursor 团队市场</td><td data-label="skill 装在哪">组织设置 / 私有注册表 / 私有仓库市场</td><td data-label="谁安装">管理员统一分发</td><td data-label="怎么触发">成员对话自动匹配，可按组下发</td><td data-label="能市条目怎么用">管理员审后打包 ZIP 或入私有仓，统一推送全员</td></tr>
       </tbody>
     </table></div>
   </section>
@@ -287,16 +297,16 @@ footer .wrap{max-width:960px;margin:0 auto;padding:22px 16px;display:flex;gap:16
   <section id="agents">
     <h2><span class="no">3</span>A 轨 · 各编码智能体：装在哪、怎么触发</h2>
     <p class="lead"><code class="inline">npx skills</code> 支持 79 个智能体，命令会自动放进对应目录。下面是主流几个的落点与触发方式，手动安装时照此放文件夹即可。</p>
-    <div style="overflow-x:auto">
+    <div class="table-wrap">
     <table>
       <thead><tr><th>智能体</th><th><code>-a</code> 参数</th><th>项目内目录</th><th>全局目录</th><th>触发方式</th></tr></thead>
       <tbody>
-        <tr><td><b>Claude Code</b></td><td><code>claude-code</code></td><td><code>.claude/skills/</code></td><td><code>~/.claude/skills/</code></td><td>描述任务自动匹配，或输入 <code>/技能名</code> 点名</td></tr>
-        <tr><td><b>Codex</b></td><td><code>codex</code></td><td><code>.agents/skills/</code></td><td><code>~/.codex/skills/</code></td><td>描述任务自动匹配，或 <code>$技能名</code> 点名</td></tr>
-        <tr><td><b>Cursor</b></td><td><code>cursor</code></td><td><code>.agents/skills/</code></td><td><code>~/.cursor/skills/</code></td><td>描述任务自动匹配</td></tr>
-        <tr><td><b>GitHub Copilot</b></td><td><code>github-Muse</code></td><td><code>.agents/skills/</code></td><td><code>~/.copilot/skills/</code></td><td>描述任务自动匹配</td></tr>
-        <tr><td><b>Gemini CLI</b></td><td><code>gemini-cli</code></td><td><code>.agents/skills/</code></td><td><code>~/.gemini/skills/</code></td><td>描述任务自动匹配</td></tr>
-        <tr><td><b>OpenCode 等其余 70+</b></td><td colspan="2">多为 <code>.agents/skills/</code> 通用目录</td><td>见各工具文档</td><td>描述任务自动匹配</td></tr>
+        <tr><td data-label="智能体"><b>Claude Code</b></td><td data-label="-a 参数"><code>claude-code</code></td><td data-label="项目内目录"><code>.claude/skills/</code></td><td data-label="全局目录"><code>~/.claude/skills/</code></td><td data-label="触发方式">描述任务自动匹配，或输入 <code>/技能名</code> 点名</td></tr>
+        <tr><td data-label="智能体"><b>Codex</b></td><td data-label="-a 参数"><code>codex</code></td><td data-label="项目内目录"><code>.agents/skills/</code></td><td data-label="全局目录"><code>~/.codex/skills/</code></td><td data-label="触发方式">描述任务自动匹配，或 <code>$技能名</code> 点名</td></tr>
+        <tr><td data-label="智能体"><b>Cursor</b></td><td data-label="-a 参数"><code>cursor</code></td><td data-label="项目内目录"><code>.agents/skills/</code></td><td data-label="全局目录"><code>~/.cursor/skills/</code></td><td data-label="触发方式">描述任务自动匹配</td></tr>
+        <tr><td data-label="智能体"><b>GitHub Copilot</b></td><td data-label="-a 参数"><code>github-Muse</code></td><td data-label="项目内目录"><code>.agents/skills/</code></td><td data-label="全局目录"><code>~/.copilot/skills/</code></td><td data-label="触发方式">描述任务自动匹配</td></tr>
+        <tr><td data-label="智能体"><b>Gemini CLI</b></td><td data-label="-a 参数"><code>gemini-cli</code></td><td data-label="项目内目录"><code>.agents/skills/</code></td><td data-label="全局目录"><code>~/.gemini/skills/</code></td><td data-label="触发方式">描述任务自动匹配</td></tr>
+        <tr><td data-label="智能体"><b>OpenCode 等其余 70+</b></td><td colspan="2" data-label="-a 参数 / 项目内目录">多为 <code>.agents/skills/</code> 通用目录</td><td data-label="全局目录">见各工具文档</td><td data-label="触发方式">描述任务自动匹配</td></tr>
       </tbody>
     </table>
     </div>
@@ -357,12 +367,12 @@ footer .wrap{max-width:960px;margin:0 auto;padding:22px 16px;display:flex;gap:16
   <section id="chat">
     <h2><span class="no">6</span>③ 聊天助手：ChatGPT / Claude.ai / Gemini 网页版</h2>
     <p class="lead">这类没有终端、没有项目目录，skill 存在你的账号云端，在网页里点选或上传。三个词先分清：<b>skill</b>＝可复用指令包；<b>插件 plugin</b>＝把 skill+连接的应用打包成一个可安装单元；<b>自定义 GPT / Gem</b>＝旧式「专用聊天」，2026 年底已被两家退役并迁移为 skill/插件。</p>
-    <div style="overflow-x:auto"><table>
+    <div class="table-wrap"><table>
       <thead><tr><th>产品</th><th>装在哪</th><th>谁安装·怎么装</th><th>怎么触发</th><th>限制</th></tr></thead>
       <tbody>
-        <tr><td><b>ChatGPT</b></td><td>账号云端，侧边栏 Plugins → Skills 页签；插件目录 chatgpt.com/plugins（与 Codex 共用）</td><td>你点安装插件；自建 skill 在对话/Skills 编辑器建，或上传文件</td><td>描述匹配自动用，或 <code>@技能名</code> 调用</td><td>自定义 GPT 已于 2026-12-11 退役（部分企业延至 2027-02-28），迁移后指令变 skill、知识文件变参考文件，自定义动作不迁移；自建 skill 的计划范围以官方为准</td></tr>
-        <tr><td><b>Claude.ai</b></td><td>账号云端，Customize → Skills</td><td>你上传：先开代码执行，skill 文件夹打 ZIP（文件夹为根、含 SKILL.md），Customize → Skills → + → Create skill → Upload a skill，再打开开关；官方/伙伴 skill 点 Browse skills 直接 Add</td><td>描述匹配自动加载</td><td>ZIP 结构错（散文件在根）会失败；文件夹名须与 SKILL.md 的 name 一致</td></tr>
-        <tr><td><b>Gemini 网页版</b></td><td>账号云端，Customize → Skills</td><td>你在网页建：Customize → Skills → Create → 手工创建，粘指令、附参考文件</td><td><code>/技能名</code> 调用（将改 <code>@</code>），可叠多个，也可自动匹配</td><td>Gems 个人账号 2026-12-17 移除并自动转 skill（文件上限 100MB，音视频等不迁移）；工作/学校账号延至 2027 年</td></tr>
+        <tr><td data-label="产品"><b>ChatGPT</b></td><td data-label="装在哪">账号云端，侧边栏 Plugins → Skills 页签；插件目录 chatgpt.com/plugins（与 Codex 共用）</td><td data-label="谁安装·怎么装">你点安装插件；自建 skill 在对话/Skills 编辑器建，或上传文件</td><td data-label="怎么触发">描述匹配自动用，或 <code>@技能名</code> 调用</td><td data-label="限制">自定义 GPT 已于 2026-12-11 退役（部分企业延至 2027-02-28），迁移后指令变 skill、知识文件变参考文件，自定义动作不迁移；自建 skill 的计划范围以官方为准</td></tr>
+        <tr><td data-label="产品"><b>Claude.ai</b></td><td data-label="装在哪">账号云端，Customize → Skills</td><td data-label="谁安装·怎么装">你上传：先开代码执行，skill 文件夹打 ZIP（文件夹为根、含 SKILL.md），Customize → Skills → + → Create skill → Upload a skill，再打开开关；官方/伙伴 skill 点 Browse skills 直接 Add</td><td data-label="怎么触发">描述匹配自动加载</td><td data-label="限制">ZIP 结构错（散文件在根）会失败；文件夹名须与 SKILL.md 的 name 一致</td></tr>
+        <tr><td data-label="产品"><b>Gemini 网页版</b></td><td data-label="装在哪">账号云端，Customize → Skills</td><td data-label="谁安装·怎么装">你在网页建：Customize → Skills → Create → 手工创建，粘指令、附参考文件</td><td data-label="怎么触发"><code>/技能名</code> 调用（将改 <code>@</code>），可叠多个，也可自动匹配</td><td data-label="限制">Gems 个人账号 2026-12-17 移除并自动转 skill（文件上限 100MB，音视频等不迁移）；工作/学校账号延至 2027 年</td></tr>
       </tbody>
     </table></div>
     <div class="card" style="margin-top:14px"><h3 style="margin-bottom:6px">能市条目在这类怎么用</h3>
@@ -372,12 +382,12 @@ footer .wrap{max-width:960px;margin:0 auto;padding:22px 16px;display:flex;gap:16
   <section id="platform">
     <h2><span class="no">7</span>④ 智能体平台/工作流：扣子 Coze / Dify / n8n</h2>
     <p class="lead">这类是「搭智能体的工厂」，没有统一的 SKILL.md 安装位——能力以<b>插件、节点、工作流</b>的形式拼装。skill 的价值在这里是现成的方法论：把指令搬进提示词节点，流程照着搭。</p>
-    <div style="overflow-x:auto"><table>
+    <div class="table-wrap"><table>
       <thead><tr><th>平台</th><th>能力装在哪</th><th>谁安装·怎么装</th><th>怎么触发</th><th>限制</th></tr></thead>
       <tbody>
-        <tr><td><b>扣子 Coze</b></td><td>Bot 的插件市场、工作流画布节点、知识库</td><td>你在平台拖拽添加插件/节点、写提示词，发布到微信/飞书/抖音等渠道</td><td>用户与 Bot 对话、工作流运行、API 调用</td><td>插件是平台生态内的，不能直接装 SKILL.md 文件夹</td></tr>
-        <tr><td><b>Dify</b></td><td>应用的工作流节点、插件市场（工具/模型/集成）、知识库 RAG</td><td>你在画布编排节点、装插件；可开源自部署</td><td>Web 应用对话、REST API、工作流运行</td><td>同上，skill 指令需改写进 LLM 节点提示词</td></tr>
-        <tr><td><b>n8n</b></td><td>工作流画布的 200+ 集成节点、AI Agent 节点、社区节点</td><td>你拖节点连线、装社区节点；也可经 MCP 被 Claude Code/Codex 调用</td><td>定时、Webhook、事件触发自动运行</td><td>偏自动化胶水层，无 skill 目录概念</td></tr>
+        <tr><td data-label="平台"><b>扣子 Coze</b></td><td data-label="能力装在哪">Bot 的插件市场、工作流画布节点、知识库</td><td data-label="谁安装·怎么装">你在平台拖拽添加插件/节点、写提示词，发布到微信/飞书/抖音等渠道</td><td data-label="怎么触发">用户与 Bot 对话、工作流运行、API 调用</td><td data-label="限制">插件是平台生态内的，不能直接装 SKILL.md 文件夹</td></tr>
+        <tr><td data-label="平台"><b>Dify</b></td><td data-label="能力装在哪">应用的工作流节点、插件市场（工具/模型/集成）、知识库 RAG</td><td data-label="谁安装·怎么装">你在画布编排节点、装插件；可开源自部署</td><td data-label="怎么触发">Web 应用对话、REST API、工作流运行</td><td data-label="限制">同上，skill 指令需改写进 LLM 节点提示词</td></tr>
+        <tr><td data-label="平台"><b>n8n</b></td><td data-label="能力装在哪">工作流画布的 200+ 集成节点、AI Agent 节点、社区节点</td><td data-label="谁安装·怎么装">你拖节点连线、装社区节点；也可经 MCP 被 Claude Code/Codex 调用</td><td data-label="怎么触发">定时、Webhook、事件触发自动运行</td><td data-label="限制">偏自动化胶水层，无 skill 目录概念</td></tr>
       </tbody>
     </table></div>
     <div class="card" style="margin-top:14px"><h3 style="margin-bottom:6px">能市条目在这类怎么用</h3>
@@ -387,14 +397,14 @@ footer .wrap{max-width:960px;margin:0 auto;padding:22px 16px;display:flex;gap:16
   <section id="enterprise">
     <h2><span class="no">8</span>⑤ 企业/团队智能体：管理员统一分发</h2>
     <p class="lead">团队场景不靠每人自己装：管理员审一次，推给全员或指定组，还能设审核与扫描策略。</p>
-    <div style="overflow-x:auto"><table>
+    <div class="table-wrap"><table>
       <thead><tr><th>产品</th><th>装在哪</th><th>谁安装·怎么装</th><th>怎么触发</th><th>限制</th></tr></thead>
       <tbody>
-        <tr><td><b>Claude Team/Enterprise</b></td><td>Organization settings → Plugins &amp; skills（组织 skill）；私有 GitHub 仓插件市场</td><td>组织 owner 上传 skill ZIP，全员默认启用（成员可关不可删）；Enterprise 可打包插件按组下发；成员投稿可设「需审核」</td><td>成员在网页/桌面/Cowork/Claude Code 对话自动匹配</td><td>需 Team/Enterprise 计划且开代码执行；组织市场须私有/内部仓</td></tr>
-        <tr><td><b>ChatGPT Enterprise/Edu</b></td><td>Workspace settings → Plugins（私有插件目录）</td><td>管理员从 GitHub 仓导入插件，设「可安装/默认安装」，可按角色开权限</td><td>成员对话自动匹配</td><td>企业版插件默认关，需管理员先开</td></tr>
-        <tr><td><b>Cursor 团队</b></td><td>团队插件市场</td><td>管理员维护团队市场，成员一键装</td><td>编辑器内任务自动匹配</td><td>以团队计划与官方文档为准</td></tr>
-        <tr><td><b>Codex / Copilot</b></td><td>仓库内 <code>.agents/skills/</code> 等目录随代码分发</td><td>暂无组织级 skill 设置，靠仓库提交+插件分发</td><td>项目内任务自动匹配</td><td>无中央开关，治理靠代码评审</td></tr>
-        <tr><td><b>私有注册表</b></td><td>自建 registry 服务器</td><td>平台团队发布、扫描、审计，成员按需拉取</td><td>同各自智能体</td><td>要自建自维护，适合规模大的组织</td></tr>
+        <tr><td data-label="产品"><b>Claude Team/Enterprise</b></td><td data-label="装在哪">Organization settings → Plugins &amp; skills（组织 skill）；私有 GitHub 仓插件市场</td><td data-label="谁安装·怎么装">组织 owner 上传 skill ZIP，全员默认启用（成员可关不可删）；Enterprise 可打包插件按组下发；成员投稿可设「需审核」</td><td data-label="怎么触发">成员在网页/桌面/Cowork/Claude Code 对话自动匹配</td><td data-label="限制">需 Team/Enterprise 计划且开代码执行；组织市场须私有/内部仓</td></tr>
+        <tr><td data-label="产品"><b>ChatGPT Enterprise/Edu</b></td><td data-label="装在哪">Workspace settings → Plugins（私有插件目录）</td><td data-label="谁安装·怎么装">管理员从 GitHub 仓导入插件，设「可安装/默认安装」，可按角色开权限</td><td data-label="怎么触发">成员对话自动匹配</td><td data-label="限制">企业版插件默认关，需管理员先开</td></tr>
+        <tr><td data-label="产品"><b>Cursor 团队</b></td><td data-label="装在哪">团队插件市场</td><td data-label="谁安装·怎么装">管理员维护团队市场，成员一键装</td><td data-label="怎么触发">编辑器内任务自动匹配</td><td data-label="限制">以团队计划与官方文档为准</td></tr>
+        <tr><td data-label="产品"><b>Codex / Copilot</b></td><td data-label="装在哪">仓库内 <code>.agents/skills/</code> 等目录随代码分发</td><td data-label="谁安装·怎么装">暂无组织级 skill 设置，靠仓库提交+插件分发</td><td data-label="怎么触发">项目内任务自动匹配</td><td data-label="限制">无中央开关，治理靠代码评审</td></tr>
+        <tr><td data-label="产品"><b>私有注册表</b></td><td data-label="装在哪">自建 registry 服务器</td><td data-label="谁安装·怎么装">平台团队发布、扫描、审计，成员按需拉取</td><td data-label="怎么触发">同各自智能体</td><td data-label="限制">要自建自维护，适合规模大的组织</td></tr>
       </tbody>
     </table></div>
     <div class="card" style="margin-top:14px"><h3 style="margin-bottom:6px">能市条目在这类怎么用</h3>
@@ -404,16 +414,16 @@ footer .wrap{max-width:960px;margin:0 auto;padding:22px 16px;display:flex;gap:16
   <section id="compare">
     <h2><span class="no">9</span>对照小结：编码类 vs 个人智能体</h2>
     <p class="lead">同一个 skill，两种装法。区别不在 skill 本身，在智能体住在哪、谁动手。</p>
-    <div style="overflow-x:auto"><table>
+    <div class="table-wrap"><table>
       <thead><tr><th></th><th>A 轨 · 编码类智能体</th><th>B 轨 · 个人智能体</th></tr></thead>
       <tbody>
-        <tr><td><b>代表</b></td><td>Claude Code、Codex、Cursor、Copilot、Gemini CLI</td><td>Muse 这类个人智能体</td></tr>
-        <tr><td><b>谁安装</b></td><td>你自己敲命令</td><td>智能体替你装，你发链接/名字</td></tr>
-        <tr><td><b>怎么装</b></td><td><code>npx skills add owner/repo --skill 名</code>，或手动拷文件夹</td><td>对话里一句话：「装一下这个 skill」</td></tr>
-        <tr><td><b>装在哪</b></td><td>项目目录 <code>.claude/skills/</code>、<code>.agents/skills/</code> 等，或全局目录</td><td>智能体自己的 custom-skills 目录</td></tr>
-        <tr><td><b>怎么触发</b></td><td>描述任务自动匹配，或 <code>/技能名</code>、<code>$技能名</code> 点名</td><td>正常说话自动匹配，或点名「用 XX skill」</td></tr>
-        <tr><td><b>谁维护</b></td><td>你跑 <code>npx skills update/remove</code></td><td>智能体维护，你一句话交代</td></tr>
-        <tr><td><b>安全核查</b></td><td>装前自己读 SKILL.md（见第 10 节）</td><td>智能体装前通读核查，可疑先报告</td></tr>
+        <tr><td data-label=""><b>代表</b></td><td data-label="A 轨 · 编码类智能体">Claude Code、Codex、Cursor、Copilot、Gemini CLI</td><td data-label="B 轨 · 个人智能体">Muse 这类个人智能体</td></tr>
+        <tr><td data-label=""><b>谁安装</b></td><td data-label="A 轨 · 编码类智能体">你自己敲命令</td><td data-label="B 轨 · 个人智能体">智能体替你装，你发链接/名字</td></tr>
+        <tr><td data-label=""><b>怎么装</b></td><td data-label="A 轨 · 编码类智能体"><code>npx skills add owner/repo --skill 名</code>，或手动拷文件夹</td><td data-label="B 轨 · 个人智能体">对话里一句话：「装一下这个 skill」</td></tr>
+        <tr><td data-label=""><b>装在哪</b></td><td data-label="A 轨 · 编码类智能体">项目目录 <code>.claude/skills/</code>、<code>.agents/skills/</code> 等，或全局目录</td><td data-label="B 轨 · 个人智能体">智能体自己的 custom-skills 目录</td></tr>
+        <tr><td data-label=""><b>怎么触发</b></td><td data-label="A 轨 · 编码类智能体">描述任务自动匹配，或 <code>/技能名</code>、<code>$技能名</code> 点名</td><td data-label="B 轨 · 个人智能体">正常说话自动匹配，或点名「用 XX skill」</td></tr>
+        <tr><td data-label=""><b>谁维护</b></td><td data-label="A 轨 · 编码类智能体">你跑 <code>npx skills update/remove</code></td><td data-label="B 轨 · 个人智能体">智能体维护，你一句话交代</td></tr>
+        <tr><td data-label=""><b>安全核查</b></td><td data-label="A 轨 · 编码类智能体">装前自己读 SKILL.md（见第 10 节）</td><td data-label="B 轨 · 个人智能体">智能体装前通读核查，可疑先报告</td></tr>
       </tbody>
     </table></div>
   </section>
