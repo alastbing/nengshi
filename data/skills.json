@@ -1963,7 +1963,7 @@
    "safety": "B：自有实测，纯 SKILL.md 文档、无脚本；syndication 为非官方端点可能失效，只读单帖勿批量",
    "stars": 0,
    "stars_verified_at": "2026-12-17",
-   "tagline_zh": "免登录获取X数据三级级联：fxtwitter抓单帖、syndication读长串/回复/引用/Article、浏览器兜底，含实测命令与字段说明。",
+   "tagline_zh": "免登录抓X单帖：fxtwitter全文优先，syndication补链接卡片/媒体；两端均无回复链与搜索，边界如实标注。",
    "type": "skill",
    "updated_at": "2026-12-17",
    "url": "https://github.com/alastbing/agent-skills"
