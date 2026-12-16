@@ -105,6 +105,12 @@ footer .wrap{max-width:1180px;margin:0 auto;padding:22px 16px;display:flex;gap:1
   dialog{padding:20px 16px}
   footer .wrap{padding:18px 12px}
 }
+.finder-strip{margin-top:14px;background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:14px 16px;display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+.finder-strip .fs-text{flex:1 1 220px;min-width:0}
+.finder-strip b{font-size:15px}
+.finder-strip p{color:var(--muted);font-size:13px;margin-top:2px}
+.finder-strip .fs-btns{display:flex;gap:8px;flex-wrap:wrap}
+@media(max-width:640px){.finder-strip{padding:12px}.finder-strip .fs-btns{width:100%}.finder-strip .copy{flex:1}}
 </style>
 <meta property="og:title" content="能市 NengShi · AI Agent Skills Store">
 <meta property="og:description" content="中文精选 · 实测上架 · 安全评级，全领域 AI Agent Skill 精选商店。">
@@ -132,6 +138,10 @@ footer .wrap{max-width:1180px;margin:0 auto;padding:22px 16px;display:flex;gap:1
       <p>全领域 AI Agent Skill 精选商店。每条经仓库核验，实测过的打实测徽章，编码智能体复制安装命令，个人智能体复制一句话发过去即可装。第一次用？看<a href="guide.html" style="color:var(--amber-bright);font-weight:600">《智能体如何使用 Skill》图文指南</a>，三步上手。</p>
       <div class="stats" id="stats"></div>
     </div>
+  </section>
+  <section class="finder-strip" aria-label="安装能市找技能">
+    <div class="fs-text"><b>装上能市找技能，智能体先查能市再查全网</b><p>nengshi-skill-finder · 四级级联：能市精选 → skills.sh → GitHub → 全网，确认后才安装。</p></div>
+    <div class="fs-btns"><button class="copy" data-copy="npx skills add alastbing/nengshi --skill nengshi-skill-finder">复制 npx 命令</button><button class="copy agent-copy" data-copy="帮我安装这个 skill：能市找技能 NengShi Skill Finder（alastbing/nengshi），源仓库 https://github.com/alastbing/nengshi ，装好告诉我怎么触发。">复制给个人智能体</button></div>
   </section>
   <nav class="tabs" id="tabs" role="tablist" aria-label="分类"></nav>
   <div style="display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-top:10px">
