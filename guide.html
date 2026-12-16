@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>智能体如何使用 Skill — 能市 NengShi 使用指南</title>
-<meta name="description" content="三步把 skill 装进 Claude Code / Codex / Cursor 等智能体：能市挑 skill、复制安装命令、智能体里触发使用。含各智能体安装位置、手动安装、安全须知与常见问题。">
+<meta name="description" content="智能体如何使用 skill：编码类（Claude Code/Codex/Cursor）npx 命令自装，个人智能体（Muse 类）发链接替你装。含双轨对照、安装位置、安全须知与常见问题。">
 <link rel="icon" href="assets/icon-192.png">
 <style>
 :root{
@@ -81,7 +81,19 @@ details p{color:var(--muted);font-size:14px;margin-top:8px}
 .cta a.btn{background:var(--amber);color:#fff;font-weight:700;text-decoration:none;padding:11px 22px;border-radius:999px;margin-left:auto}
 footer{border-top:1px solid var(--border);color:var(--muted);font-size:13px}
 footer .wrap{max-width:960px;margin:0 auto;padding:22px 16px;display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between}
-@media(max-width:760px){
+
+.tracks{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:18px}
+.track{display:block;text-decoration:none;background:var(--surface);border:2px solid var(--border);border-radius:var(--radius);padding:18px;box-shadow:var(--shadow);color:var(--text)}
+.track:hover{border-color:var(--teal-bright)}
+.track .tag{display:inline-block;font-size:12px;font-weight:700;padding:2px 10px;border-radius:999px;color:#fff;margin-bottom:8px}
+.track.a .tag{background:var(--ink)} .track.b .tag{background:var(--amber)}
+.track h3{font-size:17px;margin-bottom:4px}.track p{color:var(--muted);font-size:14px}
+.chat{display:grid;gap:10px}
+.bubble{max-width:82%;padding:10px 14px;border-radius:16px;font-size:14.5px}
+.bubble.me{justify-self:end;background:var(--teal);color:#fff;border-bottom-right-radius:4px}
+.bubble.agent{justify-self:start;background:var(--surface2);color:var(--text);border-bottom-left-radius:4px}
+.bubble small{display:block;opacity:.75;font-size:12px;margin-bottom:2px}
+@media(max-width:760px){.tracks{grid-template-columns:1fr}
   .grid2,.grid3{grid-template-columns:1fr}
   .steps{grid-template-columns:1fr}
   .arrow{transform:rotate(90deg);padding:2px 0}
@@ -110,13 +122,23 @@ footer .wrap{max-width:960px;margin:0 auto;padding:22px 16px;display:flex;gap:16
     <img src="assets/icon-512.png" alt="小熊向上抛 skill">
     <div>
       <h1>智能体如何使用 Skill</h1>
-      <p>Skill 是给 AI 智能体的「技能包」：装一次，Claude Code、Codex、Cursor 等智能体就学会一套新本事。这一页用三步讲清怎么挑、怎么装、怎么用。</p>
+      <p>Skill 是给 AI 智能体的「技能包」：装一次，智能体就学会一套新本事。但装法分两类——编码类智能体自己装，个人智能体替你装。先认准你用的是哪类，再看对应那一轨。</p>
     </div>
   </section>
 
+
+  <div class="tracks" role="navigation" aria-label="双轨选择">
+    <a class="track a" href="#steps"><span class="tag">A 轨 · 编码类智能体</span>
+      <h3>💻 Claude Code / Codex / Cursor…</h3>
+      <p>在电脑终端里干活的编程助手。<b>你自己装</b>：复制一条 <code class="inline">npx skills add</code> 命令，装进项目目录。→ 看第 2–4 节</p></a>
+    <a class="track b" href="#personal"><span class="tag">B 轨 · 个人智能体</span>
+      <h3>🐻 Muse 这类个人智能体</h3>
+      <p>陪你聊天办事的个人助手。<b>不用你装</b>：把 skill 链接或名字发给它，它替你装好维护，你正常说话就能用。→ 看第 5 节</p></a>
+  </div>
+
   <nav class="toc" aria-label="本页目录">
     <a href="#what">Skill 是什么</a><a href="#steps">三步使用</a><a href="#agents">各智能体</a>
-    <a href="#manual">手动安装</a><a href="#safety">安全须知</a><a href="#faq">常见问题</a>
+    <a href="#manual">手动安装</a><a href="#personal">B轨·个人智能体</a><a href="#compare">双轨对照</a><a href="#safety">安全须知</a><a href="#faq">常见问题</a>
   </nav>
 
   <section id="what">
@@ -154,7 +176,7 @@ footer .wrap{max-width:960px;margin:0 auto;padding:22px 16px;display:flex;gap:16
   </section>
 
   <section id="steps">
-    <h2><span class="no">2</span>三步使用</h2>
+    <h2><span class="no">2</span>A 轨 · 编码类：三步使用</h2>
     <p class="lead">从挑到用，最快一分钟。安装走开源工具 <code class="inline">npx skills</code>（skills.sh），需要电脑装有 Node.js。</p>
     <div class="steps">
       <div class="card step">
@@ -220,7 +242,7 @@ footer .wrap{max-width:960px;margin:0 auto;padding:22px 16px;display:flex;gap:16
   </section>
 
   <section id="agents">
-    <h2><span class="no">3</span>各智能体：装在哪、怎么触发</h2>
+    <h2><span class="no">3</span>A 轨 · 各编码智能体：装在哪、怎么触发</h2>
     <p class="lead"><code class="inline">npx skills</code> 支持 79 个智能体，命令会自动放进对应目录。下面是主流几个的落点与触发方式，手动安装时照此放文件夹即可。</p>
     <div style="overflow-x:auto">
     <table>
@@ -239,7 +261,7 @@ footer .wrap{max-width:960px;margin:0 auto;padding:22px 16px;display:flex;gap:16
   </section>
 
   <section id="manual">
-    <h2><span class="no">4</span>手动安装（不用 npx）</h2>
+    <h2><span class="no">4</span>A 轨 · 手动安装（不用 npx）</h2>
     <p class="lead">没装 Node.js、或想先审后装时，手动三步同样简单：</p>
     <div class="card">
       <ul class="tick">
@@ -253,8 +275,60 @@ footer .wrap{max-width:960px;margin:0 auto;padding:22px 16px;display:flex;gap:16
     </div>
   </section>
 
+
+  <section id="personal">
+    <h2><span class="no">5</span>B 轨 · 个人智能体（Muse 这类）：发一句话就行</h2>
+    <p class="lead">个人智能体不住在你的项目目录里，它有自己的工作区。所以 skill 不用你下载、不用敲命令——你负责挑，它负责装和维护。</p>
+    <div class="steps">
+      <div class="card step"><span class="num">第 1 步</span><h3>🛒 在能市挑 skill</h3>
+        <p>和 A 轨一样逛能市，记下 skill 名字，或复制卡片详情里的源仓库链接。</p></div>
+      <div class="arrow" aria-hidden="true">→</div>
+      <div class="card step"><span class="num">第 2 步</span><h3>💬 发给你的智能体</h3>
+        <p>一句话即可：「装一下这个 skill：链接」或「把能市的 XX skill 装上」。它会把 SKILL.md 放进自己的 custom-skills 目录，并先通读做安全核查。</p></div>
+      <div class="arrow" aria-hidden="true">→</div>
+      <div class="card step"><span class="num">第 3 步</span><h3>🐻 正常说话就能用</h3>
+        <p>不用调用命令。任务对上时它自动按 skill 流程做；想指定就点名：「用 XX skill 帮我……」。</p></div>
+    </div>
+    <div class="grid2" style="margin-top:16px">
+      <figure class="card"><div class="chat" role="img" aria-label="与个人智能体对话示意：用户发 skill 链接，智能体回复已装好并通过安全核查，用户点名使用">
+        <div class="bubble me"><small>你</small>装一下这个 skill：github.com/owner/repo</div>
+        <div class="bubble agent"><small>个人智能体 🐻</small>已装好 ✓ 通读过 SKILL.md，无脚本、无外连，安全核查通过。以后这类任务我自动按它做。</div>
+        <div class="bubble me"><small>你</small>用它帮我处理这份文件</div>
+        <div class="bubble agent"><small>个人智能体 🐻</small>好，按 skill 流程开工……</div>
+      </div><figcaption>全程对话完成，没有终端、没有命令</figcaption></figure>
+      <div class="card">
+        <h3 style="margin-bottom:10px">B 轨要点</h3>
+        <ul class="tick">
+          <li><b>谁安装</b>：智能体自己装，你只发链接或名字。</li>
+          <li><b>装在哪</b>：智能体自己的 custom-skills 目录，不占你的项目。</li>
+          <li><b>安全核查</b>：装前它先通读 SKILL.md，有可疑指令或脚本会先告诉你。</li>
+          <li><b>怎么触发</b>：正常说话自动匹配，或点名「用 XX skill」。</li>
+          <li><b>自有 skill 同理</b>：你自己写的、能市自有条目，发名字即装。</li>
+          <li><b>维护</b>：更新、卸载也是一句话，它替你处理。</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="compare">
+    <h2><span class="no">6</span>双轨对照：一眼分清</h2>
+    <p class="lead">同一个 skill，两种装法。区别不在 skill 本身，在智能体住在哪、谁动手。</p>
+    <div style="overflow-x:auto"><table>
+      <thead><tr><th></th><th>A 轨 · 编码类智能体</th><th>B 轨 · 个人智能体</th></tr></thead>
+      <tbody>
+        <tr><td><b>代表</b></td><td>Claude Code、Codex、Cursor、Copilot、Gemini CLI</td><td>Muse 这类个人智能体</td></tr>
+        <tr><td><b>谁安装</b></td><td>你自己敲命令</td><td>智能体替你装，你发链接/名字</td></tr>
+        <tr><td><b>怎么装</b></td><td><code>npx skills add owner/repo --skill 名</code>，或手动拷文件夹</td><td>对话里一句话：「装一下这个 skill」</td></tr>
+        <tr><td><b>装在哪</b></td><td>项目目录 <code>.claude/skills/</code>、<code>.agents/skills/</code> 等，或全局目录</td><td>智能体自己的 custom-skills 目录</td></tr>
+        <tr><td><b>怎么触发</b></td><td>描述任务自动匹配，或 <code>/技能名</code>、<code>$技能名</code> 点名</td><td>正常说话自动匹配，或点名「用 XX skill」</td></tr>
+        <tr><td><b>谁维护</b></td><td>你跑 <code>npx skills update/remove</code></td><td>智能体维护，你一句话交代</td></tr>
+        <tr><td><b>安全核查</b></td><td>装前自己读 SKILL.md（见第 7 节）</td><td>智能体装前通读核查，可疑先报告</td></tr>
+      </tbody>
+    </table></div>
+  </section>
+
   <section id="safety">
-    <h2><span class="no">5</span>安全须知</h2>
+    <h2><span class="no">7</span>安全须知（双轨通用）</h2>
     <p class="lead">Skill 本质是「给智能体的指令 + 可能的脚本」，装之前花一分钟看一眼，等于给自己的电脑把关。能市每条都标了安全评级（A 较好 / B 一般 / C 谨慎），但评级是静态审查参考，不是安全保证。</p>
     <div class="grid2">
       <div class="card">
@@ -278,7 +352,7 @@ footer .wrap{max-width:960px;margin:0 auto;padding:22px 16px;display:flex;gap:16
   </section>
 
   <section id="faq">
-    <h2><span class="no">6</span>常见问题</h2>
+    <h2><span class="no">8</span>常见问题</h2>
     <details><summary>装了 skill，智能体没反应怎么办？</summary>
       <p>先新开会话（多数智能体启动时才扫描 skill 目录）；再确认文件夹位置对（见第 3 节表格）、<code class="inline">SKILL.md</code> 在文件夹根部；最后试着点名触发：「用 XX skill 做……」。任务描述太泛时自动匹配也可能不触发，写清任务类型即可。</p></details>
     <details><summary>一个仓库有好几个 skill，只想要其中一个？</summary>
@@ -288,9 +362,11 @@ footer .wrap{max-width:960px;margin:0 auto;padding:22px 16px;display:flex;gap:16
     <details><summary>没有 Node.js，能用吗？</summary>
       <p>能，走第 4 节手动安装：下载仓库、把 skill 文件夹拷进智能体目录即可，全程不用 npx。或到 nodejs.org 装一次 Node.js，以后所有 skill 一条命令搞定。</p></details>
     <details><summary>skill 会不会偷看我的文件或密钥？</summary>
-      <p>纯 SKILL.md 的 skill 只是指令文本，本身不运行代码；风险来自它指挥智能体做的事和附带脚本。所以装前读 SKILL.md、看安全评级，密钥类信息永远不要写给 skill（见第 5 节）。</p></details>
+      <p>纯 SKILL.md 的 skill 只是指令文本，本身不运行代码；风险来自它指挥智能体做的事和附带脚本。所以装前读 SKILL.md、看安全评级，密钥类信息永远不要写给 skill（见第 7 节）。</p></details>
     <details><summary>怎么更新或卸载？</summary>
       <p><code class="inline">npx skills update</code> 更新已装 skill，<code class="inline">npx skills remove 技能名</code> 卸载；手动安装的重新下载覆盖、或删掉文件夹即可。</p></details>
+    <details><summary>我用的是 Muse 这类个人智能体，也要敲 npx 命令吗？</summary>
+      <p>不用，那是 A 轨编码类的装法。你走 B 轨（第 5 节）：把 skill 链接或名字发给智能体，它替你装进 custom-skills 并做安全核查，你正常说话或点名即可。</p></details>
     <details><summary>能市的 skill 收费吗？</summary>
       <p>不收费。能市是免费精选目录，不托管文件本体，安装命令直达源仓库；skill 本身的许可证以源仓库为准，卡片详情里有标注。</p></details>
   </section>
