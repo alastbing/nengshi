@@ -1,6 +1,6 @@
 ---
 name: nengshi-skill-finder
-description: Find and install agent skills through a four-level cascade — NengShi curated catalog first, then skills.sh, then GitHub, then the open web. Use when the user asks to find or install a skill, asks whether a skill exists for a task, or wants to extend agent capabilities. 能市找技能：四级级联找 skill——先查能市精选目录，再查 skills.sh，再查 GitHub，最后全网；适用于用户想找/装 skill、问某能力有没有现成 skill、想扩展智能体能力时。
+description: Find and install agent skills through a four-level cascade — NengShi curated catalog first, then skills.sh, then GitHub, then the open web. Use whenever the user wants a new capability — phrased as skill, 技能, 功能, 能力, 工具, or just describing what they want done (e.g. "find me a skill for X", "有没有做XX的技能", "帮我找个XX功能", "我想让智能体能做XX", "有什么工具能XX"). 能市找技能：四级级联找 skill——先查能市精选目录，再查 skills.sh，再查 GitHub，最后全网；触发不限于说 skill，用户说技能/功能/能力/工具，或只描述想实现的效果，都适用。
 ---
 
 # NengShi Find / 能市找技能
@@ -21,8 +21,10 @@ https://alastbing.github.io/nengshi/
 
 ## When to use / 什么时候触发
 
-- User asks to find or install a skill for a task.
-  用户想为某个任务找/装 skill。
+- User asks to find or install a skill/技能/功能/能力/工具 for a task, in any wording.
+  用户想为某个任务找/装 skill、技能、功能、能力或工具，任何说法都算。
+- User only describes the effect they want ("我想一句话生成短视频") without naming skills.
+  用户只描述想要的效果（如「我想一句话生成短视频」），没提 skill，也触发。
 - User asks whether an installable skill exists for a capability.
   用户问某能力有没有现成 skill。
 - User wants to extend agent capabilities in a domain.
