@@ -64,7 +64,14 @@ main{max-width:1180px;margin:0 auto;padding:18px 16px 60px}
 .meta{font-size:12.5px;color:var(--muted);display:flex;gap:12px;flex-wrap:wrap}
 .install{display:flex;gap:8px}
 .install code{flex:1;min-width:0;background:var(--surface2);border-radius:8px;padding:7px 10px;font-size:12px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-family:ui-monospace,Menlo,monospace}
-.copy{border:none;background:var(--teal);color:#fff;border-radius:8px;padding:7px 14px;font-size:13px;font-weight:600}
+.copy{border:none;background:var(--teal);color:#fff;border-radius:8px;padding:7px 14px;font-size:13px;font-weight:600;flex:0 0 auto;white-space:nowrap}
+.agent-install{display:flex;gap:8px;align-items:stretch;min-width:0}
+.agent-install .agent-text{flex:1;min-width:0;background:#E3F4EC;border:1px solid #BFE6D4;color:#14532D;border-radius:8px;padding:7px 10px;font-size:12px;line-height:1.5;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.agent-label{display:inline-block;background:#0E7C6B;color:#fff;border-radius:999px;padding:0 8px;margin-right:6px;font-size:11px;font-weight:700;line-height:1.7;vertical-align:1px}
+.agent-copy{background:#178A5B}
+[data-theme="dark"] .agent-install .agent-text{background:#123B2C;border-color:#1E5B43;color:#B9EAD3}
+[data-theme="dark"] .agent-label{background:#17B39A;color:#06281F}
+dialog .agent-install{margin-top:8px}
 .empty{color:var(--muted);padding:40px 0;text-align:center}
 dialog{border:none;border-radius:20px;background:var(--surface);color:var(--text);max-width:560px;width:calc(100% - 32px);padding:26px;margin:auto}
 dialog::backdrop{background:rgba(15,27,45,.55)}
@@ -115,7 +122,7 @@ footer .wrap{max-width:1180px;margin:0 auto;padding:22px 16px;display:flex;gap:1
     <img src="assets/icon-512.png" alt="小熊向上抛 skill">
     <div>
       <h1>中文精选 · 实测上架 · 安全评级</h1>
-      <p>全领域 AI Agent Skill 精选商店。每条经仓库核验，实测过的打实测徽章，安装命令一键复制，装进 Claude Code / Codex / Cursor 等智能体。第一次用？看<a href="guide.html" style="color:var(--amber-bright);font-weight:600">《智能体如何使用 Skill》图文指南</a>，三步上手。</p>
+      <p>全领域 AI Agent Skill 精选商店。每条经仓库核验，实测过的打实测徽章，编码智能体复制安装命令，个人智能体复制一句话发过去即可装。第一次用？看<a href="guide.html" style="color:var(--amber-bright);font-weight:600">《智能体如何使用 Skill》图文指南</a>，三步上手。</p>
       <div class="stats" id="stats"></div>
     </div>
   </section>
@@ -146,12 +153,22 @@ footer .wrap{max-width:1180px;margin:0 auto;padding:22px 16px;display:flex;gap:1
   <p id="dTag" style="margin-top:12px"></p>
   <dl id="dMeta"></dl>
   <div class="install"><code id="dInstall"></code><button class="copy" id="dCopy">复制安装命令</button></div>
+  <div class="agent-install"><div class="agent-text" id="dAgentText"></div><button class="copy agent-copy" id="dAgentCopy">复制</button></div>
 </dialog>
 <script>
 const CATS=["全部","开发编程","设计创意","数据分析","电商运营","办公效率","内容创作","金融财经","生活成长","智能体工具"];
 let DATA=[],cat="全部",query="",sortMode="stars",testedOnly=false;
 const $=s=>document.querySelector(s);
 function fmtStars(n){if(n==null)return"—";if(n>=1000)return (n/1000).toFixed(1).replace(/\.0$/,"")+"k";return ""+n}
+function esc(t){return String(t??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
+function agentPrompt(s){
+  const kind=s.type==="tool"?"工具":"skill";
+  return `帮我安装这个 ${kind}：${s.name_zh} ${s.name_en}（${s.repo}），源仓库 ${s.url} ，装好告诉我怎么触发。`;
+}
+function agentBoxHtml(s){
+  const p=agentPrompt(s);
+  return `<div class="agent-install"><div class="agent-text" title="${esc(p)}"><span class="agent-label">发给个人智能体</span>${esc(p)}</div><button class="copy agent-copy" data-agent="${esc(s.id)}" aria-label="复制发给个人智能体的安装话术">复制</button></div>`;
+}
 function badgeHtml(s){
   let h=s.badge==="tested"?'<span class="badge b-tested">✓ 实测</span>':'<span class="badge b-verified">已核验</span>';
   const g=(s.safety||"").charAt(0);if(g)h+=`<span class="badge ${g==="A"?"b-safe-a":"b-safe-b"}">安全 ${g}</span>`;
@@ -184,9 +201,11 @@ function render(){
       <p>${s.tagline_zh}</p>
       <div class="meta"><span>★ ${fmtStars(s.stars)}</span><span>${s.repo}</span></div>
       <div class="install"><code title="${s.install}">${s.install}</code><button class="copy" data-copy="${s.install}">复制</button></div>
+      ${agentBoxHtml(s)}
       <button class="tab" data-detail="${s.id}" style="align-self:flex-start">详情</button>
     </article>`).join("");
   document.querySelectorAll("[data-copy]").forEach(b=>b.onclick=()=>copyText(b,b.dataset.copy));
+  document.querySelectorAll("[data-agent]").forEach(b=>b.onclick=()=>{const s=DATA.find(x=>x.id===b.dataset.agent);if(s)copyText(b,agentPrompt(s))});
   document.querySelectorAll("[data-detail]").forEach(b=>b.onclick=()=>showDetail(b.dataset.detail));
 }
 function copyText(btn,text){
@@ -205,6 +224,10 @@ function showDetail(id){
     <dt>类型</dt><dd>${s.type==="tool"?"工具（非 SKILL.md）":"Skill（SKILL.md）"}</dd>`;
   $("#dInstall").textContent=s.install;
   $("#dCopy").onclick=e=>copyText(e.target,s.install);
+  const p=agentPrompt(s);
+  $("#dAgentText").title=p;
+  $("#dAgentText").innerHTML=`<span class="agent-label">发给个人智能体</span>${esc(p)}`;
+  $("#dAgentCopy").onclick=e=>copyText(e.target,p);
   $("#detail").showModal();
 }
 $("#dClose").onclick=()=>$("#detail").close();
