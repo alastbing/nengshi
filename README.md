@@ -1,0 +1,35 @@
+# 能市 NengShi
+
+中文精选 · 实测上架 · 安全评级 — 全领域 AI Agent Skill 精选商店（静态站，免费）。
+
+Chinese-curated AI Agent Skill store: hand-picked across all domains, tested before listing, safety-rated, one-command install.
+
+## 是什么 / What
+
+- 每条 skill 经源仓库与星标核验；真装过的打「实测」徽章，其余标「已核验」
+- 安全评级 A/B 为静态审查参考，非安全保证
+- 不托管文件本体，安装命令直达源仓库：`npx skills add owner/repo`
+- Every entry is verified against its source repo; "tested" badge means we actually installed it
+- Safety grades are static-review references, not guarantees
+- No file hosting — install commands point straight to source repos
+
+## 结构 / Structure
+
+```
+nengshi/
+├── index.html        # 静态单页商店 / static single-page store
+├── data/skills.json  # 精选条目数据 / curated entries
+└── assets/           # 小熊 logo 与图标 / bear logo & icons
+```
+
+## 本地预览 / Local preview
+
+```bash
+python3 -m http.server 8000
+# 打开 http://localhost:8000
+```
+
+## 收录标准 / Listing criteria
+
+真实仓库、中文说明自写、不编造安装量；常驻精选有上限，只换不增。
+Real repos only, original Chinese descriptions, no fabricated install counts; capped catalog, swap-not-grow.
