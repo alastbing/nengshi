@@ -19,6 +19,8 @@ Chinese-curated AI Agent Skill store: hand-picked across all domains, tested bef
 nengshi/
 ├── index.html        # 静态单页商店 / static single-page store
 ├── data/skills.json  # 精选条目数据 / curated entries
+├── skills/           # 能市找技能 finder / nengshi-skill-finder skill
+├── backend/          # 后端最小版（未部署）：安装量/社区收录 Worker+D1 / backend (not deployed)
 └── assets/           # 小熊 logo 与图标 / bear logo & icons
 ```
 
@@ -35,5 +37,5 @@ python3 -m http.server 8000
 
 ## 收录标准 / Listing criteria
 
-真实仓库、中文说明自写、不编造安装量；常驻精选有上限，只换不增。
-Real repos only, original Chinese descriptions, no fabricated install counts; capped catalog, swap-not-grow.
+真实仓库、中文说明自写、不编造安装量；常驻精选有上限，只换不增。社区收录经自动核验与精选隔离展示，安装量为上报口径（见 backend/PRIVACY.md）。
+Real repos only, original Chinese descriptions, no fabricated install counts; capped catalog, swap-not-grow. Community listings are auto-verified and shown separately; install counts are reported counts (see backend/PRIVACY.md).

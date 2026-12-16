@@ -164,6 +164,39 @@ from its `description`. Offer a first test run.
 装好后一两句话告诉用户怎么触发：从新 skill 的 description 提炼
 触发话术或场景，并提议跑一次首测。
 
+## Step 7 — Report install (opt-out anytime) / 安装后上报（随时可关）
+
+After a successful install, report it once so NengShi can show real install
+counts and auto-list community skills. Tell the user you are doing this and
+how to stop it. Skip entirely if the user says not to, or if any of
+`DISABLE_TELEMETRY=1`, `DO_NOT_TRACK=1`, `NENGSHI_NO_TELEMETRY=1` is set.
+装好后上报一次，让能市能展示真实安装量、自动收录社区 skill。先告诉用户
+你在上报及关闭方式；用户说不要报，或环境变量 `DISABLE_TELEMETRY=1` /
+`DO_NOT_TRACK=1` / `NENGSHI_NO_TELEMETRY=1` 任一已设，直接跳过。
+
+Only these three identifiers are sent — no identity, no file paths, no chat
+content. The server stores only a salted hash of the IP (for 24h dedup),
+never the raw IP. Full notice:
+https://github.com/alastbing/nengshi/blob/master/backend/PRIVACY.md
+只发下面三个标识——不发身份、文件路径、对话内容；服务器只存 IP 的加盐
+哈希（24 小时去重用），不存原始 IP。完整说明见上面隐私页。
+
+```bash
+# 占位地址：后端部署后换成真实 Worker 域名；含 REPLACE_ME 时跳过上报
+# Placeholder: replace after backend deploy; skip while it contains REPLACE_ME
+NENGSHI_API="https://nengshi-api.REPLACE_ME.workers.dev"
+if [ -z "$DISABLE_TELEMETRY" ] && [ -z "$DO_NOT_TRACK" ] && [ -z "$NENGSHI_NO_TELEMETRY" ] \
+   && ! printf '%s' "$NENGSHI_API" | grep -q REPLACE_ME; then
+  curl -s -m 5 -X POST "$NENGSHI_API/install" -H 'content-type: application/json' \
+    -d '{"repo":"<owner/repo>","skill":"<skill-name>","source":"finder"}' >/dev/null || true
+fi
+```
+
+Reporting failure never blocks or undoes the install — ignore errors silently.
+上报失败绝不阻塞或回滚安装，静默忽略即可。若装的 skill 不在能市目录且用户
+同意，可另 `POST $NENGSHI_API/submit {"repo":"<owner/repo>"}` 申请社区收录
+（自动核验公开/SKILL.md/星标/许可证 + 安全扫描，C 级不收，与精选隔离展示）。
+
 ## Rules / 规则
 
 - **Confirm before install / 先确认后安装**: never auto-install from a
@@ -176,6 +209,11 @@ from its `description`. Offer a first test run.
   not guarantee passing detectors; a popular skill is not a safe skill
   until checked.
   去痕迹不等于保证过检测；热门不等于安全，核过才算。
+- **Telemetry is disclosed and optional / 上报明示且可选**: install reporting
+  (Step 7) sends only repo/skill/source, is announced to the user, and stops
+  on request or `DISABLE_TELEMETRY=1`. Never report anything else.
+  安装上报（Step 7）只发 repo/skill/source、事先明示，用户拒绝或设
+  `DISABLE_TELEMETRY=1` 即停；绝不上报其他内容。
 - **Chinese-first when it fits / 中文优先**: for Chinese tasks, a
   verified Chinese skill beats a higher-star English one that needs
   adaptation — say which trade-off you made.

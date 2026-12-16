@@ -1,0 +1,31 @@
+# 能市后端最小版 — Cloudflare Worker + D1（免费档，不绑卡）
+# 部署步骤见 README.md。database_id 在 `wrangler d1 create nengshi` 后填入。
+name = "nengshi-api"
+main = "src/worker.js"
+compatibility_date = "2025-06-01"
+workers_dev = true
+
+[[d1_databases]]
+binding = "DB"
+database_name = "nengshi"
+database_id = "REPLACE_WITH_D1_DATABASE_ID"
+
+# 每日 UTC 03:17（北京时间 11:17）：刷新 star、复扫社区安全、清 7 天前 IP 哈希
+[triggers]
+crons = ["17 3 * * *"]
+
+[vars]
+ALLOWED_ORIGINS = "https://alastbing.github.io,http://localhost:8000,http://127.0.0.1:8000"
+CURATED_URL = "https://alastbing.github.io/nengshi/data/skills.json"
+# 防刷阈值（可选覆盖，默认见 src/worker.js DEFAULTS）
+DAILY_REPO_CAP = "200"
+DAILY_IP_CAP = "100"
+BURST_HOURLY = "60"
+BURST_RATIO = "5"
+CRON_REPO_LIMIT = "40"
+
+# 机密一律用 wrangler secret put 设置，绝不写进仓库：
+#   IP_SALT       IP 哈希盐（随机长串，部署后不要更换，否则去重失效一轮）
+#   ADMIN_TOKEN   复核队列管理令牌（随机长串）
+#   GITHUB_TOKEN  可选：只读公开仓库的 fine-grained token，提高 GitHub API 限额
+#                 （不设则匿名 60 次/小时，Cron 已按最久未刷优先分批）

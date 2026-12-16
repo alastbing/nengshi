@@ -1,0 +1,16 @@
+{
+  "description": "能市 NengShi backend minimal: Cloudflare Worker + D1 (install stats, community auto-listing)",
+  "devDependencies": {
+    "wrangler": "^4.0.0"
+  },
+  "name": "nengshi-backend",
+  "private": true,
+  "scripts": {
+    "db:init": "wrangler d1 execute nengshi --remote --file schema.sql",
+    "db:init:local": "wrangler d1 execute nengshi --local --file schema.sql",
+    "deploy": "wrangler deploy",
+    "dev": "wrangler dev",
+    "test": "node --test test/worker.test.mjs"
+  },
+  "type": "module"
+}

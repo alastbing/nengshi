@@ -59,6 +59,11 @@ main{max-width:1180px;margin:0 auto;padding:18px 16px 60px}
 .b-safe-a{background:#FDF0DA;color:#8A5608}
 .b-safe-b{background:var(--chip);color:var(--muted)}
 .b-cat{background:var(--chip);color:var(--muted);font-weight:400}
+.b-community{background:#E4E9FB;color:#2B3A8F}
+[data-theme="dark"] .b-community{background:#232C52;color:#B9C4F5}
+.community-note{color:var(--muted);font-size:13px;margin:-4px 0 12px;max-width:760px}
+.meta .dl{color:var(--teal);font-weight:600}
+[data-theme="dark"] .meta .dl{color:var(--teal-bright)}
 [data-theme="dark"] .b-tested{background:#0E3D35;color:#5EE0C6}
 [data-theme="dark"] .b-safe-a{background:#453208;color:#F2C063}
 .meta{font-size:12.5px;color:var(--muted);display:flex;gap:12px;flex-wrap:wrap}
@@ -141,7 +146,7 @@ footer .wrap{max-width:1180px;margin:0 auto;padding:22px 16px;display:flex;gap:1
   </section>
   <section class="finder-strip" aria-label="安装能市找技能">
     <div class="fs-text"><b>装上能市找技能，智能体先查能市再查全网</b><p>nengshi-skill-finder · 四级级联：能市精选 → skills.sh → GitHub → 全网，确认后才安装。</p></div>
-    <div class="fs-btns"><button class="copy" data-copy="npx skills add alastbing/nengshi --skill nengshi-skill-finder">复制 npx 命令</button><button class="copy agent-copy" data-copy="帮我安装这个 skill：能市找技能 NengShi Skill Finder（alastbing/nengshi），源仓库 https://github.com/alastbing/nengshi ，装好告诉我怎么触发。">复制给个人智能体</button></div>
+    <div class="fs-btns"><button class="copy" data-repo="alastbing/nengshi" data-skill="nengshi-skill-finder" data-copy="npx skills add alastbing/nengshi --skill nengshi-skill-finder">复制 npx 命令</button><button class="copy agent-copy" data-repo="alastbing/nengshi" data-skill="nengshi-skill-finder" data-copy="帮我安装这个 skill：能市找技能 NengShi Skill Finder（alastbing/nengshi），源仓库 https://github.com/alastbing/nengshi ，装好告诉我怎么触发。">复制给个人智能体</button></div>
   </section>
   <nav class="tabs" id="tabs" role="tablist" aria-label="分类"></nav>
   <div style="display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-top:10px">
@@ -154,11 +159,17 @@ footer .wrap{max-width:1180px;margin:0 auto;padding:22px 16px;display:flex;gap:1
   <h2 class="section-title" id="listTitle">全部精选 <small id="listCount"></small></h2>
   <div class="grid" id="grid"></div>
   <p class="empty" id="empty" hidden>没有匹配的 skill，换个关键词试试。</p>
+  <section id="community" hidden aria-label="社区收录">
+    <h2 class="section-title">社区收录 <small id="communityCount"></small></h2>
+    <p class="community-note">社区提交的仓库经自动核验（公开仓库 + SKILL.md + 星标/许可证 + 静态安全扫描）后展示，带「社区收录·自动核验」徽章，与上方人工精选严格隔离、未经实测。安全评级为静态扫描参考，非安全保证，安装前请审阅源仓库。</p>
+    <div class="grid" id="communityGrid"></div>
+  </section>
 </main>
 <footer>
   <div class="wrap">
     <span>能市 NengShi · 免费精选，不托管文件本体，安装走源仓库</span>
-    <span>徽章口径：实测＝本站真装过；已核验＝仓库与星标核对无误。安全评级为静态审查参考，非安全保证。</span>
+    <span>徽章口径：实测＝本站真装过；已核验＝仓库与星标核对无误；社区收录＝自动核验、未经实测。安全评级为静态审查参考，非安全保证。</span>
+    <span><a href="https://github.com/alastbing/nengshi/blob/master/backend/PRIVACY.md" target="_blank" rel="noopener">安装量统计与隐私说明</a>（只报 repo/skill 标识，IP 只存哈希，可关闭）</span>
     <span>总访问量 <span id="busuanzi_site_pv">—</span> · 访客 <span id="busuanzi_site_uv">—</span> · 今日访问 <span id="busuanzi_today_pv">—</span></span>
   </div>
 </footer>
@@ -173,10 +184,19 @@ footer .wrap{max-width:1180px;margin:0 auto;padding:22px 16px;display:flex;gap:1
   <div class="agent-install"><div class="agent-text" id="dAgentText"></div><button class="copy agent-copy" id="dAgentCopy">复制</button></div>
 </dialog>
 <script>
+// 后端地址占位：部署 Cloudflare Worker 后换成 https://nengshi-api.<子域>.workers.dev
+// 占位未换或 fetch 失败时 fail-open：精选照常展示与复制，只是不显示安装量/社区区。
+const NENGSHI_API="https://nengshi-api.REPLACE_ME.workers.dev";
+const apiReady=()=>NENGSHI_API&&!NENGSHI_API.includes("REPLACE_ME");
+let STATS={},COMMUNITY=[];
 const CATS=["全部","开发编程","设计创意","数据分析","电商运营","办公效率","内容创作","金融财经","生活成长","智能体工具"];
 let DATA=[],cat="全部",query="",sortMode="stars",testedOnly=false;
 const $=s=>document.querySelector(s);
 function fmtStars(n){if(n==null)return"—";if(n>=1000)return (n/1000).toFixed(1).replace(/\.0$/,"")+"k";return ""+n}
+function statOf(s){
+  const m=(s.install||"").match(/--skill\s+([a-z0-9-]+)/);
+  return STATS[s.repo+"/"+s.id]||(m&&STATS[s.repo+"/"+m[1]])||null;
+}
 function esc(t){return String(t??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
 function agentPrompt(s){
   const kind=s.type==="tool"?"工具":"skill";
@@ -216,18 +236,26 @@ function render(){
       <div class="top"><div><h3>${s.name_zh}</h3><div class="en">${s.name_en}</div></div></div>
       <div class="badges">${badgeHtml(s)}</div>
       <p>${s.tagline_zh}</p>
-      <div class="meta"><span>★ ${fmtStars(s.stars)}</span><span>${s.repo}</span></div>
-      <div class="install"><code title="${s.install}">${s.install}</code><button class="copy" data-copy="${s.install}">复制</button></div>
+      <div class="meta"><span>★ ${fmtStars(s.stars)}</span><span>${s.repo}</span>${(()=>{const st=statOf(s);return st&&(st.installs||st.copies)?`<span class="dl">⬇ ${st.installs} 安装 · ⧉ ${st.copies} 复制</span>`:""})()}</div>
+      <div class="install"><code title="${s.install}">${s.install}</code><button class="copy" data-repo="${s.repo}" data-skill="${s.id}" data-copy="${s.install}">复制</button></div>
       ${agentBoxHtml(s)}
       <button class="tab" data-detail="${s.id}" style="align-self:flex-start">详情</button>
     </article>`).join("");
-  document.querySelectorAll("[data-copy]").forEach(b=>b.onclick=()=>copyText(b,b.dataset.copy));
-  document.querySelectorAll("[data-agent]").forEach(b=>b.onclick=()=>{const s=DATA.find(x=>x.id===b.dataset.agent);if(s)copyText(b,agentPrompt(s))});
+  document.querySelectorAll("#grid [data-copy]").forEach(b=>b.onclick=()=>copyText(b,b.dataset.copy,b.dataset));
+  document.querySelectorAll("[data-agent]").forEach(b=>b.onclick=()=>{const s=DATA.find(x=>x.id===b.dataset.agent);if(s)copyText(b,agentPrompt(s),{repo:s.repo,skill:s.id})});
   document.querySelectorAll("[data-detail]").forEach(b=>b.onclick=()=>showDetail(b.dataset.detail));
 }
-function copyText(btn,text){
-  navigator.clipboard.writeText(text).then(()=>{const o=btn.textContent;btn.textContent="已复制 ✓";setTimeout(()=>btn.textContent=o,1500)});
+function reportCopy(repo,skill){
+  if(!apiReady()||!repo||!skill)return;
+  try{fetch(NENGSHI_API+"/copy",{method:"POST",keepalive:true,
+    headers:{"content-type":"application/json"},
+    body:JSON.stringify({repo,skill,source:"site-copy"})}).catch(()=>{})}catch(e){}
 }
+function copyText(btn,text,report){
+  navigator.clipboard.writeText(text).then(()=>{const o=btn.textContent;btn.textContent="已复制 ✓";setTimeout(()=>btn.textContent=o,1500)});
+  if(report)reportCopy(report.repo,report.skill);
+}
+document.querySelectorAll(".finder-strip [data-copy]").forEach(b=>b.onclick=()=>copyText(b,b.dataset.copy,b.dataset));
 function showDetail(id){
   const s=DATA.find(x=>x.id===id);if(!s)return;
   $("#dTitle").textContent=s.name_zh;$("#dEn").textContent=s.name_en;
@@ -238,24 +266,55 @@ function showDetail(id){
     <dt>星标</dt><dd>★ ${s.stars??"—"}（核验于 ${s.stars_verified_at||"2026-12-16"}）</dd>
     <dt>安全评级</dt><dd>${s.safety||"—"}</dd>
     <dt>许可证</dt><dd>${s.license||"未声明"}</dd>
-    <dt>类型</dt><dd>${s.type==="tool"?"工具（非 SKILL.md）":"Skill（SKILL.md）"}</dd>`;
+    <dt>类型</dt><dd>${s.type==="tool"?"工具（非 SKILL.md）":"Skill（SKILL.md）"}</dd>
+    ${(()=>{const st=statOf(s);return st?`<dt>安装量</dt><dd>⬇ ${st.installs} 次上报安装 · ⧉ ${st.copies} 次复制（口径见页脚隐私说明）</dd>`:""})()}`;
   $("#dInstall").textContent=s.install;
-  $("#dCopy").onclick=e=>copyText(e.target,s.install);
+  $("#dCopy").onclick=e=>copyText(e.target,s.install,{repo:s.repo,skill:s.id});
   const p=agentPrompt(s);
   $("#dAgentText").title=p;
   $("#dAgentText").innerHTML=`<span class="agent-label">发给个人智能体</span>${esc(p)}`;
-  $("#dAgentCopy").onclick=e=>copyText(e.target,p);
+  $("#dAgentCopy").onclick=e=>copyText(e.target,p,{repo:s.repo,skill:s.id});
   $("#detail").showModal();
 }
 $("#dClose").onclick=()=>$("#detail").close();
 $("#detail").addEventListener("click",e=>{if(e.target.id==="detail")e.target.close()});
-$("#q").addEventListener("input",e=>{query=e.target.value.trim().toLowerCase();render()});
+$("#q").addEventListener("input",e=>{query=e.target.value.trim().toLowerCase();render();renderCommunity()});
 $("#sort").addEventListener("change",e=>{sortMode=e.target.value;render()});
 $("#testedOnly").onclick=e=>{testedOnly=!testedOnly;e.target.setAttribute("aria-pressed",testedOnly);e.target.style.background=testedOnly?"var(--teal)":"";e.target.style.color=testedOnly?"#fff":"";render()};
 const themeBtn=$("#themeBtn");
 function setTheme(t){document.documentElement.dataset.theme=t;themeBtn.textContent=t==="dark"?"☀️ 浅色":"🌙 深色";localStorage.setItem("nengshi-theme",t)}
 themeBtn.onclick=()=>setTheme(document.documentElement.dataset.theme==="dark"?"light":"dark");
 setTheme(localStorage.getItem("nengshi-theme")||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light"));
+function renderCommunity(){
+  const sec=$("#community");
+  const list=COMMUNITY.filter(c=>!query||(c.name+" "+c.description+" "+c.repo+" "+c.skill).toLowerCase().includes(query));
+  sec.hidden=!list.length;
+  if(!list.length)return;
+  $("#communityCount").textContent=list.length+" 条 · 自动核验";
+  $("#communityGrid").innerHTML=list.map((c,i)=>`
+    <article class="card">
+      <div class="top"><div><h3>${esc(c.name||c.skill)}</h3><div class="en">${esc(c.skill)}</div></div></div>
+      <div class="badges"><span class="badge b-community">社区收录·自动核验</span>${c.safety?`<span class="badge ${c.safety==="A"?"b-safe-a":"b-safe-b"}">安全 ${esc(c.safety)}</span>`:""}</div>
+      <p>${esc(c.description||"")}</p>
+      <div class="meta"><span>★ ${fmtStars(c.stars)}</span><span>${esc(c.repo)}</span>${c.license?`<span>${esc(c.license)}</span>`:""}${(c.installs||c.copies)?`<span class="dl">⬇ ${c.installs||0} 安装 · ⧉ ${c.copies||0} 复制</span>`:""}</div>
+      ${(c.safety_reasons||[]).length?`<div class="meta"><span>${esc(c.safety_reasons[0])}</span></div>`:""}
+      <div class="install"><code title="${esc(c.install)}">${esc(c.install)}</code><button class="copy" data-community="${i}">复制</button></div>
+      <a class="tab" style="align-self:flex-start;text-decoration:none" href="${esc(c.url)}" target="_blank" rel="noopener">源仓库 ↗</a>
+    </article>`).join("");
+  document.querySelectorAll("[data-community]").forEach(b=>b.onclick=()=>{const c=list[Number(b.dataset.community)];if(c)copyText(b,c.install,{repo:c.repo,skill:c.skill})});
+}
+async function loadStats(){
+  if(!apiReady())return;
+  try{
+    const ctl=new AbortController();const t=setTimeout(()=>ctl.abort(),3500);
+    const r=await fetch(NENGSHI_API+"/stats",{signal:ctl.signal});clearTimeout(t);
+    if(!r.ok)return;
+    const d=await r.json();
+    STATS=d.installs||{};
+    COMMUNITY=(d.community||[]).filter(c=>c&&/^https:\/\/github\.com\//.test(c.url||""));
+    render();renderCommunity();
+  }catch(e){/* fail-open：后端不可用时精选照常 */}
+}
 fetch("data/skills.json").then(r=>r.json()).then(d=>{
   DATA=d.skills||d;
   const tested=DATA.filter(s=>s.badge==="tested").length;
@@ -265,6 +324,7 @@ fetch("data/skills.json").then(r=>r.json()).then(d=>{
     <div><b>${new Set(DATA.map(s=>s.category)).size}</b><span>覆盖领域</span></div>
     <div><b>免费</b><span>直达源仓</span></div>`;
   render();
+  loadStats();
 }).catch(()=>{$("#empty").hidden=false;$("#empty").textContent="数据加载失败，请刷新重试。"});
 </script>
 <script src="https://cdn.busuanzi.cc/busuanzi/3.6.9/busuanzi.min.js" defer></script>
