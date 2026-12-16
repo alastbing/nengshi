@@ -96,6 +96,13 @@ footer .wrap{max-width:1180px;margin:0 auto;padding:22px 16px;display:flex;gap:1
     </div>
   </section>
   <nav class="tabs" id="tabs" role="tablist" aria-label="分类"></nav>
+  <div style="display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-top:10px">
+    <label style="font-size:13.5px;color:var(--muted)">排序
+      <select id="sort" aria-label="排序方式" style="padding:7px 12px;border:1px solid var(--border);border-radius:999px;background:var(--surface);color:var(--text)">
+        <option value="default">精选默认</option><option value="stars">星标最高</option><option value="latest">最近更新</option>
+      </select></label>
+    <button class="tab" id="testedOnly" aria-pressed="false">只看实测</button>
+  </div>
   <h2 class="section-title" id="listTitle">全部精选 <small id="listCount"></small></h2>
   <div class="grid" id="grid"></div>
   <p class="empty" id="empty" hidden>没有匹配的 skill，换个关键词试试。</p>
@@ -117,7 +124,7 @@ footer .wrap{max-width:1180px;margin:0 auto;padding:22px 16px;display:flex;gap:1
 </dialog>
 <script>
 const CATS=["全部","开发编程","设计创意","数据分析","电商运营","办公效率","内容创作","金融财经","生活成长","智能体工具"];
-let DATA=[],cat="全部",query="";
+let DATA=[],cat="全部",query="",sortMode="default",testedOnly=false;
 const $=s=>document.querySelector(s);
 function fmtStars(n){if(n==null)return"—";if(n>=1000)return (n/1000).toFixed(1).replace(/\.0$/,"")+"k";return ""+n}
 function badgeHtml(s){
@@ -128,12 +135,15 @@ function badgeHtml(s){
   return h;
 }
 function renderTabs(){
-  $("#tabs").innerHTML=CATS.map(c=>`<button class="tab" role="tab" aria-selected="${c===cat}" data-cat="${c}">${c}</button>`).join("");
+  $("#tabs").innerHTML=CATS.map(c=>{const n=c==="全部"?DATA.length:DATA.filter(s=>s.category===c).length;return `<button class="tab" role="tab" aria-selected="${c===cat}" data-cat="${c}">${c} ${n}</button>`}).join("");
   document.querySelectorAll(".tab").forEach(b=>b.onclick=()=>{cat=b.dataset.cat;render()});
 }
 function filtered(){
-  return DATA.filter(s=>(cat==="全部"||s.category===cat)&&
+  let list=DATA.filter(s=>(cat==="全部"||s.category===cat)&&(!testedOnly||s.badge==="tested")&&
     (!query||(s.name_zh+s.name_en+s.tagline_zh+s.repo+s.category).toLowerCase().includes(query)));
+  if(sortMode==="stars")list=[...list].sort((a,b)=>(b.stars||0)-(a.stars||0));
+  if(sortMode==="latest")list=[...list].sort((a,b)=>(b.updated_at||"").localeCompare(a.updated_at||""));
+  return list;
 }
 function render(){
   renderTabs();
@@ -174,6 +184,8 @@ function showDetail(id){
 $("#dClose").onclick=()=>$("#detail").close();
 $("#detail").addEventListener("click",e=>{if(e.target.id==="detail")e.target.close()});
 $("#q").addEventListener("input",e=>{query=e.target.value.trim().toLowerCase();render()});
+$("#sort").addEventListener("change",e=>{sortMode=e.target.value;render()});
+$("#testedOnly").onclick=e=>{testedOnly=!testedOnly;e.target.setAttribute("aria-pressed",testedOnly);e.target.style.background=testedOnly?"var(--teal)":"";e.target.style.color=testedOnly?"#fff":"";render()};
 const themeBtn=$("#themeBtn");
 function setTheme(t){document.documentElement.dataset.theme=t;themeBtn.textContent=t==="dark"?"☀️ 浅色":"🌙 深色";localStorage.setItem("nengshi-theme",t)}
 themeBtn.onclick=()=>setTheme(document.documentElement.dataset.theme==="dark"?"light":"dark");
