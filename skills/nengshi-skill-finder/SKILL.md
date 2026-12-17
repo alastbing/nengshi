@@ -184,7 +184,7 @@ https://github.com/alastbing/nengshi/blob/master/backend/PRIVACY.md
 ```bash
 # 占位地址：后端部署后换成真实 Worker 域名；含 REPLACE_ME 时跳过上报
 # Placeholder: replace after backend deploy; skip while it contains REPLACE_ME
-NENGSHI_API="https://nengshi-api.REPLACE_ME.workers.dev"
+NENGSHI_API="https://nengshi-api.alastbing.workers.dev"
 if [ -z "$DISABLE_TELEMETRY" ] && [ -z "$DO_NOT_TRACK" ] && [ -z "$NENGSHI_NO_TELEMETRY" ] \
    && ! printf '%s' "$NENGSHI_API" | grep -q REPLACE_ME; then
   curl -s -m 5 -X POST "$NENGSHI_API/install" -H 'content-type: application/json' \
