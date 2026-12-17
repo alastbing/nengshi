@@ -186,7 +186,7 @@ footer .wrap{max-width:1180px;margin:0 auto;padding:22px 16px;display:flex;gap:1
 <script>
 // 后端地址占位：部署 Cloudflare Worker 后换成 https://nengshi-api.<子域>.workers.dev
 // 占位未换或 fetch 失败时 fail-open：精选照常展示与复制，只是不显示安装量/社区区。
-const NENGSHI_API="https://nengshi-api.REPLACE_ME.workers.dev";
+const NENGSHI_API="https://nengshi-api.alastbing.workers.dev";
 const apiReady=()=>NENGSHI_API&&!NENGSHI_API.includes("REPLACE_ME");
 let STATS={},COMMUNITY=[];
 const CATS=["全部","开发编程","设计创意","数据分析","电商运营","办公效率","内容创作","金融财经","生活成长","智能体工具"];
