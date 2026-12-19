@@ -1,6 +1,6 @@
 {
  "meta": {
-  "count": 155,
+  "count": 156,
   "description": "静态精选站：全领域 Agent Skills 与相关工具，star 于 2026-12-19 经 GitHub API 核验",
   "site": "能市 NengShi",
   "verified_at": "2026-12-19"
@@ -2795,6 +2795,24 @@
    "type": "skill",
    "updated_at": "2026-11-13",
    "url": "https://github.com/AgentPhone-AI/skills"
+  },
+  {
+   "badge": "verified",
+   "category": "设计创意",
+   "created_at": "2026-02-19T21:44:05Z",
+   "id": "taste-skill",
+   "install": "npx skills add Leonxlnx/taste-skill --skill design-taste-frontend",
+   "license": "MIT",
+   "name_en": "Taste Skill",
+   "name_zh": "网页审美守门员",
+   "repo": "Leonxlnx/taste-skill",
+   "safety": "B：纯设计规范 skill，但带 Stop hook 会在会话结束时运行本地 node 检查脚本（gate.mjs），安装前建议看一眼脚本；不联网不收数据",
+   "stars": 131179,
+   "stars_verified_at": "2026-12-19",
+   "tagline_zh": "治 AI 网页廉价味：先读需求定方向，三旋钮调风格，禁令清单堵死紫渐变与模板感。",
+   "type": "skill",
+   "updated_at": "2026-12-19",
+   "url": "https://github.com/Leonxlnx/taste-skill"
   }
  ]
 }
