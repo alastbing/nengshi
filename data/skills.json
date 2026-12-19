@@ -1,6 +1,6 @@
 {
  "meta": {
-  "count": 154,
+  "count": 155,
   "description": "静态精选站：全领域 Agent Skills 与相关工具，star 于 2026-12-19 经 GitHub API 核验",
   "site": "能市 NengShi",
   "verified_at": "2026-12-19"
@@ -2777,6 +2777,24 @@
    "type": "skill",
    "updated_at": "2026-12-18",
    "url": "https://github.com/cayden970207/nb3-pixel-character-craft"
+  },
+  {
+   "badge": "verified",
+   "category": "智能体工具",
+   "created_at": "2026-03-15T19:22:42Z",
+   "id": "agentphone",
+   "install": "npx skills add AgentPhone-AI/skills --skill agentphone",
+   "license": "MIT（README标注）",
+   "name_en": "AgentPhone",
+   "name_zh": "智能体电话号",
+   "repo": "AgentPhone-AI/skills",
+   "safety": "C：给智能体开通美国 VoIP 手机号并接电话 API，注册需邮箱验证码、$3/月（新号送 $5 额度）；VoIP 号银行与部分平台拒收验证码，发短信需 A2P 付费注册、外呼绑卡，API Key 勿进聊天框",
+   "stars": 74,
+   "stars_verified_at": "2026-12-19",
+   "tagline_zh": "给智能体一个真美国手机号：接打电话、收发短信，$3/月、新号送 $5 额度。",
+   "type": "skill",
+   "updated_at": "2026-11-13",
+   "url": "https://github.com/AgentPhone-AI/skills"
   }
  ]
 }
