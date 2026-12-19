@@ -1,9 +1,9 @@
 {
  "meta": {
-  "count": 156,
+  "count": 157,
   "description": "静态精选站：全领域 Agent Skills 与相关工具，star 于 2026-12-19 经 GitHub API 核验",
   "site": "能市 NengShi",
-  "verified_at": "2026-12-19"
+  "verified_at": "2026-12-20"
  },
  "skills": [
   {
@@ -2813,6 +2813,24 @@
    "type": "skill",
    "updated_at": "2026-12-19",
    "url": "https://github.com/Leonxlnx/taste-skill"
+  },
+  {
+   "badge": "verified",
+   "category": "智能体工具",
+   "created_at": "2023-12-19T01:32:46Z",
+   "id": "livetalking",
+   "install": "git clone https://github.com/lipku/LiveTalking.git",
+   "license": "Apache-2.0",
+   "name_en": "LiveTalking",
+   "name_zh": "实时数字人直播引擎",
+   "repo": "lipku/LiveTalking",
+   "safety": "B：开源可商用，但需自备 NVIDIA 显卡与形象素材授权；数字人属深度合成，直播须加 AI 标识、遵守平台规则，纯 AI 无人直播有封号风险",
+   "stars": 12021,
+   "stars_verified_at": "2026-12-20",
+   "tagline_zh": "工具型条目：文本/语音驱动数字人实时口播，LLM+TTS+口型同步，RTMP 推流直播，Wav2Lip/MuseTalk 可选。",
+   "type": "tool",
+   "updated_at": "2026-12-17",
+   "url": "https://github.com/lipku/LiveTalking"
   }
  ]
 }
