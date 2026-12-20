@@ -1,6 +1,6 @@
 {
  "meta": {
-  "count": 174,
+  "count": 175,
   "description": "静态精选站：全领域 Agent Skills 与相关工具，star 于 2026-12-20 经 GitHub API 核验",
   "site": "能市 NengShi",
   "verified_at": "2026-12-20"
@@ -3137,6 +3137,24 @@
    "type": "skill",
    "updated_at": "2026-12-14",
    "url": "https://github.com/oil-oil/oil-write"
+  },
+  {
+   "badge": "verified",
+   "category": "智能体工具",
+   "created_at": "2026-03-23T14:54:38Z",
+   "id": "gnm",
+   "install": "git clone https://github.com/google/GNM.git",
+   "license": "Apache-2.0",
+   "name_en": "GNM",
+   "name_zh": "参数化3D头部模型",
+   "repo": "google/GNM",
+   "safety": "A：Google 官方仓、Apache-2.0 可商用、无自动执行部件；研究底座非开箱产品，无 TTS/口型/推流，形象素材授权自行把关",
+   "stars": 3780,
+   "stars_verified_at": "2026-12-21",
+   "tagline_zh": "工具型条目：Google 参数化 3D 人体模型生态，GNM Head 身份/表情/姿态解耦控制，单图可拟合 3D 人头网格。",
+   "type": "tool",
+   "updated_at": "2026-12-20",
+   "url": "https://github.com/google/GNM"
   }
  ]
 }
