@@ -1,6 +1,6 @@
 {
  "meta": {
-  "count": 157,
+  "count": 158,
   "description": "静态精选站：全领域 Agent Skills 与相关工具，star 于 2026-12-19 经 GitHub API 核验",
   "site": "能市 NengShi",
   "verified_at": "2026-12-20"
@@ -2831,6 +2831,24 @@
    "type": "tool",
    "updated_at": "2026-12-17",
    "url": "https://github.com/lipku/LiveTalking"
+  },
+  {
+   "badge": "verified",
+   "category": "智能体工具",
+   "created_at": "2025-02-24T08:03:24Z",
+   "id": "aitoearn",
+   "install": "git clone https://github.com/yikart/AiToEarn.git",
+   "license": "MIT",
+   "name_en": "AiToEarn",
+   "name_zh": "AI内容变现分发台",
+   "repo": "yikart/AiToEarn",
+   "safety": "B：小红书/视频号靠闭源浏览器插件复用登录态、自动评论有封号风险；接单佣金仅官方托管版、开源版不含变现市场，任务单价低",
+   "stars": 30518,
+   "stars_verified_at": "2026-12-20",
+   "tagline_zh": "工具型条目：AI 内容创作到变现自动化，国内外 14 平台一键分发（抖音/小红书/快手/B站/视频号/公众号+TikTok/YouTube 等），MCP 可被智能体调用。",
+   "type": "tool",
+   "updated_at": "2026-12-18",
+   "url": "https://github.com/yikart/AiToEarn"
   }
  ]
 }
