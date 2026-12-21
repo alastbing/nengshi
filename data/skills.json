@@ -1,6 +1,6 @@
 {
  "meta": {
-  "count": 196,
+  "count": 197,
   "description": "静态精选站：全领域 Agent Skills 与相关工具，star 于 2026-12-21 经 GitHub API 核验",
   "site": "能市 NengShi",
   "verified_at": "2026-12-22"
@@ -3533,6 +3533,24 @@
    "type": "tool",
    "updated_at": "2026-12-21",
    "url": "https://github.com/NVIDIA/NOCA"
+  },
+  {
+   "badge": "verified",
+   "category": "智能体工具",
+   "created_at": "2026-12-20T16:38:28Z",
+   "id": "skyphone",
+   "install": "按仓库文档部署 Rust CLI/桌面端并连接安卓真机或模拟器（需电脑桥+ADB 调试；实时语音控制需付费 ChatGPT Plus/Pro，非官方接入）",
+   "license": "MIT/Apache-2.0",
+   "name_en": "Skyphone",
+   "name_zh": "语音操控安卓 Skyphone",
+   "repo": "qybaihe/skyphone",
+   "safety": "C：无确认弹窗/应用白名单/速率限制，ADB 能镜像的屏幕模型都能操作，画面与音频上云，预编译包未签名；只建议隔离闲置机/模拟器+小号，勿连主力机主力账号。实时控制需付费 ChatGPT，非官方接入，端点变化可能失效",
+   "stars": 338,
+   "stars_verified_at": "2026-12-22",
+   "tagline_zh": "工具型条目：语音/文字操控安卓真机与模拟器，scrcpy 硬件 H.264 零转码 WebRTC 接 ChatGPT 实时引擎，支持多台并发与一键接入 Codex/Claude Code/Cursor。实时控制需付费 ChatGPT，非官方接入。",
+   "type": "tool",
+   "updated_at": "2026-12-21",
+   "url": "https://github.com/qybaihe/skyphone"
   }
  ]
 }
