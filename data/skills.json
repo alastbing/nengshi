@@ -1,6 +1,6 @@
 {
  "meta": {
-  "count": 192,
+  "count": 193,
   "description": "静态精选站：全领域 Agent Skills 与相关工具，star 于 2026-12-21 经 GitHub API 核验",
   "site": "能市 NengShi",
   "verified_at": "2026-12-21"
@@ -3461,6 +3461,24 @@
    "type": "tool",
    "updated_at": "2026-12-21",
    "url": "https://github.com/HyunSeob/droidpod"
+  },
+  {
+   "badge": "verified",
+   "category": "内容创作",
+   "created_at": "2026-12-15T00:00:00Z",
+   "id": "douyin-xiaozhan",
+   "install": "申请创作者资格（邀请制+审核），通过后发布 AI 小游戏/互动剧情/趣味测评",
+   "license": "平台服务（无开源许可证）",
+   "name_en": "Douyin Xiaozhan",
+   "name_zh": "抖音小站",
+   "repo": "",
+   "safety": "B：平台型入口、邀请制+审核，流量扶持为价值 100–5000 元 DOU+ 流量券非现金，广告分成未开放，变现回收不确定；作品版权与合规以官方手册为准",
+   "stars": 0,
+   "stars_verified_at": "2026-12-21",
+   "tagline_zh": "工具型条目：抖音 AI 互动小游戏新入口，不用拍视频露脸，用 AI 做小游戏/互动剧情/趣味测评，审核通过有机会进主信息流；首期激励为 DOU+ 流量券。",
+   "type": "tool",
+   "updated_at": "2026-12-21",
+   "url": "https://www.douyin.com/"
   }
  ]
 }
