@@ -1,6 +1,6 @@
 {
  "meta": {
-  "count": 191,
+  "count": 192,
   "description": "静态精选站：全领域 Agent Skills 与相关工具，star 于 2026-12-21 经 GitHub API 核验",
   "site": "能市 NengShi",
   "verified_at": "2026-12-21"
@@ -3443,6 +3443,24 @@
    "type": "tool",
    "updated_at": "2026-12-19",
    "url": "https://github.com/agent-sh/agnix"
+  },
+  {
+   "badge": "verified",
+   "category": "智能体工具",
+   "created_at": "2026-12-10T00:00:00Z",
+   "id": "droidpod",
+   "install": "从 GitHub Releases 下载 APK 安装到闲置安卓（需 Tailscale 账号）",
+   "license": "MIT",
+   "name_en": "DroidPod",
+   "name_zh": "闲置安卓MCP服务",
+   "repo": "HyunSeob/droidpod",
+   "safety": "C：无障碍+通知访问权限极重，能读屏读消息代发回复，默认 Public Funnel 端点暴露公网靠 OAuth 把关；只用专用闲置机+小号，绝不装主力机，项目创建仅 11 天属早期版本",
+   "stars": 633,
+   "stars_verified_at": "2026-12-21",
+   "tagline_zh": "工具型条目：装 APK 把闲置安卓变远程 MCP 服务，智能体可读屏点击、看通知回复，免 Root，需 Tailscale。",
+   "type": "tool",
+   "updated_at": "2026-12-21",
+   "url": "https://github.com/HyunSeob/droidpod"
   }
  ]
 }
