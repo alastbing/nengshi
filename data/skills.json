@@ -1,6 +1,6 @@
 {
  "meta": {
-  "count": 194,
+  "count": 195,
   "description": "静态精选站：全领域 Agent Skills 与相关工具，star 于 2026-12-21 经 GitHub API 核验",
   "site": "能市 NengShi",
   "verified_at": "2026-12-22"
@@ -3497,6 +3497,24 @@
    "type": "skill",
    "updated_at": "2026-12-22",
    "url": "https://github.com/alastbing/agent-skills"
+  },
+  {
+   "badge": "verified",
+   "category": "设计创意",
+   "created_at": "2026-12-13T00:00:00Z",
+   "id": "frame-atlas",
+   "install": "打开在线图鉴浏览 32 种画风，复制提示词给智能体使用：https://lhlgithub.github.io/frame-atlas/（无 LICENSE，商用再分发先确认授权）",
+   "license": "无 LICENSE（未标注）",
+   "name_en": "Frame Atlas",
+   "name_zh": "画风志 Frame Atlas",
+   "repo": "lhlGitHub/frame-atlas",
+   "safety": "B：仓库无 LICENSE，免费浏览复制不等于可自由商用再分发或整包封装上架；效果无公开横向评测，复制不保证同等出图",
+   "stars": 50,
+   "stars_verified_at": "2026-12-22",
+   "tagline_zh": "工具型条目：AI 视频审美图鉴，两辑共 32 种画风、33 张参考图、103 组创作提示词与 13 条动态建议，含色板、美术拆解与负面词。仓库无 LICENSE。",
+   "type": "tool",
+   "updated_at": "2026-12-13",
+   "url": "https://github.com/lhlGitHub/frame-atlas"
   }
  ]
 }
