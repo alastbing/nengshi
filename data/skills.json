@@ -1,6 +1,6 @@
 {
  "meta": {
-  "count": 195,
+  "count": 196,
   "description": "静态精选站：全领域 Agent Skills 与相关工具，star 于 2026-12-21 经 GitHub API 核验",
   "site": "能市 NengShi",
   "verified_at": "2026-12-22"
@@ -3515,6 +3515,24 @@
    "type": "tool",
    "updated_at": "2026-12-13",
    "url": "https://github.com/lhlGitHub/frame-atlas"
+  },
+  {
+   "badge": "verified",
+   "category": "智能体工具",
+   "created_at": "2026-07-21T22:04:12Z",
+   "id": "nvidia-noca",
+   "install": "按仓库文档自备 VM/算力与模型 API 部署（实验性研究工具包，非一键安装；需 Docker/Cosign/Multipass，Linux 需 X11）",
+   "license": "Apache-2.0",
+   "name_en": "NVIDIA NOCA",
+   "name_zh": "英伟达电脑智能体 NOCA",
+   "repo": "NVIDIA/NOCA",
+   "safety": "B：官方开源可商用，但 computer-use 权限极重，智能体继承目标机账号全部权限、目标机本身不安全；只建议隔离 VM+专用小号试，绝不在主力机裸跑",
+   "stars": 5952,
+   "stars_verified_at": "2026-12-22",
+   "tagline_zh": "工具型条目：NVIDIA 开源电脑智能体，桌面/浏览器/终端三控制器在隔离目标机并行跑任务，模型可换、支持 MCP 与人工审批；实验性研究工具包，需自备 VM/算力/模型 API。",
+   "type": "tool",
+   "updated_at": "2026-12-21",
+   "url": "https://github.com/NVIDIA/NOCA"
   }
  ]
 }
