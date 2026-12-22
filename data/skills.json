@@ -1,6 +1,6 @@
 {
  "meta": {
-  "count": 215,
+  "count": 216,
   "description": "静态精选站：全领域 Agent Skills 与相关工具，star 于 2026-12-22 经 GitHub API 核验",
   "site": "能市 NengShi",
   "verified_at": "2026-12-22"
@@ -3875,6 +3875,24 @@
    "type": "skill",
    "updated_at": "2026-12-01",
    "url": "https://github.com/designed-by-ai/skills"
+  },
+  {
+   "badge": "verified",
+   "category": "内容创作",
+   "created_at": "2026-11-18T13:14:21Z",
+   "id": "online-squishy-model",
+   "install": "git clone https://github.com/yangtianxu920-arch/online-squishy-model.git",
+   "license": "MIT",
+   "name_en": "Online Squishy Model",
+   "name_zh": "电子捏捏",
+   "repo": "yangtianxu920-arch/online-squishy-model",
+   "safety": "B：代码 MIT 可商用（保留版权与许可证声明）；部分音效为 ElevenLabs 生成录音，商用授权待确认，上线前须向原作者确认或替换音效；three.js 走 CDN，正式打包须本地化",
+   "stars": 26,
+   "stars_verified_at": "2026-12-22",
+   "tagline_zh": "工具型条目：浏览器里捏的解压玩具，Three.js 软体/脆壳/流体，29款捏捏乐，含微信小游戏移植，可改抖音小站。",
+   "type": "tool",
+   "updated_at": "2026-12-09",
+   "url": "https://github.com/yangtianxu920-arch/online-squishy-model"
   }
  ]
 }
