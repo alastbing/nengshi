@@ -1,6 +1,6 @@
 {
  "meta": {
-  "count": 258,
+  "count": 260,
   "description": "静态精选站：全领域 Agent Skills 与相关工具，star 于 2026-12-24 经 GitHub API 核验",
   "site": "能市 NengShi",
   "verified_at": "2026-12-24"
@@ -4649,6 +4649,42 @@
    "type": "skill",
    "updated_at": "2026-10-15",
    "url": "https://github.com/social-media-skills/skills"
+  },
+  {
+   "badge": "verified",
+   "category": "智能体工具",
+   "created_at": "2025-04-13T05:37:54Z",
+   "id": "codex",
+   "install": "npm install -g @openai/codex",
+   "license": "Apache-2.0",
+   "name_en": "Codex",
+   "name_zh": "Codex 编程智能体",
+   "repo": "openai/codex",
+   "safety": "B：OpenAI 官方仓 Apache-2.0，但会执行 shell 命令并改文件，无头派活默认沙箱只读、放开写权限前先审 diff；登录凭据存本机 auth 文件勿外传，API Key 勿明文进命令或仓库",
+   "stars": 139912,
+   "stars_verified_at": "2026-12-25",
+   "tagline_zh": "工具型条目：OpenAI 官方终端编程智能体，可被个人智能体以 codex exec 无头派活做编程与代码审查；需 ChatGPT Plus 以上订阅登录或 OpenAI API Key 按量计费，CLI 免费下载≠免费使用，生图/语音不在 codex exec 内。Official OpenAI coding agent CLI, dispatchable headlessly via codex exec; requires a ChatGPT Plus-or-above plan or metered API key.",
+   "type": "tool",
+   "updated_at": "2026-12-24",
+   "url": "https://github.com/openai/codex"
+  },
+  {
+   "badge": "verified",
+   "category": "智能体工具",
+   "created_at": "2025-02-22T17:41:21Z",
+   "id": "claude-code",
+   "install": "npm install -g @anthropic-ai/claude-code",
+   "license": "专有许可（非开源）",
+   "name_en": "Claude Code",
+   "name_zh": "Claude Code 编程智能体",
+   "repo": "anthropics/claude-code",
+   "safety": "B：Anthropic 官方仓但本体专有非开源（无开源许可证，按商业条款）；会执行 shell 命令并改文件，无头模式无信任弹窗、项目 hooks/MCP 可能随之运行，派活前限定工具权限并审 diff；订阅 token/API Key 勿外传勿进仓库",
+   "stars": 160328,
+   "stars_verified_at": "2026-12-25",
+   "tagline_zh": "工具型条目：Anthropic 官方终端编程智能体，可被个人智能体以 claude -p 无头派活做编程与代码审查；需 Claude Pro/Max 订阅（setup-token）或 Anthropic API Key 按量计费，本体非开源。Official Anthropic coding agent CLI, dispatchable headlessly via claude -p; requires a Claude Pro/Max plan or metered API key, core is proprietary.",
+   "type": "tool",
+   "updated_at": "2026-12-24",
+   "url": "https://github.com/anthropics/claude-code"
   }
  ]
 }
